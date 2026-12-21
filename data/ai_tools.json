@@ -1,0 +1,3407 @@
+{
+  "source": "https://www.g7j.com",
+  "bundle_hash": "3159944e1a91d0b5",
+  "count": 200,
+  "items": [
+    {
+      "tool_id": "ai:166",
+      "slug": "16personalities-com",
+      "name": "16Personalities",
+      "category": "[\"Lifestyle & Entertainment\", \"Education & Learning\", \"Health & Medical\"]",
+      "summary": "16Personalities offers free personality tests with type descriptions and career advice.",
+      "g7j_url": "https://www.g7j.com/ai-tools/16personalities-com",
+      "official_url": "https://16personalities.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:237",
+      "slug": "1password-com",
+      "name": "1Password",
+      "category": "[\"Platform & Infrastructure\"]",
+      "summary": "Securely manages passwords, secrets, application access, and AI agent access.",
+      "g7j_url": "https://www.g7j.com/ai-tools/1password-com",
+      "official_url": "https://1password.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "Custom Pricing"
+      }
+    },
+    {
+      "tool_id": "ai:162",
+      "slug": "adot-ai",
+      "name": "AI Point",
+      "category": "[\"Chat & AI Assistants\", \"Productivity & Office\"]",
+      "summary": "AI Point offers an AI assistant service with various artificial intelligence features.",
+      "g7j_url": "https://www.g7j.com/ai-tools/adot-ai",
+      "official_url": "https://adot.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:122",
+      "slug": "firefly-adobe-com",
+      "name": "Adobe Firefly",
+      "category": "[\"Image Generation\", \"Video Creation\", \"Audio & Speech\"]",
+      "summary": "Adobe Firefly generates images, video, and audio using AI technology.",
+      "g7j_url": "https://www.g7j.com/ai-tools/firefly-adobe-com",
+      "official_url": "https://firefly.adobe.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:214",
+      "slug": "podcast-adobe-com",
+      "name": "Adobe Podcast",
+      "category": "[\"Audio & Speech\"]",
+      "summary": "AI-powered web tool for podcast recording, transcription, and editing.",
+      "g7j_url": "https://www.g7j.com/ai-tools/podcast-adobe-com",
+      "official_url": "https://podcast.adobe.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:89",
+      "slug": "airtable-com",
+      "name": "Airtable",
+      "category": "[\"Productivity & Office\", \"Data & Analytics\"]",
+      "summary": "Airtable is a collaborative database and workflow platform for automation and team applications.",
+      "g7j_url": "https://www.g7j.com/ai-tools/airtable-com",
+      "official_url": "https://airtable.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:86",
+      "slug": "aliyun-com",
+      "name": "Alibaba Cloud",
+      "category": "[\"Platform & Infrastructure\", \"Coding & Development\"]",
+      "summary": "Alibaba Cloud provides cloud computing, AI, and developer infrastructure services.",
+      "g7j_url": "https://www.g7j.com/ai-tools/aliyun-com",
+      "official_url": "https://aliyun.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:75",
+      "slug": "arena-ai",
+      "name": "Arena AI",
+      "category": "[\"Platform & Infrastructure\", \"Chat & AI Assistants\", \"Image Generation\"]",
+      "summary": "Compare, chat with, and evaluate leading AI models through community voting.",
+      "g7j_url": "https://www.g7j.com/ai-tools/arena-ai",
+      "official_url": "https://arena.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": "Free"
+      }
+    },
+    {
+      "tool_id": "ai:201",
+      "slug": "artlist-io",
+      "name": "Artlist",
+      "category": "[\"Audio & Speech\", \"Video Creation\", \"Design & Art\"]",
+      "summary": "Artlist offers a creative platform for stock music, footage, and production tools.",
+      "g7j_url": "https://www.g7j.com/ai-tools/artlist-io",
+      "official_url": "https://artlist.io",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:186",
+      "slug": "astro-seek-com",
+      "name": "Astro-Seek",
+      "category": "[\"Lifestyle & Entertainment\"]",
+      "summary": "Online calculators for astrology charts, horoscopes, and numerology.",
+      "g7j_url": "https://www.g7j.com/ai-tools/astro-seek-com",
+      "official_url": "https://astro-seek.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:197",
+      "slug": "amap-com",
+      "name": "AutoNavi",
+      "category": "[\"Lifestyle & Entertainment\"]",
+      "summary": "AutoNavi delivers online map services with location search and navigation.",
+      "g7j_url": "https://www.g7j.com/ai-tools/amap-com",
+      "official_url": "https://amap.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:63",
+      "slug": "autodesk-com",
+      "name": "Autodesk",
+      "category": "[\"Design & Art\", \"Video Creation\"]",
+      "summary": "Autodesk provides 3D design and engineering software for various industries.",
+      "g7j_url": "https://www.g7j.com/ai-tools/autodesk-com",
+      "official_url": "https://autodesk.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "Free"
+      }
+    },
+    {
+      "tool_id": "ai:248",
+      "slug": "avast-com",
+      "name": "Avast",
+      "category": "[\"Productivity & Office\", \"General & Other\"]",
+      "summary": "Free antivirus and VPN security software for devices.",
+      "g7j_url": "https://www.g7j.com/ai-tools/avast-com",
+      "official_url": "https://avast.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:171",
+      "slug": "blik-com",
+      "name": "BLIK",
+      "category": "[\"Business & Finance\"]",
+      "summary": "BLIK is an online payment service for purchases, transfers, and ATM withdrawals.",
+      "g7j_url": "https://www.g7j.com/ai-tools/blik-com",
+      "official_url": "https://blik.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:21765",
+      "slug": "bamboohr-com",
+      "name": "BambooHR",
+      "category": "[\"Productivity & Office\", \"Business & Finance\"]",
+      "summary": "BambooHR is HR software for hiring, payroll, benefits, and people management.",
+      "g7j_url": "https://www.g7j.com/ai-tools/bamboohr-com",
+      "official_url": "https://bamboohr.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$10 USD per employee/month for the Core plan"
+      }
+    },
+    {
+      "tool_id": "ai:151",
+      "slug": "bandlab-com",
+      "name": "BandLab",
+      "category": "[\"General & Other\"]",
+      "summary": "BandLab offers an AI tool for music creation and collaboration.",
+      "g7j_url": "https://www.g7j.com/ai-tools/bandlab-com",
+      "official_url": "https://bandlab.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:153",
+      "slug": "base44-com",
+      "name": "Base44",
+      "category": "[\"Coding & Development\", \"Platform & Infrastructure\"]",
+      "summary": "No-code AI platform that turns ideas into fully functional apps and websites.",
+      "g7j_url": "https://www.g7j.com/ai-tools/base44-com",
+      "official_url": "https://base44.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$80/mo"
+      }
+    },
+    {
+      "tool_id": "ai:97",
+      "slug": "beacons-ai",
+      "name": "Beacons",
+      "category": "[\"Marketing & Sales\", \"Social Media\"]",
+      "summary": "Beacons is a creator platform for link-in-bio pages and monetization.",
+      "g7j_url": "https://www.g7j.com/ai-tools/beacons-ai",
+      "official_url": "https://beacons.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:235",
+      "slug": "bio-site",
+      "name": "Bio Sites",
+      "category": "[\"Social Media\", \"Marketing & Sales\"]",
+      "summary": "Free link in bio tool for Instagram and TikTok by Squarespace.",
+      "g7j_url": "https://www.g7j.com/ai-tools/bio-site",
+      "official_url": "https://bio.site",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": "Free"
+      }
+    },
+    {
+      "tool_id": "ai:164",
+      "slug": "bitbucket-org",
+      "name": "Bitbucket",
+      "category": "[\"Coding & Development\", \"Platform & Infrastructure\"]",
+      "summary": "Bitbucket hosts Git code repositories, facilitates version control, and enables software collaboration.",
+      "g7j_url": "https://www.g7j.com/ai-tools/bitbucket-org",
+      "official_url": "https://bitbucket.org",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$0 for up to 5 users"
+      }
+    },
+    {
+      "tool_id": "ai:250",
+      "slug": "bitget-com",
+      "name": "Bitget",
+      "category": "[\"Business & Finance\", \"Platform & Infrastructure\"]",
+      "summary": "Universal exchange for trading crypto and global assets.",
+      "g7j_url": "https://www.g7j.com/ai-tools/bitget-com",
+      "official_url": "https://bitget.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:209",
+      "slug": "bybit-com",
+      "name": "Bybit",
+      "category": "[\"Business & Finance\"]",
+      "summary": "Cryptocurrency exchange offering spot, futures, staking, and NFT trading.",
+      "g7j_url": "https://www.g7j.com/ai-tools/bybit-com",
+      "official_url": "https://bybit.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:59",
+      "slug": "calendly-com",
+      "name": "Calendly",
+      "category": "[\"Productivity & Office\", \"Business & Finance\"]",
+      "summary": "Online scheduling platform that simplifies meeting and appointment booking",
+      "g7j_url": "https://www.g7j.com/ai-tools/calendly-com",
+      "official_url": "https://calendly.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$10/user/mo"
+      }
+    },
+    {
+      "tool_id": "ai:39",
+      "slug": "capcut-com",
+      "name": "CapCut",
+      "category": "[\"Video Creation\", \"Design & Art\", \"Social Media\"]",
+      "summary": "CapCut is an online AI editor for creating and enhancing photos and videos.",
+      "g7j_url": "https://www.g7j.com/ai-tools/capcut-com",
+      "official_url": "https://capcut.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:146",
+      "slug": "carrd-co",
+      "name": "Carrd",
+      "category": "[\"Design & Art\", \"Productivity & Office\"]",
+      "summary": "Carrd allows users to build simple, responsive one-page websites without coding.",
+      "g7j_url": "https://www.g7j.com/ai-tools/carrd-co",
+      "official_url": "https://carrd.co",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$19/year"
+      }
+    },
+    {
+      "tool_id": "ai:133",
+      "slug": "celtra-com",
+      "name": "Celtra",
+      "category": "[\"Marketing & Sales\", \"Design & Art\"]",
+      "summary": "Creative automation and performance management platform for digital advertising.",
+      "g7j_url": "https://www.g7j.com/ai-tools/celtra-com",
+      "official_url": "https://celtra.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "Custom Pricing"
+      }
+    },
+    {
+      "tool_id": "ai:10",
+      "slug": "character-ai",
+      "name": "Character",
+      "category": "[\"Chat & AI Assistants\", \"Lifestyle & Entertainment\"]",
+      "summary": "Platform for chatting with and creating customizable AI characters.",
+      "g7j_url": "https://www.g7j.com/ai-tools/character-ai",
+      "official_url": "https://character.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$9.99/mo"
+      }
+    },
+    {
+      "tool_id": "ai:102",
+      "slug": "z-ai",
+      "name": "Chat",
+      "category": "[\"Chat & AI Assistants\", \"Coding & Development\", \"Productivity & Office\"]",
+      "summary": "z.ai offers an AI chatbot and agent for answering questions and performing tasks.",
+      "g7j_url": "https://www.g7j.com/ai-tools/z-ai",
+      "official_url": "https://z.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:1",
+      "slug": "chatgpt-com",
+      "name": "ChatGPT",
+      "category": "[\"Text & Copywriting\", \"Image Generation\", \"Coding & Development\"]",
+      "summary": "An AI assistant for answering questions, writing, image creation, and coding.",
+      "g7j_url": "https://www.g7j.com/ai-tools/chatgpt-com",
+      "official_url": "https://chatgpt.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$20/mo"
+      }
+    },
+    {
+      "tool_id": "ai:157",
+      "slug": "chrome-google-com",
+      "name": "Chrome",
+      "category": "[\"General & Other\"]",
+      "summary": "Chrome is a web browser developed by Google for general use.",
+      "g7j_url": "https://www.g7j.com/ai-tools/chrome-google-com",
+      "official_url": "https://chrome.google.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:3",
+      "slug": "claude-ai",
+      "name": "Claude",
+      "category": "[\"Chat & AI Assistants\", \"Text & Copywriting\", \"Productivity & Office\"]",
+      "summary": "AI assistant for writing, analysis, coding, and conversational tasks.",
+      "g7j_url": "https://www.g7j.com/ai-tools/claude-ai",
+      "official_url": "https://claude.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$20/mo"
+      }
+    },
+    {
+      "tool_id": "ai:65",
+      "slug": "clickup-com",
+      "name": "ClickUp",
+      "category": "[\"Productivity & Office\"]",
+      "summary": "Work management platform for tasks, projects, documents, and team collaboration.",
+      "g7j_url": "https://www.g7j.com/ai-tools/clickup-com",
+      "official_url": "https://clickup.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$12/user/mo"
+      }
+    },
+    {
+      "tool_id": "ai:210",
+      "slug": "clideo-com",
+      "name": "Clideo",
+      "category": "[\"Video Creation\"]",
+      "summary": "Online tools for editing videos, images, and GIFs.",
+      "g7j_url": "https://www.g7j.com/ai-tools/clideo-com",
+      "official_url": "https://clideo.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:124",
+      "slug": "convertio-co",
+      "name": "Convertio",
+      "category": "[\"Productivity & Office\", \"General & Other\"]",
+      "summary": "Online file converter supporting 309+ formats including documents, images, and audio.",
+      "g7j_url": "https://www.g7j.com/ai-tools/convertio-co",
+      "official_url": "https://convertio.co",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$6/mo"
+      }
+    },
+    {
+      "tool_id": "ai:213",
+      "slug": "coupert-com",
+      "name": "Coupert",
+      "category": "[\"Marketing & Sales\", \"Lifestyle & Entertainment\"]",
+      "summary": "Service providing coupons, cashback, and shopping savings.",
+      "g7j_url": "https://www.g7j.com/ai-tools/coupert-com",
+      "official_url": "https://coupert.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:48",
+      "slug": "coursera-org",
+      "name": "Coursera",
+      "category": "[\"Education & Learning\"]",
+      "summary": "Coursera is an online learning platform offering courses and professional certificates.",
+      "g7j_url": "https://www.g7j.com/ai-tools/coursera-org",
+      "official_url": "https://coursera.org",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:249",
+      "slug": "coursiv-io",
+      "name": "Coursiv",
+      "category": "[\"Education & Learning\", \"Productivity & Office\"]",
+      "summary": "Online courses teaching AI skills and productivity tools to beginners.",
+      "g7j_url": "https://www.g7j.com/ai-tools/coursiv-io",
+      "official_url": "https://coursiv.io",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free Trial",
+        "starting_price": "$6.93"
+      }
+    },
+    {
+      "tool_id": "ai:159",
+      "slug": "ctrip-com",
+      "name": "Ctrip",
+      "category": "[\"Lifestyle & Entertainment\"]",
+      "summary": "Ctrip is an online platform for booking travel and business-related services.",
+      "g7j_url": "https://www.g7j.com/ai-tools/ctrip-com",
+      "official_url": "https://ctrip.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:111",
+      "slug": "cursor-com",
+      "name": "Cursor",
+      "category": "[\"General & Other\"]",
+      "summary": "AI tool for General & Other.",
+      "g7j_url": "https://www.g7j.com/ai-tools/cursor-com",
+      "official_url": "https://cursor.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$0/mo"
+      }
+    },
+    {
+      "tool_id": "ai:234",
+      "slug": "cutout-pro",
+      "name": "Cutout",
+      "category": "[\"Image Generation\", \"Video Creation\", \"Design & Art\"]",
+      "summary": "Cutout offers AI tools for image editing and video creation.",
+      "g7j_url": "https://www.g7j.com/ai-tools/cutout-pro",
+      "official_url": "https://cutout.pro",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:178",
+      "slug": "d2core-com",
+      "name": "D2Core",
+      "category": "[\"Gaming\", \"Data & Analytics\"]",
+      "summary": "D2Core is a community platform for Torchlight: Infinite.",
+      "g7j_url": "https://www.g7j.com/ai-tools/d2core-com",
+      "official_url": "https://d2core.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:150",
+      "slug": "dafont-com",
+      "name": "DaFont",
+      "category": "[\"Design & Art\"]",
+      "summary": "DaFont hosts an online archive for browsing and downloading freely available fonts.",
+      "g7j_url": "https://www.g7j.com/ai-tools/dafont-com",
+      "official_url": "https://dafont.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:16",
+      "slug": "deepl-com",
+      "name": "DeepL",
+      "category": "[\"Productivity & Office\", \"Audio & Speech\", \"Platform & Infrastructure\"]",
+      "summary": "AI platform for translating text, speech, and media with API access.",
+      "g7j_url": "https://www.g7j.com/ai-tools/deepl-com",
+      "official_url": "https://deepl.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$8.74/user/mo"
+      }
+    },
+    {
+      "tool_id": "ai:5",
+      "slug": "deepseek-com",
+      "name": "DeepSeek",
+      "category": "[\"Text & Copywriting\", \"Coding & Development\", \"Platform & Infrastructure\"]",
+      "summary": "AI chat, general-purpose models, and API access for developers.",
+      "g7j_url": "https://www.g7j.com/ai-tools/deepseek-com",
+      "official_url": "https://deepseek.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Free / API Pay-as-you-go"
+      }
+    },
+    {
+      "tool_id": "ai:145",
+      "slug": "desmos-com",
+      "name": "Desmos",
+      "category": "[\"Education & Learning\", \"Productivity & Office\"]",
+      "summary": "Online graphing and math calculators for education.",
+      "g7j_url": "https://www.g7j.com/ai-tools/desmos-com",
+      "official_url": "https://desmos.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:115",
+      "slug": "dingtalk-com",
+      "name": "DingTalk",
+      "category": "[\"Productivity & Office\", \"Platform & Infrastructure\"]",
+      "summary": "DingTalk offers enterprise collaboration and productivity solutions.",
+      "g7j_url": "https://www.g7j.com/ai-tools/dingtalk-com",
+      "official_url": "https://dingtalk.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:230",
+      "slug": "dola-com",
+      "name": "Dola AI",
+      "category": "[\"Chat & AI Assistants\", \"Text & Copywriting\", \"Coding & Development\"]",
+      "summary": "Dola AI provides an AI chat assistant for various tasks.",
+      "g7j_url": "https://www.g7j.com/ai-tools/dola-com",
+      "official_url": "https://dola.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:11",
+      "slug": "doubao-com",
+      "name": "Doubao",
+      "category": "[\"Video Creation\", \"Chat & AI Assistants\", \"Text & Copywriting\"]",
+      "summary": "Doubao provides AI assistance for chat, writing, translation, coding, and video generation.",
+      "g7j_url": "https://www.g7j.com/ai-tools/doubao-com",
+      "official_url": "https://doubao.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:165",
+      "slug": "jinritemai-com",
+      "name": "Douyin Store",
+      "category": "[\"Marketing & Sales\", \"Business & Finance\"]",
+      "summary": "Douyin Store is a desktop client for managing Douyin e-commerce stores.",
+      "g7j_url": "https://www.g7j.com/ai-tools/jinritemai-com",
+      "official_url": "https://jinritemai.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:131",
+      "slug": "drugs-com",
+      "name": "Drugs",
+      "category": "[\"Health & Medical\"]",
+      "summary": "Drugs provides peer-reviewed information on medications.",
+      "g7j_url": "https://www.g7j.com/ai-tools/drugs-com",
+      "official_url": "https://drugs.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:119",
+      "slug": "duck-ai",
+      "name": "Duck",
+      "category": "[\"Chat & AI Assistants\", \"Text & Copywriting\"]",
+      "summary": "Duck provides private AI chat access to multiple models without account requirements.",
+      "g7j_url": "https://www.g7j.com/ai-tools/duck-ai",
+      "official_url": "https://duck.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:37",
+      "slug": "duolingo-com",
+      "name": "Duolingo",
+      "category": "[\"Education & Learning\", \"Gaming\"]",
+      "summary": "Duolingo offers a gamified online platform for language learning with lessons and exercises.",
+      "g7j_url": "https://www.g7j.com/ai-tools/duolingo-com",
+      "official_url": "https://duolingo.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:194",
+      "slug": "pdfguru-com",
+      "name": "Edit PDF with PDF Guru",
+      "category": "[\"General & Other\"]",
+      "summary": "PDF Guru offers AI-powered tools for manipulating PDF documents.",
+      "g7j_url": "https://www.g7j.com/ai-tools/pdfguru-com",
+      "official_url": "https://pdfguru.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:225",
+      "slug": "elements-envato-com",
+      "name": "Elements",
+      "category": "[\"General & Other\"]",
+      "summary": "Elements offers a variety of digital assets for creative projects.",
+      "g7j_url": "https://www.g7j.com/ai-tools/elements-envato-com",
+      "official_url": "https://elements.envato.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:72",
+      "slug": "elevenlabs-io",
+      "name": "ElevenLabs",
+      "category": "[\"Audio & Speech\", \"Platform & Infrastructure\"]",
+      "summary": "AI platform for multilingual speech generation, voice agents, APIs, and SDKs.",
+      "g7j_url": "https://www.g7j.com/ai-tools/elevenlabs-io",
+      "official_url": "https://elevenlabs.io",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$1/mo"
+      }
+    },
+    {
+      "tool_id": "ai:125",
+      "slug": "emochi-com",
+      "name": "Emochi",
+      "category": "[\"Chat & AI Assistants\", \"Lifestyle & Entertainment\"]",
+      "summary": "Emochi offers AI character roleplay and companion chat experiences.",
+      "g7j_url": "https://www.g7j.com/ai-tools/emochi-com",
+      "official_url": "https://emochi.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:187",
+      "slug": "emojipedia-org",
+      "name": "Emojipedia",
+      "category": "[\"Lifestyle & Entertainment\", \"Education & Learning\"]",
+      "summary": "Reference site for emoji meanings, usage, and related information.",
+      "g7j_url": "https://www.g7j.com/ai-tools/emojipedia-org",
+      "official_url": "https://emojipedia.org",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:240",
+      "slug": "evernote-com",
+      "name": "Evernote",
+      "category": "[\"Productivity & Office\"]",
+      "summary": "Note-taking app for organizing ideas, projects, and to-do lists.",
+      "g7j_url": "https://www.g7j.com/ai-tools/evernote-com",
+      "official_url": "https://evernote.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:175",
+      "slug": "feedly-com",
+      "name": "Feedly Threat Intelligence",
+      "category": "[\"Platform & Infrastructure\", \"Data & Analytics\"]",
+      "summary": "Feedly Threat Intelligence platform collects and analyzes cyber threat intelligence.",
+      "g7j_url": "https://www.g7j.com/ai-tools/feedly-com",
+      "official_url": "https://feedly.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:191",
+      "slug": "flaticon-com",
+      "name": "Flaticon",
+      "category": "[\"Design & Art\"]",
+      "summary": "Large library of free and premium vector icons and stickers.",
+      "g7j_url": "https://www.g7j.com/ai-tools/flaticon-com",
+      "official_url": "https://flaticon.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:116",
+      "slug": "fliphtml5-com",
+      "name": "FlipHTML5",
+      "category": "[\"Design & Art\", \"Productivity & Office\", \"Marketing & Sales\"]",
+      "summary": "FlipHTML5 converts documents into interactive online flipbooks.",
+      "g7j_url": "https://www.g7j.com/ai-tools/fliphtml5-com",
+      "official_url": "https://fliphtml5.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:139",
+      "slug": "giphy-com",
+      "name": "GIPHY",
+      "category": "[\"Social Media\", \"Lifestyle & Entertainment\"]",
+      "summary": "Platform for discovering and sharing animated GIFs.",
+      "g7j_url": "https://www.g7j.com/ai-tools/giphy-com",
+      "official_url": "https://giphy.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:192",
+      "slug": "gptzero-me",
+      "name": "GPTZero",
+      "category": "[\"Productivity & Office\", \"Education & Learning\"]",
+      "summary": "Detects AI-generated text and provides sentence-level analysis.",
+      "g7j_url": "https://www.g7j.com/ai-tools/gptzero-me",
+      "official_url": "https://gptzero.me",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$9.99/mo"
+      }
+    },
+    {
+      "tool_id": "ai:105",
+      "slug": "gamma-app",
+      "name": "Gamma",
+      "category": "[\"General & Other\"]",
+      "summary": "AI tool for General & Other.",
+      "g7j_url": "https://www.g7j.com/ai-tools/gamma-app",
+      "official_url": "https://gamma.app",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$8/mo"
+      }
+    },
+    {
+      "tool_id": "ai:200",
+      "slug": "gate-com",
+      "name": "Gate",
+      "category": "[\"Business & Finance\"]",
+      "summary": "Gate operates as a digital asset exchange and financial services platform.",
+      "g7j_url": "https://www.g7j.com/ai-tools/gate-com",
+      "official_url": "https://gate.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:195",
+      "slug": "genspark-ai",
+      "name": "Genspark",
+      "category": "[\"Productivity & Office\", \"Design & Art\", \"Coding & Development\"]",
+      "summary": "Genspark provides an all-in-one AI workspace for various creative and productivity tasks.",
+      "g7j_url": "https://www.g7j.com/ai-tools/genspark-ai",
+      "official_url": "https://genspark.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:136",
+      "slug": "gettyimages-com",
+      "name": "Getty Images",
+      "category": "[\"Image Generation\", \"Design & Art\", \"Marketing & Sales\"]",
+      "summary": "Professional stock photo library for creative projects.",
+      "g7j_url": "https://www.g7j.com/ai-tools/gettyimages-com",
+      "official_url": "https://gettyimages.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:23150",
+      "slug": "github-copilot",
+      "name": "GitHub Copilot",
+      "category": "[\"Coding & Development\", \"Chat & AI Assistants\", \"Productivity & Office\"]",
+      "summary": "AI pair programmer and coding agent integrated natively into VS Code, JetBrains, Neovim, and GitHub.",
+      "g7j_url": "https://www.g7j.com/ai-tools/github-copilot",
+      "official_url": "https://github.com/features/copilot",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$10/mo"
+      }
+    },
+    {
+      "tool_id": "ai:23156",
+      "slug": "github-com",
+      "name": "GitHub Copilot",
+      "category": "[\"Coding & Development\", \"Chat & AI Assistants\", \"Productivity & Office\"]",
+      "summary": "GitHub Copilot is GitHub's AI coding assistant and autonomous coding agent built for individual developers and enterprise engineering teams.",
+      "g7j_url": "https://www.g7j.com/ai-tools/github-com",
+      "official_url": "https://github.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:168",
+      "slug": "gohighlevel-com",
+      "name": "GoHighLevel",
+      "category": "[\"Marketing & Sales\", \"Social Media\"]",
+      "summary": "GoHighLevel is an all-in-one sales and marketing platform for agencies.",
+      "g7j_url": "https://www.g7j.com/ai-tools/gohighlevel-com",
+      "official_url": "https://gohighlevel.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$0 for 14 days free trial"
+      }
+    },
+    {
+      "tool_id": "ai:23151",
+      "slug": "google-gemini",
+      "name": "Google Gemini",
+      "category": "[\"Chat & AI Assistants\", \"Text & Copywriting\", \"Coding & Development\"]",
+      "summary": "Google Gemini is Google's multimodal generative AI assistant powered by the Gemini model family.",
+      "g7j_url": "https://www.g7j.com/ai-tools/google-gemini",
+      "official_url": "https://gemini.google.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$19.99/mo"
+      }
+    },
+    {
+      "tool_id": "ai:23152",
+      "slug": "notebooklm",
+      "name": "Google NotebookLM",
+      "category": "[\"Productivity & Office\", \"Education & Learning\", \"Chat & AI Assistants\"]",
+      "summary": "Google NotebookLM is a source-grounded AI research and knowledge synthesis workspace built on Gemini.",
+      "g7j_url": "https://www.g7j.com/ai-tools/notebooklm",
+      "official_url": "https://notebooklm.google.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Free / $19.99/mo"
+      }
+    },
+    {
+      "tool_id": "ai:47",
+      "slug": "grammarly-com",
+      "name": "Grammarly",
+      "category": "[\"Text & Copywriting\", \"Productivity & Office\"]",
+      "summary": "AI writing assistant for grammar checking, rewriting, and text generation.",
+      "g7j_url": "https://www.g7j.com/ai-tools/grammarly-com",
+      "official_url": "https://grammarly.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$12/user/mo"
+      }
+    },
+    {
+      "tool_id": "ai:69",
+      "slug": "greenhouse-io",
+      "name": "Greenhouse",
+      "category": "[\"Business & Finance\", \"Productivity & Office\"]",
+      "summary": "Applicant tracking software and hiring platform",
+      "g7j_url": "https://www.g7j.com/ai-tools/greenhouse-io",
+      "official_url": "https://greenhouse.io",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "Custom Pricing"
+      }
+    },
+    {
+      "tool_id": "ai:8",
+      "slug": "grok-com",
+      "name": "Grok",
+      "category": "[\"Chat & AI Assistants\", \"Text & Copywriting\"]",
+      "summary": "An AI assistant for conversational question answering and text generation.",
+      "g7j_url": "https://www.g7j.com/ai-tools/grok-com",
+      "official_url": "https://grok.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$30/mo"
+      }
+    },
+    {
+      "tool_id": "ai:134",
+      "slug": "gumroad-com",
+      "name": "Gumroad",
+      "category": "[\"Marketing & Sales\", \"Business & Finance\"]",
+      "summary": "Gumroad enables creators to sell digital products online.",
+      "g7j_url": "https://www.g7j.com/ai-tools/gumroad-com",
+      "official_url": "https://gumroad.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:232",
+      "slug": "heygen-com",
+      "name": "HeyGen",
+      "category": "[\"Video Creation\", \"Image Generation\", \"Audio & Speech\"]",
+      "summary": "HeyGen creates AI avatar videos from text, images, or audio.",
+      "g7j_url": "https://www.g7j.com/ai-tools/heygen-com",
+      "official_url": "https://heygen.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:95",
+      "slug": "higgsfield-ai",
+      "name": "Higgsfield AI",
+      "category": "[\"Image Generation\", \"Video Creation\", \"Audio & Speech\"]",
+      "summary": "Creates and edits images, videos, and voice content using AI.",
+      "g7j_url": "https://www.g7j.com/ai-tools/higgsfield-ai",
+      "official_url": "https://higgsfield.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$9/mo"
+      }
+    },
+    {
+      "tool_id": "ai:176",
+      "slug": "hint-app",
+      "name": "Hint",
+      "category": "[\"Lifestyle & Entertainment\"]",
+      "summary": "Hint app offers personalized astrology and horoscope insights.",
+      "g7j_url": "https://www.g7j.com/ai-tools/hint-app",
+      "official_url": "https://hint.app",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$1/mo"
+      }
+    },
+    {
+      "tool_id": "ai:193",
+      "slug": "huaban-com",
+      "name": "HuaBan",
+      "category": "[\"Design & Art\"]",
+      "summary": "HuaBan is a platform for collecting design inspiration and visual materials.",
+      "g7j_url": "https://www.g7j.com/ai-tools/huaban-com",
+      "official_url": "https://huaban.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:49",
+      "slug": "hubspot-com",
+      "name": "HubSpot",
+      "category": "[\"Marketing & Sales\", \"Productivity & Office\"]",
+      "summary": "HubSpot is a business software platform for CRM, marketing, and sales.",
+      "g7j_url": "https://www.g7j.com/ai-tools/hubspot-com",
+      "official_url": "https://hubspot.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:92",
+      "slug": "huggingface-co",
+      "name": "Hugging Face",
+      "category": "[\"Platform & Infrastructure\", \"Coding & Development\"]",
+      "summary": "Open-source platform for AI models, datasets, applications, and collaboration.",
+      "g7j_url": "https://www.g7j.com/ai-tools/huggingface-co",
+      "official_url": "https://huggingface.co",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$9/mo"
+      }
+    },
+    {
+      "tool_id": "ai:142",
+      "slug": "ibm-com",
+      "name": "IBM",
+      "category": "[\"General & Other\"]",
+      "summary": "AI tool for General & Other.",
+      "g7j_url": "https://www.g7j.com/ai-tools/ibm-com",
+      "official_url": "https://ibm.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free Trial",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:21208",
+      "slug": "jstor-org",
+      "name": "JSTOR",
+      "category": "[\"Education & Learning\", \"Platform & Infrastructure\"]",
+      "summary": "JSTOR is a digital library for academic journals and books.",
+      "g7j_url": "https://www.g7j.com/ai-tools/jstor-org",
+      "official_url": "https://jstor.org",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:215",
+      "slug": "jianying-com",
+      "name": "Jianying",
+      "category": "[\"Video Creation\", \"Image Generation\", \"Audio & Speech\"]",
+      "summary": "Jianying offers AI-powered video editing and design tools.",
+      "g7j_url": "https://www.g7j.com/ai-tools/jianying-com",
+      "official_url": "https://jianying.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:208",
+      "slug": "kaggle-com",
+      "name": "Kaggle",
+      "category": "[\"Data & Analytics\", \"Coding & Development\", \"Education & Learning\"]",
+      "summary": "Platform for data science competitions, datasets, and machine learning resources.",
+      "g7j_url": "https://www.g7j.com/ai-tools/kaggle-com",
+      "official_url": "https://kaggle.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:127",
+      "slug": "kalshi-com",
+      "name": "Kalshi",
+      "category": "[\"Business & Finance\"]",
+      "summary": "Kalshi offers a regulated prediction market for real-world event contracts.",
+      "g7j_url": "https://www.g7j.com/ai-tools/kalshi-com",
+      "official_url": "https://kalshi.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:73",
+      "slug": "khanacademy-org",
+      "name": "Khan Academy",
+      "category": "[\"Education & Learning\"]",
+      "summary": "Khan Academy is an online learning platform offering free courses in math and science.",
+      "g7j_url": "https://www.g7j.com/ai-tools/khanacademy-org",
+      "official_url": "https://khanacademy.org",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:54",
+      "slug": "kimi-com",
+      "name": "Kimi",
+      "category": "[\"Coding & Development\", \"Productivity & Office\", \"Chat & AI Assistants\"]",
+      "summary": "AI agent assistant for coding, presentations, and knowledge work.",
+      "g7j_url": "https://www.g7j.com/ai-tools/kimi-com",
+      "official_url": "https://kimi.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Free"
+      }
+    },
+    {
+      "tool_id": "ai:188",
+      "slug": "kling-ai",
+      "name": "Kling AI",
+      "category": "[\"Video Creation\", \"Image Generation\"]",
+      "summary": "Generates AI videos and images from text, images, and references.",
+      "g7j_url": "https://www.g7j.com/ai-tools/kling-ai",
+      "official_url": "https://kling.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:155",
+      "slug": "kucoin-com",
+      "name": "KuCoin",
+      "category": "[\"Business & Finance\"]",
+      "summary": "KuCoin provides cryptocurrency exchange services for digital assets.",
+      "g7j_url": "https://www.g7j.com/ai-tools/kucoin-com",
+      "official_url": "https://kucoin.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:28",
+      "slug": "feishu-cn",
+      "name": "Lark",
+      "category": "[\"Productivity & Office\"]",
+      "summary": "Lark is a team collaboration suite integrating chat, documents, meetings, and AI for workflows.",
+      "g7j_url": "https://www.g7j.com/ai-tools/feishu-cn",
+      "official_url": "https://feishu.cn",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:226",
+      "slug": "leonardo-ai",
+      "name": "Leonardo AI",
+      "category": "[\"Image Generation\", \"Video Creation\", \"Design & Art\"]",
+      "summary": "Leonardo AI platform generates images, videos, and designs.",
+      "g7j_url": "https://www.g7j.com/ai-tools/leonardo-ai",
+      "official_url": "https://leonardo.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:21766",
+      "slug": "linear-app",
+      "name": "Linear",
+      "category": "[\"Productivity & Office\", \"Coding & Development\"]",
+      "summary": "Product development planning and issue tracking system",
+      "g7j_url": "https://www.g7j.com/ai-tools/linear-app",
+      "official_url": "https://linear.app",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$10/mo"
+      }
+    },
+    {
+      "tool_id": "ai:149",
+      "slug": "loom-com",
+      "name": "Loom",
+      "category": "[\"Video Creation\", \"Productivity & Office\"]",
+      "summary": "Records and shares screen videos with webcam and voice narration.",
+      "g7j_url": "https://www.g7j.com/ai-tools/loom-com",
+      "official_url": "https://loom.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$0 for Starter plan"
+      }
+    },
+    {
+      "tool_id": "ai:71",
+      "slug": "lovable-dev",
+      "name": "Lovable",
+      "category": "[\"Coding & Development\", \"Design & Art\"]",
+      "summary": "AI platform for building full-stack websites and applications with natural language",
+      "g7j_url": "https://www.g7j.com/ai-tools/lovable-dev",
+      "official_url": "https://lovable.dev",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$25/mo"
+      }
+    },
+    {
+      "tool_id": "ai:126",
+      "slug": "mexc-com",
+      "name": "MEXC",
+      "category": "[\"Business & Finance\"]",
+      "summary": "MEXC provides cryptocurrency trading and financial services online.",
+      "g7j_url": "https://www.g7j.com/ai-tools/mexc-com",
+      "official_url": "https://mexc.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:211",
+      "slug": "mgid-com",
+      "name": "MGID",
+      "category": "[\"Marketing & Sales\", \"Platform & Infrastructure\"]",
+      "summary": "Native and programmatic advertising platform for advertisers and publishers.",
+      "g7j_url": "https://www.g7j.com/ai-tools/mgid-com",
+      "official_url": "https://mgid.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:18",
+      "slug": "magnific-com",
+      "name": "Magnific AI",
+      "category": "[\"Image Generation\", \"Design & Art\"]",
+      "summary": "Magnific AI enhances image details with its generative AI tool for upscaling and image enhancement.",
+      "g7j_url": "https://www.g7j.com/ai-tools/magnific-com",
+      "official_url": "https://magnific.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$20/mo"
+      }
+    },
+    {
+      "tool_id": "ai:173",
+      "slug": "mailchimp-com",
+      "name": "Mailchimp",
+      "category": "[\"Marketing & Sales\"]",
+      "summary": "Email and SMS marketing platform with automation and customer analytics.",
+      "g7j_url": "https://www.g7j.com/ai-tools/mailchimp-com",
+      "official_url": "https://mailchimp.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$20/mo"
+      }
+    },
+    {
+      "tool_id": "ai:222",
+      "slug": "malwarebytes-com",
+      "name": "Malwarebytes",
+      "category": "[\"Platform & Infrastructure\"]",
+      "summary": "Malwarebytes provides cybersecurity solutions including antivirus and VPN.",
+      "g7j_url": "https://www.g7j.com/ai-tools/malwarebytes-com",
+      "official_url": "https://malwarebytes.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:121",
+      "slug": "manus-im",
+      "name": "Manus",
+      "category": "[\"Productivity & Office\", \"Platform & Infrastructure\"]",
+      "summary": "Manus is an AI agent for automating tasks and workflows.",
+      "g7j_url": "https://www.g7j.com/ai-tools/manus-im",
+      "official_url": "https://manus.im",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:163",
+      "slug": "marketbeat-com",
+      "name": "MarketBeat",
+      "category": "[\"Business & Finance\", \"Data & Analytics\"]",
+      "summary": "MarketBeat provides stock market news, ratings, financial data, and research tools.",
+      "g7j_url": "https://www.g7j.com/ai-tools/marketbeat-com",
+      "official_url": "https://marketbeat.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:182",
+      "slug": "matterport-com",
+      "name": "Matterport",
+      "category": "[\"Design & Art\", \"Productivity & Office\", \"General & Other\"]",
+      "summary": "3D camera and virtual tour platform for digitizing and sharing real spaces",
+      "g7j_url": "https://www.g7j.com/ai-tools/matterport-com",
+      "official_url": "https://matterport.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$1995/mo"
+      }
+    },
+    {
+      "tool_id": "ai:246",
+      "slug": "meituan-com",
+      "name": "Meituan",
+      "category": "[\"Lifestyle & Entertainment\", \"Business & Finance\"]",
+      "summary": "Local services and retail platform for businesses.",
+      "g7j_url": "https://www.g7j.com/ai-tools/meituan-com",
+      "official_url": "https://meituan.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:231",
+      "slug": "mercor-com",
+      "name": "Mercor",
+      "category": "[\"Platform & Infrastructure\", \"Business & Finance\"]",
+      "summary": "Provides human expertise and data for RLHF and AI agent training.",
+      "g7j_url": "https://www.g7j.com/ai-tools/mercor-com",
+      "official_url": "https://mercor.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "Custom Pricing"
+      }
+    },
+    {
+      "tool_id": "ai:80",
+      "slug": "meshy-ai",
+      "name": "Meshy",
+      "category": "[\"Design & Art\", \"Image Generation\"]",
+      "summary": "Generates exportable 3D models from text and images.",
+      "g7j_url": "https://www.g7j.com/ai-tools/meshy-ai",
+      "official_url": "https://meshy.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$16/mo"
+      }
+    },
+    {
+      "tool_id": "ai:98",
+      "slug": "meta-ai",
+      "name": "Meta AI",
+      "category": "[\"Chat & AI Assistants\"]",
+      "summary": "Meta’s AI-powered conversational assistant.",
+      "g7j_url": "https://www.g7j.com/ai-tools/meta-ai",
+      "official_url": "https://meta.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": "Free"
+      }
+    },
+    {
+      "tool_id": "ai:30",
+      "slug": "azure-com",
+      "name": "Microsoft Azure",
+      "category": "[\"Platform & Infrastructure\"]",
+      "summary": "Microsoft Azure is a cloud platform providing computing, AI, storage, and developer services.",
+      "g7j_url": "https://www.g7j.com/ai-tools/azure-com",
+      "official_url": "https://azure.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:152",
+      "slug": "explore-microsoft-com",
+      "name": "Microsoft Edge",
+      "category": "[\"Productivity & Office\", \"Platform & Infrastructure\"]",
+      "summary": "Microsoft Edge is a web browser with integrated productivity and security features.",
+      "g7j_url": "https://www.g7j.com/ai-tools/explore-microsoft-com",
+      "official_url": "https://explore.microsoft.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:223",
+      "slug": "midjourney-com",
+      "name": "Midjourney",
+      "category": "[\"Image Generation\"]",
+      "summary": "AI tool for generating and editing images from text prompts.",
+      "g7j_url": "https://www.g7j.com/ai-tools/midjourney-com",
+      "official_url": "https://midjourney.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$10/mo"
+      }
+    },
+    {
+      "tool_id": "ai:88",
+      "slug": "miro-com",
+      "name": "Miro",
+      "category": "[\"Productivity & Office\", \"Design & Art\", \"Business & Finance\"]",
+      "summary": "Visual workspace for team collaboration, brainstorming, and product development.",
+      "g7j_url": "https://www.g7j.com/ai-tools/miro-com",
+      "official_url": "https://miro.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$8/user/mo"
+      }
+    },
+    {
+      "tool_id": "ai:244",
+      "slug": "mistral-ai",
+      "name": "Mistral",
+      "category": "[\"Platform & Infrastructure\", \"Chat & AI Assistants\", \"Coding & Development\"]",
+      "summary": "Platform for customizing and deploying AI models and assistants.",
+      "g7j_url": "https://www.g7j.com/ai-tools/mistral-ai",
+      "official_url": "https://mistral.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$14.99/mo"
+      }
+    },
+    {
+      "tool_id": "ai:177",
+      "slug": "monkeytype-com",
+      "name": "Monkeytype",
+      "category": "[\"Education & Learning\", \"Lifestyle & Entertainment\"]",
+      "summary": "Monkeytype is a minimalistic typing speed test with progress tracking.",
+      "g7j_url": "https://www.g7j.com/ai-tools/monkeytype-com",
+      "official_url": "https://monkeytype.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:206",
+      "slug": "myheritage-com",
+      "name": "Myheritage",
+      "category": "[\"General & Other\"]",
+      "summary": "AI-driven tool for general and other purposes.",
+      "g7j_url": "https://www.g7j.com/ai-tools/myheritage-com",
+      "official_url": "https://myheritage.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:61",
+      "slug": "nvidia-com",
+      "name": "NVIDIA",
+      "category": "[\"General & Other\"]",
+      "summary": "AI tool for General & Other.",
+      "g7j_url": "https://www.g7j.com/ai-tools/nvidia-com",
+      "official_url": "https://nvidia.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Enterprise / API"
+      }
+    },
+    {
+      "tool_id": "ai:189",
+      "slug": "namecheap-com",
+      "name": "Namecheap",
+      "category": "[\"Platform & Infrastructure\", \"Business & Finance\"]",
+      "summary": "Domain registrar offering domains, hosting, and SSL certificates.",
+      "g7j_url": "https://www.g7j.com/ai-tools/namecheap-com",
+      "official_url": "https://namecheap.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:241",
+      "slug": "notegpt-io",
+      "name": "NoteGPT",
+      "category": "[\"Education & Learning\", \"Productivity & Office\", \"Text & Copywriting\"]",
+      "summary": "NoteGPT is an AI learning assistant for summarizing and writing.",
+      "g7j_url": "https://www.g7j.com/ai-tools/notegpt-io",
+      "official_url": "https://notegpt.io",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:198",
+      "slug": "ollama-com",
+      "name": "Ollama",
+      "category": "[\"Coding & Development\", \"Platform & Infrastructure\"]",
+      "summary": "A platform for running and building applications with open models locally.",
+      "g7j_url": "https://www.g7j.com/ai-tools/ollama-com",
+      "official_url": "https://ollama.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free Trial",
+        "starting_price": "$500/mo"
+      }
+    },
+    {
+      "tool_id": "ai:227",
+      "slug": "omnicalculator-com",
+      "name": "Omni Calculator",
+      "category": "[\"General & Other\", \"Lifestyle & Entertainment\", \"Education & Learning\"]",
+      "summary": "Thousands of free online calculators for math, science, health, and finance",
+      "g7j_url": "https://www.g7j.com/ai-tools/omnicalculator-com",
+      "official_url": "https://omnicalculator.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": "Free"
+      }
+    },
+    {
+      "tool_id": "ai:9",
+      "slug": "openai-com",
+      "name": "OpenAI",
+      "category": "[\"General & Other\"]",
+      "summary": "AI tool for General & Other.",
+      "g7j_url": "https://www.g7j.com/ai-tools/openai-com",
+      "official_url": "https://openai.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Usage-Based",
+        "starting_price": "API Pay-as-you-go"
+      }
+    },
+    {
+      "tool_id": "ai:243",
+      "slug": "openart-ai",
+      "name": "OpenArt",
+      "category": "[\"Image Generation\", \"Video Creation\", \"Audio & Speech\"]",
+      "summary": "Online AI platform for generating images, videos, and music.",
+      "g7j_url": "https://www.g7j.com/ai-tools/openart-ai",
+      "official_url": "https://openart.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:196",
+      "slug": "opencode-ai",
+      "name": "OpenCode",
+      "category": "[\"Coding & Development\", \"Platform & Infrastructure\"]",
+      "summary": "Open-source AI coding agent for assisting with software development.",
+      "g7j_url": "https://www.g7j.com/ai-tools/opencode-ai",
+      "official_url": "https://opencode.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$10/mo"
+      }
+    },
+    {
+      "tool_id": "ai:128",
+      "slug": "openrouter-ai",
+      "name": "OpenRouter",
+      "category": "[\"Platform & Infrastructure\", \"Coding & Development\", \"Text & Copywriting\"]",
+      "summary": "Unified interface for accessing and comparing large language models and prices.",
+      "g7j_url": "https://www.g7j.com/ai-tools/openrouter-ai",
+      "official_url": "https://openrouter.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$10/mo"
+      }
+    },
+    {
+      "tool_id": "ai:45",
+      "slug": "ourdream-ai",
+      "name": "OurDream",
+      "category": "[\"Chat & AI Assistants\", \"Lifestyle & Entertainment\"]",
+      "summary": "OurDream is an AI roleplay platform with chat and media sharing features.",
+      "g7j_url": "https://www.g7j.com/ai-tools/ourdream-ai",
+      "official_url": "https://ourdream.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:183",
+      "slug": "outlier-ai",
+      "name": "Outlier AI",
+      "category": "[\"Platform & Infrastructure\", \"Business & Finance\"]",
+      "summary": "Connects expert freelancers with AI training tasks.",
+      "g7j_url": "https://www.g7j.com/ai-tools/outlier-ai",
+      "official_url": "https://outlier.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:130",
+      "slug": "pdf24-org",
+      "name": "PDF24",
+      "category": "[\"Productivity & Office\"]",
+      "summary": "PDF24 offers free online tools for PDF file management.",
+      "g7j_url": "https://www.g7j.com/ai-tools/pdf24-org",
+      "official_url": "https://pdf24.org",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:185",
+      "slug": "paradox-ai",
+      "name": "Paradox",
+      "category": "[\"Business & Finance\", \"Productivity & Office\"]",
+      "summary": "Conversational AI software for automating hiring workflows.",
+      "g7j_url": "https://www.g7j.com/ai-tools/paradox-ai",
+      "official_url": "https://paradox.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:99",
+      "slug": "perchance-org",
+      "name": "Perchance",
+      "category": "[\"Coding & Development\", \"Text & Copywriting\", \"Lifestyle & Entertainment\"]",
+      "summary": "Perchance allows users to create and share customizable random text generators online.",
+      "g7j_url": "https://www.g7j.com/ai-tools/perchance-org",
+      "official_url": "https://perchance.org",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:15",
+      "slug": "perplexity-ai",
+      "name": "Perplexity",
+      "category": "[\"Text & Copywriting\", \"Productivity & Office\"]",
+      "summary": "AI search and research assistant that generates cited answers from web sources.",
+      "g7j_url": "https://www.g7j.com/ai-tools/perplexity-ai",
+      "official_url": "https://perplexity.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$20/mo"
+      }
+    },
+    {
+      "tool_id": "ai:137",
+      "slug": "photopea-com",
+      "name": "Photopea",
+      "category": "[\"Design & Art\", \"Productivity & Office\"]",
+      "summary": "Online photo editor for editing and manipulating images.",
+      "g7j_url": "https://www.g7j.com/ai-tools/photopea-com",
+      "official_url": "https://photopea.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:129",
+      "slug": "photoroom-com",
+      "name": "Photoroom",
+      "category": "[\"Image Generation\", \"Design & Art\", \"Marketing & Sales\"]",
+      "summary": "Photoroom uses AI to create professional e-commerce visuals and listings.",
+      "g7j_url": "https://www.g7j.com/ai-tools/photoroom-com",
+      "official_url": "https://photoroom.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:140",
+      "slug": "picsart-com",
+      "name": "Picsart",
+      "category": "[\"Design & Art\", \"Image Generation\", \"Video Creation\"]",
+      "summary": "Creative platform with AI tools for image and video creation.",
+      "g7j_url": "https://www.g7j.com/ai-tools/picsart-com",
+      "official_url": "https://picsart.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$15/mo"
+      }
+    },
+    {
+      "tool_id": "ai:179",
+      "slug": "pinduoduo-com",
+      "name": "Pinduoduo",
+      "category": "[\"Lifestyle & Entertainment\", \"Business & Finance\"]",
+      "summary": "Pinduoduo is a social e-commerce platform for group buying and online shopping.",
+      "g7j_url": "https://www.g7j.com/ai-tools/pinduoduo-com",
+      "official_url": "https://pinduoduo.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:228",
+      "slug": "pixai-art",
+      "name": "PixAI",
+      "category": "[\"Image Generation\", \"Design & Art\"]",
+      "summary": "PixAI generates anime AI art with prompts and models.",
+      "g7j_url": "https://www.g7j.com/ai-tools/pixai-art",
+      "official_url": "https://pixai.art",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:219",
+      "slug": "pixelcut-ai",
+      "name": "Pixelcut",
+      "category": "[\"Design & Art\", \"Image Generation\"]",
+      "summary": "AI photo editor for creating and enhancing visual content.",
+      "g7j_url": "https://www.g7j.com/ai-tools/pixelcut-ai",
+      "official_url": "https://pixelcut.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$8/mo"
+      }
+    },
+    {
+      "tool_id": "ai:220",
+      "slug": "pixlr-com",
+      "name": "Pixlr",
+      "category": "[\"Design & Art\", \"Image Generation\", \"Video Creation\"]",
+      "summary": "Pixlr provides online photo editing with AI-driven features.",
+      "g7j_url": "https://www.g7j.com/ai-tools/pixlr-com",
+      "official_url": "https://pixlr.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$2.49/month"
+      }
+    },
+    {
+      "tool_id": "ai:87",
+      "slug": "plaid-com",
+      "name": "Plaid",
+      "category": "[\"Platform & Infrastructure\", \"Business & Finance\", \"Coding & Development\"]",
+      "summary": "API platform connecting financial data to apps and fintech services securely",
+      "g7j_url": "https://www.g7j.com/ai-tools/plaid-com",
+      "official_url": "https://plaid.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Free"
+      }
+    },
+    {
+      "tool_id": "ai:160",
+      "slug": "platform-openai-com",
+      "name": "Platform",
+      "category": "[\"General & Other\"]",
+      "summary": "Platform.openai.com provides access to various AI tools and services.",
+      "g7j_url": "https://www.g7j.com/ai-tools/platform-openai-com",
+      "official_url": "https://platform.openai.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:218",
+      "slug": "plati-market",
+      "name": "Plati.Market",
+      "category": "[\"Gaming\", \"Lifestyle & Entertainment\", \"General & Other\"]",
+      "summary": "Plati.Market is a marketplace for gaming and software related items.",
+      "g7j_url": "https://www.g7j.com/ai-tools/plati-market",
+      "official_url": "https://plati.market",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:29",
+      "slug": "polybuzz-ai",
+      "name": "Polybuzz",
+      "category": "[\"Chat & AI Assistants\", \"Lifestyle & Entertainment\"]",
+      "summary": "Polybuzz AI offers a free chat platform with 20 million character limit for roleplay and companionship.",
+      "g7j_url": "https://www.g7j.com/ai-tools/polybuzz-ai",
+      "official_url": "https://polybuzz.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:236",
+      "slug": "postimg-cc",
+      "name": "Postimages",
+      "category": "[\"Platform & Infrastructure\"]",
+      "summary": "Free image hosting and uploading with website and forum integration.",
+      "g7j_url": "https://www.g7j.com/ai-tools/postimg-cc",
+      "official_url": "https://postimg.cc",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$3.49/mo"
+      }
+    },
+    {
+      "tool_id": "ai:120",
+      "slug": "prolific-com",
+      "name": "Prolific",
+      "category": "[\"Data & Analytics\", \"Platform & Infrastructure\"]",
+      "summary": "Prolific collects high-quality human data for research studies.",
+      "g7j_url": "https://www.g7j.com/ai-tools/prolific-com",
+      "official_url": "https://prolific.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:169",
+      "slug": "quickbooks-intuit-com",
+      "name": "Quickbooks",
+      "category": "[\"General & Other\"]",
+      "summary": "Quickbooks offers AI-driven accounting solutions for businesses.",
+      "g7j_url": "https://www.g7j.com/ai-tools/quickbooks-intuit-com",
+      "official_url": "https://quickbooks.intuit.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$38/user/mo"
+      }
+    },
+    {
+      "tool_id": "ai:76",
+      "slug": "quillbot-com",
+      "name": "QuillBot",
+      "category": "[\"Text & Copywriting\", \"Education & Learning\", \"Productivity & Office\"]",
+      "summary": "AI writing tools for paraphrasing, grammar checking, tone analysis, and fluency improvement.",
+      "g7j_url": "https://www.g7j.com/ai-tools/quillbot-com",
+      "official_url": "https://quillbot.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$4.17/mo"
+      }
+    },
+    {
+      "tool_id": "ai:42",
+      "slug": "quizlet-com",
+      "name": "Quizlet",
+      "category": "[\"Education & Learning\"]",
+      "summary": "Quizlet provides an online learning platform with digital flashcards and quizzes.",
+      "g7j_url": "https://www.g7j.com/ai-tools/quizlet-com",
+      "official_url": "https://quizlet.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:62",
+      "slug": "qwen-ai",
+      "name": "Qwen",
+      "category": "[\"Chat & AI Assistants\", \"Image Generation\", \"Productivity & Office\"]",
+      "summary": "AI platform offering chatbot, image generation, video understanding, and document processing.",
+      "g7j_url": "https://www.g7j.com/ai-tools/qwen-ai",
+      "official_url": "https://qwen.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Free / API"
+      }
+    },
+    {
+      "tool_id": "ai:245",
+      "slug": "xiaohuanxiong-com",
+      "name": "Raccoon AI Assistant",
+      "category": "[\"Coding & Development\", \"Productivity & Office\", \"Data & Analytics\"]",
+      "summary": "AI copilot for coding, data analysis, and productivity.",
+      "g7j_url": "https://www.g7j.com/ai-tools/xiaohuanxiong-com",
+      "official_url": "https://xiaohuanxiong.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$29.90/mo"
+      }
+    },
+    {
+      "tool_id": "ai:180",
+      "slug": "replit-com",
+      "name": "Replit",
+      "category": "[\"Coding & Development\", \"Platform & Infrastructure\"]",
+      "summary": "Replit is a cloud-based platform for collaborative coding and app deployment.",
+      "g7j_url": "https://www.g7j.com/ai-tools/replit-com",
+      "official_url": "https://replit.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$20/mo"
+      }
+    },
+    {
+      "tool_id": "ai:207",
+      "slug": "rippling-com",
+      "name": "Rippling",
+      "category": "[\"Business & Finance\", \"Productivity & Office\"]",
+      "summary": "Workforce management platform integrating HR, IT, and finance operations.",
+      "g7j_url": "https://www.g7j.com/ai-tools/rippling-com",
+      "official_url": "https://rippling.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:217",
+      "slug": "rocketreach-co",
+      "name": "RocketReach",
+      "category": "[\"Marketing & Sales\"]",
+      "summary": "RocketReach identifies professional contact details for sales and marketing.",
+      "g7j_url": "https://www.g7j.com/ai-tools/rocketreach-co",
+      "official_url": "https://rocketreach.co",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$27/mo"
+      }
+    },
+    {
+      "tool_id": "ai:229",
+      "slug": "ru-tradingview-com",
+      "name": "Ru",
+      "category": "[\"General & Other\"]",
+      "summary": "Ru offers AI tools for general applications.",
+      "g7j_url": "https://www.g7j.com/ai-tools/ru-tradingview-com",
+      "official_url": "https://ru.tradingview.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:147",
+      "slug": "seaart-ai",
+      "name": "SeaArt AI",
+      "category": "[\"Image Generation\", \"Video Creation\", \"Chat & AI Assistants\"]",
+      "summary": "SeaArt AI is an AI platform for creating art, video, audio, and chat content.",
+      "g7j_url": "https://www.g7j.com/ai-tools/seaart-ai",
+      "official_url": "https://seaart.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:212",
+      "slug": "secrets-ai",
+      "name": "Secrets AI",
+      "category": "[\"Chat & AI Assistants\", \"Lifestyle & Entertainment\"]",
+      "summary": "Secrets AI hosts a collection of customizable digital personas designed for round-the-clock conversational engagement.",
+      "g7j_url": "https://www.g7j.com/ai-tools/secrets-ai",
+      "official_url": "https://secrets.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:184",
+      "slug": "semrush-com",
+      "name": "Semrush",
+      "category": "[\"Marketing & Sales\", \"Social Media\", \"Data & Analytics\"]",
+      "summary": "Marketing analytics platform for SEO, advertising, and social media.",
+      "g7j_url": "https://www.g7j.com/ai-tools/semrush-com",
+      "official_url": "https://semrush.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$117/mo"
+      }
+    },
+    {
+      "tool_id": "ai:74",
+      "slug": "slideshare-net",
+      "name": "SlideShare",
+      "category": "[\"Productivity & Office\", \"Education & Learning\", \"Social Media\"]",
+      "summary": "SlideShare is an online platform for sharing and browsing presentations and professional content.",
+      "g7j_url": "https://www.g7j.com/ai-tools/slideshare-net",
+      "official_url": "https://slideshare.net",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:46",
+      "slug": "smallpdf-com",
+      "name": "Smallpdf",
+      "category": "[\"Productivity & Office\"]",
+      "summary": "Smallpdf offers online tools for converting, editing, and managing PDF files.",
+      "g7j_url": "https://www.g7j.com/ai-tools/smallpdf-com",
+      "official_url": "https://smallpdf.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:144",
+      "slug": "sogou-com",
+      "name": "Sogou",
+      "category": "[\"General & Other\"]",
+      "summary": "Web search engine for Chinese, English, and specialized content.",
+      "g7j_url": "https://www.g7j.com/ai-tools/sogou-com",
+      "official_url": "https://sogou.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:26",
+      "slug": "suno-com",
+      "name": "Suno",
+      "category": "[\"General & Other\"]",
+      "summary": "AI tool for General & Other.",
+      "g7j_url": "https://www.g7j.com/ai-tools/suno-com",
+      "official_url": "https://suno.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$10/month"
+      }
+    },
+    {
+      "tool_id": "ai:83",
+      "slug": "supabase-com",
+      "name": "Supabase",
+      "category": "[\"General & Other\"]",
+      "summary": "AI tool for General & Other.",
+      "g7j_url": "https://www.g7j.com/ai-tools/supabase-com",
+      "official_url": "https://supabase.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$0.02/mo"
+      }
+    },
+    {
+      "tool_id": "ai:172",
+      "slug": "tally-so",
+      "name": "Tally",
+      "category": "[\"Productivity & Office\", \"Marketing & Sales\"]",
+      "summary": "No-code tool for creating and publishing online forms.",
+      "g7j_url": "https://www.g7j.com/ai-tools/tally-so",
+      "official_url": "https://tally.so",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$24/mo"
+      }
+    },
+    {
+      "tool_id": "ai:238",
+      "slug": "teachable-com",
+      "name": "Teachable",
+      "category": "[\"Education & Learning\", \"Business & Finance\", \"Productivity & Office\"]",
+      "summary": "Platform to build and sell online courses, coaching, and memberships",
+      "g7j_url": "https://www.g7j.com/ai-tools/teachable-com",
+      "official_url": "https://teachable.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$1/mo"
+      }
+    },
+    {
+      "tool_id": "ai:141",
+      "slug": "temp-mail-org",
+      "name": "Temp Mail",
+      "category": "[\"Productivity & Office\", \"General & Other\"]",
+      "summary": "Disposable email service for inbox protection.",
+      "g7j_url": "https://www.g7j.com/ai-tools/temp-mail-org",
+      "official_url": "https://temp-mail.org",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:247",
+      "slug": "apollo-io",
+      "name": "The AI GTM System for Go",
+      "category": "[\"Marketing & Sales\"]",
+      "summary": "B2B sales platform for prospecting, lead generation, and automation",
+      "g7j_url": "https://www.g7j.com/ai-tools/apollo-io",
+      "official_url": "https://apollo.io",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$49/mo"
+      }
+    },
+    {
+      "tool_id": "ai:56",
+      "slug": "monday-com",
+      "name": "The AI Workspace for People & Agents",
+      "category": "[\"Productivity & Office\"]",
+      "summary": "Work management platform for projects, tasks, and team collaboration.",
+      "g7j_url": "https://www.g7j.com/ai-tools/monday-com",
+      "official_url": "https://monday.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$12/user/mo"
+      }
+    },
+    {
+      "tool_id": "ai:205",
+      "slug": "time-is",
+      "name": "Time",
+      "category": "[\"Lifestyle & Entertainment\", \"General & Other\"]",
+      "summary": "Provides exact current time for 7 million locations using atomic clock synchronization.",
+      "g7j_url": "https://www.g7j.com/ai-tools/time-is",
+      "official_url": "https://time.is",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:161",
+      "slug": "todoist-com",
+      "name": "Todoist",
+      "category": "[\"General & Other\"]",
+      "summary": "AI tool for General & Other.",
+      "g7j_url": "https://www.g7j.com/ai-tools/todoist-com",
+      "official_url": "https://todoist.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$7/mo"
+      }
+    },
+    {
+      "tool_id": "ai:156",
+      "slug": "tripo3d-ai",
+      "name": "Tripo 3D",
+      "category": "[\"Design & Art\"]",
+      "summary": "Tripo 3D AI offers an AI workspace for generating 3D models from text and images.",
+      "g7j_url": "https://www.g7j.com/ai-tools/tripo3d-ai",
+      "official_url": "https://tripo3d.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:132",
+      "slug": "truecaller-com",
+      "name": "Truecaller",
+      "category": "[\"General & Other\"]",
+      "summary": "Truecaller identifies unknown callers and blocks spam calls.",
+      "g7j_url": "https://www.g7j.com/ai-tools/truecaller-com",
+      "official_url": "https://truecaller.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:154",
+      "slug": "truthsocial-com",
+      "name": "Truth Social",
+      "category": "[\"Social Media\"]",
+      "summary": "Truth Social is a social networking platform for content publishing and community engagement.",
+      "g7j_url": "https://www.g7j.com/ai-tools/truthsocial-com",
+      "official_url": "https://truthsocial.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:90",
+      "slug": "turboscribe-ai",
+      "name": "TurboScribe",
+      "category": "[\"Audio & Speech\"]",
+      "summary": "Online tool for transcribing audio and video into text.",
+      "g7j_url": "https://www.g7j.com/ai-tools/turboscribe-ai",
+      "official_url": "https://turboscribe.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$10/mo"
+      }
+    },
+    {
+      "tool_id": "ai:233",
+      "slug": "turnitin-com",
+      "name": "Turnitin",
+      "category": "[\"Education & Learning\", \"Productivity & Office\"]",
+      "summary": "Academic integrity platform for plagiarism detection and grading feedback",
+      "g7j_url": "https://www.g7j.com/ai-tools/turnitin-com",
+      "official_url": "https://turnitin.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "Custom Pricing"
+      }
+    },
+    {
+      "tool_id": "ai:79",
+      "slug": "typeform-com",
+      "name": "Typeform",
+      "category": "[\"Productivity & Office\", \"Marketing & Sales\"]",
+      "summary": "Online form builder with AI-powered automated workflows.",
+      "g7j_url": "https://www.g7j.com/ai-tools/typeform-com",
+      "official_url": "https://typeform.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$28/mo"
+      }
+    },
+    {
+      "tool_id": "ai:31",
+      "slug": "udemy-com",
+      "name": "Udemy",
+      "category": "[\"Education & Learning\"]",
+      "summary": "Udemy is an online learning platform offering courses for skill development across various topics.",
+      "g7j_url": "https://www.g7j.com/ai-tools/udemy-com",
+      "official_url": "https://udemy.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:167",
+      "slug": "use-ai",
+      "name": "Use AI",
+      "category": "[\"Productivity & Office\", \"Text & Copywriting\"]",
+      "summary": "Use AI integrates multiple AI models for web research and task completion.",
+      "g7j_url": "https://www.g7j.com/ai-tools/use-ai",
+      "official_url": "https://use.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:143",
+      "slug": "vsco-co",
+      "name": "VSCO",
+      "category": "[\"Design & Art\", \"Social Media\"]",
+      "summary": "Social platform for photo editing and creator networking.",
+      "g7j_url": "https://www.g7j.com/ai-tools/vsco-co",
+      "official_url": "https://vsco.co",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:174",
+      "slug": "venice-ai",
+      "name": "Venice",
+      "category": "[\"Text & Copywriting\", \"Image Generation\", \"Video Creation\"]",
+      "summary": "Venice AI platform generates text, images, characters, and video content.",
+      "g7j_url": "https://www.g7j.com/ai-tools/venice-ai",
+      "official_url": "https://venice.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:82",
+      "slug": "vercel-com",
+      "name": "Vercel",
+      "category": "[\"General & Other\"]",
+      "summary": "AI tool for General & Other.",
+      "g7j_url": "https://www.g7j.com/ai-tools/vercel-com",
+      "official_url": "https://vercel.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$20/user/mo"
+      }
+    },
+    {
+      "tool_id": "ai:38",
+      "slug": "vimeo-com",
+      "name": "Vimeo",
+      "category": "[\"Video Creation\"]",
+      "summary": "Vimeo is a platform for creating, managing, and sharing videos with advanced AI features.",
+      "g7j_url": "https://www.g7j.com/ai-tools/vimeo-com",
+      "official_url": "https://vimeo.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:138",
+      "slug": "virustotal-com",
+      "name": "VirusTotal",
+      "category": "[\"Data & Analytics\", \"Platform & Infrastructure\", \"General & Other\"]",
+      "summary": "Online security scanner using multiple antivirus engines.",
+      "g7j_url": "https://www.g7j.com/ai-tools/virustotal-com",
+      "official_url": "https://virustotal.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:77",
+      "slug": "visualstudio-com",
+      "name": "Visual Studio",
+      "category": "[\"Coding & Development\"]",
+      "summary": "Visual Studio offers an integrated development environment for coding applications across various platforms.",
+      "g7j_url": "https://www.g7j.com/ai-tools/visualstudio-com",
+      "official_url": "https://visualstudio.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$45/user/mo"
+      }
+    },
+    {
+      "tool_id": "ai:242",
+      "slug": "vocalremover-org",
+      "name": "Vocal Remover and Isolation",
+      "category": "[\"Audio & Speech\"]",
+      "summary": "AI tool for separating vocals and instrumentals from music.",
+      "g7j_url": "https://www.g7j.com/ai-tools/vocalremover-org",
+      "official_url": "https://vocalremover.org",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:148",
+      "slug": "w3schools-com",
+      "name": "W3Schools",
+      "category": "[\"Education & Learning\", \"Coding & Development\"]",
+      "summary": "W3Schools provides online tutorials and examples for web development and programming languages.",
+      "g7j_url": "https://www.g7j.com/ai-tools/w3schools-com",
+      "official_url": "https://w3schools.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$1995 one-time"
+      }
+    },
+    {
+      "tool_id": "ai:64",
+      "slug": "wps-com",
+      "name": "WPS Office",
+      "category": "[\"Productivity & Office\"]",
+      "summary": "Office suite for creating, editing, converting, and collaborating on documents, spreadsheets, presentations, and PDFs.",
+      "g7j_url": "https://www.g7j.com/ai-tools/wps-com",
+      "official_url": "https://wps.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": "Free"
+      }
+    },
+    {
+      "tool_id": "ai:224",
+      "slug": "wanderboat-ai",
+      "name": "Wanderboat",
+      "category": "[\"Lifestyle & Entertainment\"]",
+      "summary": "Wanderboat uses AI to assist with travel planning and destination discovery.",
+      "g7j_url": "https://www.g7j.com/ai-tools/wanderboat-ai",
+      "official_url": "https://wanderboat.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:103",
+      "slug": "wayground-com",
+      "name": "Wayground",
+      "category": "[\"Education & Learning\"]",
+      "summary": "Interactive quizzes, teaching resources, and AI tools for educators.",
+      "g7j_url": "https://www.g7j.com/ai-tools/wayground-com",
+      "official_url": "https://wayground.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": "Free"
+      }
+    },
+    {
+      "tool_id": "ai:221",
+      "slug": "python-org",
+      "name": "Welcome to Python.org",
+      "category": "[\"General & Other\"]",
+      "summary": "Python.org is the official resource for the Python programming language.",
+      "g7j_url": "https://www.g7j.com/ai-tools/python-org",
+      "official_url": "https://python.org",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:170",
+      "slug": "whop-com",
+      "name": "Whop",
+      "category": "[\"Business & Finance\", \"Marketing & Sales\", \"Platform & Infrastructure\"]",
+      "summary": "Business platform for AI-assisted company creation, customer acquisition, and product distribution.",
+      "g7j_url": "https://www.g7j.com/ai-tools/whop-com",
+      "official_url": "https://whop.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "Custom Pricing"
+      }
+    },
+    {
+      "tool_id": "ai:239",
+      "slug": "workable-com",
+      "name": "Workable",
+      "category": "[\"Productivity & Office\", \"Business & Finance\"]",
+      "summary": "All-in-one HR software for recruiting and talent management",
+      "g7j_url": "https://www.g7j.com/ai-tools/workable-com",
+      "official_url": "https://workable.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free Trial",
+        "starting_price": "$39/mo"
+      }
+    },
+    {
+      "tool_id": "ai:135",
+      "slug": "xe-com",
+      "name": "Xe",
+      "category": "[\"Business & Finance\"]",
+      "summary": "Xe offers currency conversion and international money transfers.",
+      "g7j_url": "https://www.g7j.com/ai-tools/xe-com",
+      "official_url": "https://xe.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:181",
+      "slug": "xunlei-com",
+      "name": "Xunlei",
+      "category": "[\"Productivity & Office\", \"Lifestyle & Entertainment\", \"Platform & Infrastructure\"]",
+      "summary": "Xunlei platform offers download acceleration, cloud storage, and media services.",
+      "g7j_url": "https://www.g7j.com/ai-tools/xunlei-com",
+      "official_url": "https://xunlei.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:204",
+      "slug": "youdao-com",
+      "name": "YouDao",
+      "category": "[\"Education & Learning\", \"Productivity & Office\"]",
+      "summary": "YouDao is an online learning company providing translation and educational tools.",
+      "g7j_url": "https://www.g7j.com/ai-tools/youdao-com",
+      "official_url": "https://youdao.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:190",
+      "slug": "z-library-sk",
+      "name": "Z-Library",
+      "category": "[\"Education & Learning\"]",
+      "summary": "Digital library for searching and accessing electronic books.",
+      "g7j_url": "https://www.g7j.com/ai-tools/z-library-sk",
+      "official_url": "https://z-library.sk",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:27",
+      "slug": "zendesk-com",
+      "name": "Zendesk",
+      "category": "[\"Productivity & Office\", \"Business & Finance\"]",
+      "summary": "AI-powered customer service and support platform for businesses",
+      "g7j_url": "https://www.g7j.com/ai-tools/zendesk-com",
+      "official_url": "https://zendesk.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$19/month"
+      }
+    },
+    {
+      "tool_id": "ai:113",
+      "slug": "zerogpt-com",
+      "name": "ZeroGPT",
+      "category": "[\"Text & Copywriting\", \"Education & Learning\", \"Productivity & Office\"]",
+      "summary": "ZeroGPT identifies AI-generated text from GPT and ChatGPT sources.",
+      "g7j_url": "https://www.g7j.com/ai-tools/zerogpt-com",
+      "official_url": "https://zerogpt.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:199",
+      "slug": "zeta-ai-io",
+      "name": "Zeta",
+      "category": "[\"Chat & AI Assistants\"]",
+      "summary": "Zeta is an online AI chat service designed for user interaction.",
+      "g7j_url": "https://www.g7j.com/ai-tools/zeta-ai-io",
+      "official_url": "https://zeta-ai.io",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:94",
+      "slug": "arxiv-org",
+      "name": "arXiv",
+      "category": "[\"Education & Learning\", \"Productivity & Office\"]",
+      "summary": "arXiv is an open-access repository for searching and archiving research preprints.",
+      "g7j_url": "https://www.g7j.com/ai-tools/arxiv-org",
+      "official_url": "https://arxiv.org",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "ai:67",
+      "slug": "iloveimg-com",
+      "name": "iLoveIMG",
+      "category": "[\"Design & Art\", \"Productivity & Office\"]",
+      "summary": "Online tools to crop, resize, compress, and convert images in bulk.",
+      "g7j_url": "https://www.g7j.com/ai-tools/iloveimg-com",
+      "official_url": "https://iloveimg.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$5/mo"
+      }
+    },
+    {
+      "tool_id": "ai:33",
+      "slug": "remove-bg",
+      "name": "remove.bg",
+      "category": "[\"General & Other\"]",
+      "summary": "AI tool for General & Other.",
+      "g7j_url": "https://www.g7j.com/ai-tools/remove-bg",
+      "official_url": "https://remove.bg",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$9/mo"
+      }
+    },
+    {
+      "tool_id": "ai:158",
+      "slug": "uk-trustpilot-com",
+      "name": "uk.trustpilot.com",
+      "category": "[\"General & Other\"]",
+      "summary": "uk.trustpilot.com is a platform for business reviews and ratings.",
+      "g7j_url": "https://www.g7j.com/ai-tools/uk-trustpilot-com",
+      "official_url": "https://uk.trustpilot.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Pricing Unknown",
+        "starting_price": ""
+      }
+    }
+  ]
+}

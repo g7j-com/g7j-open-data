@@ -1,0 +1,3407 @@
+{
+  "source": "https://www.g7j.com",
+  "bundle_hash": "3159944e1a91d0b5",
+  "count": 200,
+  "items": [
+    {
+      "tool_id": "saas:3925",
+      "slug": "1password",
+      "name": "1Password",
+      "category": "10",
+      "summary": "1Password",
+      "g7j_url": "https://www.g7j.com/saas/1password",
+      "official_url": "https://1password.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$2.99/mo"
+      }
+    },
+    {
+      "tool_id": "saas:43232",
+      "slug": "workforcenow",
+      "name": "ADP Workforce Now",
+      "category": "01",
+      "summary": "ADP Workforce Now",
+      "g7j_url": "https://www.g7j.com/saas/workforcenow",
+      "official_url": "https://www.adp.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "Custom Pricing"
+      }
+    },
+    {
+      "tool_id": "saas:55110",
+      "slug": "avg-antivirus-business-edition",
+      "name": "AVG Antivirus Business Edition",
+      "category": "10",
+      "summary": "AVG Antivirus Business Edition",
+      "g7j_url": "https://www.g7j.com/saas/avg-antivirus-business-edition",
+      "official_url": "https://introvert.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:2776",
+      "slug": "employee-success-platform",
+      "name": "Achievers",
+      "category": "01",
+      "summary": "Employee recognition and engagement platform",
+      "g7j_url": "https://www.g7j.com/saas/employee-success-platform",
+      "official_url": "https://domains.available.forsale",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:5875",
+      "slug": "activecampaign",
+      "name": "ActiveCampaign",
+      "category": "05",
+      "summary": "ActiveCampaign",
+      "g7j_url": "https://www.g7j.com/saas/activecampaign",
+      "official_url": "https://activecampaign.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:288",
+      "slug": "acuity-scheduling",
+      "name": "Acuity Scheduling",
+      "category": "03",
+      "summary": "Appointment scheduling software with automation features",
+      "g7j_url": "https://www.g7j.com/saas/acuity-scheduling",
+      "official_url": "https://acuityscheduling.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$16/mo"
+      }
+    },
+    {
+      "tool_id": "saas:2378",
+      "slug": "acrobat-reader-dc",
+      "name": "Adobe Acrobat",
+      "category": "01",
+      "summary": "Adobe Acrobat Reader",
+      "g7j_url": "https://www.g7j.com/saas/acrobat-reader-dc",
+      "official_url": "https://www.adobe.com/acrobat.html",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$12.99/mo"
+      }
+    },
+    {
+      "tool_id": "saas:8432",
+      "slug": "adobe-acrobat-dc",
+      "name": "Adobe Acrobat",
+      "category": "01",
+      "summary": "Adobe Acrobat",
+      "g7j_url": "https://www.g7j.com/saas/adobe-acrobat-dc",
+      "official_url": "https://developer.adobe.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:6062",
+      "slug": "adobe-creative-cloud",
+      "name": "Adobe Creative Cloud",
+      "category": "01",
+      "summary": "Comprehensive suite of creative applications for media production.",
+      "g7j_url": "https://www.g7j.com/saas/adobe-creative-cloud",
+      "official_url": "https://www.adobe.com/creativecloud.html",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$59.99/mo"
+      }
+    },
+    {
+      "tool_id": "saas:6132",
+      "slug": "adobe-illustrator",
+      "name": "Adobe Illustrator",
+      "category": "01",
+      "summary": "Vector graphics editing and design software",
+      "g7j_url": "https://www.g7j.com/saas/adobe-illustrator",
+      "official_url": "https://www.adobe.com/products/illustrator.html",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$22.99/mo"
+      }
+    },
+    {
+      "tool_id": "saas:6133",
+      "slug": "adobe-photoshop",
+      "name": "Adobe Photoshop",
+      "category": "01",
+      "summary": "Raster graphics editor with extensive image editing capabilities",
+      "g7j_url": "https://www.g7j.com/saas/adobe-photoshop",
+      "official_url": "https://get.adobe.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:32",
+      "slug": "airtable",
+      "name": "Airtable",
+      "category": "05",
+      "summary": "Airtable",
+      "g7j_url": "https://www.g7j.com/saas/airtable",
+      "official_url": "https://airtable.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$20/seat/mo"
+      }
+    },
+    {
+      "tool_id": "saas:26134",
+      "slug": "anydesk",
+      "name": "AnyDesk",
+      "category": "01",
+      "summary": "AnyDesk by AnyDesk Software",
+      "g7j_url": "https://www.g7j.com/saas/anydesk",
+      "official_url": "https://anydesk.com.cn",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Flat Rate",
+        "starting_price": "$0.94/mo"
+      }
+    },
+    {
+      "tool_id": "saas:8027",
+      "slug": "appfolio-property-manager",
+      "name": "AppFolio Property Manager",
+      "category": "01",
+      "summary": "AppFolio Property Manager",
+      "g7j_url": "https://www.g7j.com/saas/appfolio-property-manager",
+      "official_url": "https://appfolio.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$0.85/mo"
+      }
+    },
+    {
+      "tool_id": "saas:9811",
+      "slug": "asana-pm",
+      "name": "Asana",
+      "category": "05",
+      "summary": "Asana",
+      "g7j_url": "https://www.g7j.com/saas/asana-pm",
+      "official_url": "https://asana.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$10.99/mo"
+      }
+    },
+    {
+      "tool_id": "saas:333",
+      "slug": "autocad",
+      "name": "AutoCAD",
+      "category": "01",
+      "summary": "AutoCAD",
+      "g7j_url": "https://www.g7j.com/saas/autocad",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:21663",
+      "slug": "autodesk-construction-cloud",
+      "name": "Autodesk Forma (formerly Autodesk Construction Cloud)",
+      "category": "01",
+      "summary": "Autodesk Forma (formerly Autodesk Construction Cloud) by Autodesk",
+      "g7j_url": "https://www.g7j.com/saas/autodesk-construction-cloud",
+      "official_url": "/construction-software/a/autodesk-construction-cloud/alternatives/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:2768",
+      "slug": "awardco-employee-performance",
+      "name": "Awardco",
+      "category": "01",
+      "summary": "Employee recognition and engagement platform with reward customization",
+      "g7j_url": "https://www.g7j.com/saas/awardco-employee-performance",
+      "official_url": "https://calculator.net",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:2870",
+      "slug": "bamboohr",
+      "name": "BambooHR",
+      "category": "10",
+      "summary": "BambooHR",
+      "g7j_url": "https://www.g7j.com/saas/bamboohr",
+      "official_url": "https://www.bamboohr.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "Custom Pricing"
+      }
+    },
+    {
+      "tool_id": "saas:33786",
+      "slug": "basecamp",
+      "name": "Basecamp",
+      "category": "05",
+      "summary": "Basecamp",
+      "g7j_url": "https://www.g7j.com/saas/basecamp",
+      "official_url": "https://basecamp.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$15/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:10124",
+      "slug": "bomgar",
+      "name": "BeyondTrust Remote Support",
+      "category": "01",
+      "summary": "BeyondTrust Remote Support",
+      "g7j_url": "https://www.g7j.com/saas/bomgar",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:3519",
+      "slug": "bigspy",
+      "name": "BigSpy",
+      "category": "01",
+      "summary": "Ad spy tool covering multiple platforms with large ad library",
+      "g7j_url": "https://www.g7j.com/saas/bigspy",
+      "official_url": "https://bigspy.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$20/mo"
+      }
+    },
+    {
+      "tool_id": "saas:10779",
+      "slug": "box",
+      "name": "Box",
+      "category": "01",
+      "summary": "Box",
+      "g7j_url": "https://www.g7j.com/saas/box",
+      "official_url": "https://www.box.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$15/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:2317",
+      "slug": "brevo",
+      "name": "Brevo Marketing Platform",
+      "category": "01",
+      "summary": "All-in-one marketing platform with email, automation, CRM, and SMS features",
+      "g7j_url": "https://www.g7j.com/saas/brevo",
+      "official_url": "https://www.brevo.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$9/mo"
+      }
+    },
+    {
+      "tool_id": "saas:81",
+      "slug": "buildertrend",
+      "name": "Buildertrend",
+      "category": "01",
+      "summary": "Buildertrend",
+      "g7j_url": "https://www.g7j.com/saas/buildertrend",
+      "official_url": "https://buildertrend.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:8028",
+      "slug": "buildium-property-management-software",
+      "name": "Buildium",
+      "category": "01",
+      "summary": "Buildium",
+      "g7j_url": "https://www.g7j.com/saas/buildium-property-management-software",
+      "official_url": "https://buildium.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:3351",
+      "slug": "cs400-enterprise-mlm-software",
+      "name": "CS4000 Enterprise MLM Software",
+      "category": "01",
+      "summary": "MLM software with customizable features for business operations",
+      "g7j_url": "https://www.g7j.com/saas/cs400-enterprise-mlm-software",
+      "official_url": "https://architecturelab.net",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:7017",
+      "slug": "calendly",
+      "name": "Calendly",
+      "category": "01",
+      "summary": "Calendly simplifies appointment scheduling and meeting organization",
+      "g7j_url": "https://www.g7j.com/saas/calendly",
+      "official_url": "https://calendly.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$10/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:2427",
+      "slug": "canva",
+      "name": "Canva",
+      "category": "01",
+      "summary": "Graphic design platform for creating visual content",
+      "g7j_url": "https://www.g7j.com/saas/canva",
+      "official_url": "https://www.canva.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$15/mo"
+      }
+    },
+    {
+      "tool_id": "saas:11905",
+      "slug": "canvas-3",
+      "name": "Canvas",
+      "category": "01",
+      "summary": "Canvas",
+      "g7j_url": "https://www.g7j.com/saas/canvas-3",
+      "official_url": "https://instructure.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:19522",
+      "slug": "carsforsale",
+      "name": "Carsforsale.com",
+      "category": "01",
+      "summary": "Carsforsale.com",
+      "g7j_url": "https://www.g7j.com/saas/carsforsale",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:89",
+      "slug": "clickup",
+      "name": "ClickUp",
+      "category": "05",
+      "summary": "ClickUp",
+      "g7j_url": "https://www.g7j.com/saas/clickup",
+      "official_url": "https://clickup.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$12/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:2624",
+      "slug": "clio",
+      "name": "Clio",
+      "category": "03",
+      "summary": "Clio",
+      "g7j_url": "https://www.g7j.com/saas/clio",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:63",
+      "slug": "clockshark",
+      "name": "ClockShark",
+      "category": "01",
+      "summary": "Field service management with time tracking and scheduling",
+      "g7j_url": "https://www.g7j.com/saas/clockshark",
+      "official_url": "https://clockshark.co",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:188",
+      "slug": "clockify",
+      "name": "Clockify",
+      "category": "01",
+      "summary": "Time tracking software for projects and teams",
+      "g7j_url": "https://www.g7j.com/saas/clockify",
+      "official_url": "https://clockify.me",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$3.99/mo"
+      }
+    },
+    {
+      "tool_id": "saas:213",
+      "slug": "confluence",
+      "name": "Confluence",
+      "category": "01",
+      "summary": "Confluence",
+      "g7j_url": "https://www.g7j.com/saas/confluence",
+      "official_url": "https://atlassian.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$5.16/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:125",
+      "slug": "connecteam",
+      "name": "Connecteam",
+      "category": "10",
+      "summary": "Connecteam",
+      "g7j_url": "https://www.g7j.com/saas/connecteam",
+      "official_url": "https://connecteam.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": "$1/mo"
+      }
+    },
+    {
+      "tool_id": "saas:30409",
+      "slug": "constant-contact",
+      "name": "Constant Contact",
+      "category": "03",
+      "summary": "Constant Contact",
+      "g7j_url": "https://www.g7j.com/saas/constant-contact",
+      "official_url": "https://constant.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "Custom Pricing"
+      }
+    },
+    {
+      "tool_id": "saas:254",
+      "slug": "deel",
+      "name": "Deel",
+      "category": "10",
+      "summary": "Deel manages global teams, payroll, and compliance",
+      "g7j_url": "https://www.g7j.com/saas/deel",
+      "official_url": "https://www.deel.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:1699",
+      "slug": "docusign",
+      "name": "Docusign",
+      "category": "01",
+      "summary": "Electronic signature and agreement management platform",
+      "g7j_url": "https://www.g7j.com/saas/docusign",
+      "official_url": "https://docusign.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$11/mo"
+      }
+    },
+    {
+      "tool_id": "saas:14647",
+      "slug": "doodle",
+      "name": "Doodle",
+      "category": "01",
+      "summary": "Doodle",
+      "g7j_url": "https://www.g7j.com/saas/doodle",
+      "official_url": "https://doodle.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$11/mo"
+      }
+    },
+    {
+      "tool_id": "saas:4012",
+      "slug": "dropbox-business",
+      "name": "Dropbox",
+      "category": "01",
+      "summary": "Dropbox",
+      "g7j_url": "https://www.g7j.com/saas/dropbox-business",
+      "official_url": "https://www.dropbox.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$9.99/mo"
+      }
+    },
+    {
+      "tool_id": "saas:9494",
+      "slug": "eventbrite",
+      "name": "Eventbrite",
+      "category": "01",
+      "summary": "Eventbrite",
+      "g7j_url": "https://www.g7j.com/saas/eventbrite",
+      "official_url": "https://eventbrite.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$1.79/mo"
+      }
+    },
+    {
+      "tool_id": "saas:33785",
+      "slug": "evernote-business",
+      "name": "Evernote Teams",
+      "category": "01",
+      "summary": "Evernote Teams",
+      "g7j_url": "https://www.g7j.com/saas/evernote-business",
+      "official_url": "https://evernote.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$14.99/mo"
+      }
+    },
+    {
+      "tool_id": "saas:1639",
+      "slug": "fracttal",
+      "name": "Fracttal One",
+      "category": "01",
+      "summary": "CMMS and EAM software for equipment maintenance and field service management",
+      "g7j_url": "https://www.g7j.com/saas/fracttal",
+      "official_url": "https://github.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:6251",
+      "slug": "freshbooks",
+      "name": "FreshBooks",
+      "category": "03",
+      "summary": "FreshBooks",
+      "g7j_url": "https://www.g7j.com/saas/freshbooks",
+      "official_url": "https://www.freshbooks.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:12889",
+      "slug": "freshdesk",
+      "name": "Freshdesk",
+      "category": "01",
+      "summary": "Freshdesk",
+      "g7j_url": "https://www.g7j.com/saas/freshdesk",
+      "official_url": "https://freshworks.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$15/agent/mo"
+      }
+    },
+    {
+      "tool_id": "saas:44764",
+      "slug": "gimp",
+      "name": "GIMP (GNU Image Manipulation Program)",
+      "category": "01",
+      "summary": "GIMP (GNU Image Manipulation Program)",
+      "g7j_url": "https://www.g7j.com/saas/gimp",
+      "official_url": "https://gimp.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:189",
+      "slug": "github",
+      "name": "GitHub",
+      "category": "01",
+      "summary": "Web-based platform for version control, code collaboration, and project management",
+      "g7j_url": "https://www.g7j.com/saas/github",
+      "official_url": "https://github.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$4/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:14577",
+      "slug": "gmail",
+      "name": "Gmail",
+      "category": "01",
+      "summary": "Email management platform with cloud-based storage and organization features",
+      "g7j_url": "https://www.g7j.com/saas/gmail",
+      "official_url": "https://workspace.google.com/products/gmail/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Free / $6/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:25886",
+      "slug": "gotomeeting",
+      "name": "GoTo Meeting",
+      "category": "01",
+      "summary": "GoTo Meeting by GoTo",
+      "g7j_url": "https://www.g7j.com/saas/gotomeeting",
+      "official_url": "https://www.goto.com/meeting",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$12/mo"
+      }
+    },
+    {
+      "tool_id": "saas:18070",
+      "slug": "gotowebinar",
+      "name": "GoTo Webinar",
+      "category": "01",
+      "summary": "GoTo Webinar",
+      "g7j_url": "https://www.g7j.com/saas/gotowebinar",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:3627",
+      "slug": "google-analytics",
+      "name": "Google Analytics",
+      "category": "01",
+      "summary": "Google Analytics 360",
+      "g7j_url": "https://www.g7j.com/saas/google-analytics",
+      "official_url": "https://marketingplatform.google.com/about/analytics/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Free"
+      }
+    },
+    {
+      "tool_id": "saas:2587",
+      "slug": "google-calendar",
+      "name": "Google Calendar",
+      "category": "01",
+      "summary": "Google Calendar offers scheduling and calendar management",
+      "g7j_url": "https://www.g7j.com/saas/google-calendar",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:39095",
+      "slug": "chat",
+      "name": "Google Chat",
+      "category": "01",
+      "summary": "Google Chat",
+      "g7j_url": "https://www.g7j.com/saas/chat",
+      "official_url": "https://livechat.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free Trial",
+        "starting_price": "$19/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:7283",
+      "slug": "chrome",
+      "name": "Google Chrome",
+      "category": "01",
+      "summary": "Google Chrome is a fast, secure web browser with extensive extension support.",
+      "g7j_url": "https://www.g7j.com/saas/chrome",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:5619",
+      "slug": "google-classroom",
+      "name": "Google Classroom",
+      "category": "01",
+      "summary": "Google Classroom",
+      "g7j_url": "https://www.g7j.com/saas/google-classroom",
+      "official_url": "https://googleclassroom.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:882",
+      "slug": "google-cloud-platform",
+      "name": "Google Cloud",
+      "category": "10",
+      "summary": "Google Cloud",
+      "g7j_url": "https://www.g7j.com/saas/google-cloud-platform",
+      "official_url": "https://cloud.google.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:918",
+      "slug": "google-cloud-storage",
+      "name": "Google Cloud Storage",
+      "category": "10",
+      "summary": "Scalable object storage on Google Cloud Platform",
+      "g7j_url": "https://www.g7j.com/saas/google-cloud-storage",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:2222",
+      "slug": "google-docs",
+      "name": "Google Docs",
+      "category": "01",
+      "summary": "Cloud-based document management and collaboration platform",
+      "g7j_url": "https://www.g7j.com/saas/google-docs",
+      "official_url": "https://workspace.google.com/products/docs/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Free / $6/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:2158",
+      "slug": "drive-1",
+      "name": "Google Drive",
+      "category": "01",
+      "summary": "Cloud storage and document management platform",
+      "g7j_url": "https://www.g7j.com/saas/drive-1",
+      "official_url": "https://workspace.google.com/products/drive/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Free / $6/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:2728",
+      "slug": "google-forms",
+      "name": "Google Forms",
+      "category": "01",
+      "summary": "Web-based form builder for data collection and surveys",
+      "g7j_url": "https://www.g7j.com/saas/google-forms",
+      "official_url": "https://workspace.google.com/products/forms/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": "Free"
+      }
+    },
+    {
+      "tool_id": "saas:3692",
+      "slug": "google-maps",
+      "name": "Google Maps",
+      "category": "01",
+      "summary": "Mapping and navigation service",
+      "g7j_url": "https://www.g7j.com/saas/google-maps",
+      "official_url": "https://google.co.uk",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:18068",
+      "slug": "google-hangouts",
+      "name": "Google Meet",
+      "category": "01",
+      "summary": "Google Meet",
+      "g7j_url": "https://www.g7j.com/saas/google-hangouts",
+      "official_url": "https://workspace.google.com/products/meet/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Free / $6/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:2493",
+      "slug": "google-sheets",
+      "name": "Google Sheets",
+      "category": "01",
+      "summary": "Web-based spreadsheet application with collaboration features",
+      "g7j_url": "https://www.g7j.com/saas/google-sheets",
+      "official_url": "https://workspace.google.com/products/sheets/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Free / $6/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:25840",
+      "slug": "google-slides",
+      "name": "Google Slides",
+      "category": "01",
+      "summary": "Google Slides by Google",
+      "g7j_url": "https://www.g7j.com/saas/google-slides",
+      "official_url": "https://workspace.google.com/products/slides/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Free / $6/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:1248",
+      "slug": "google-workspace",
+      "name": "Google Workspace",
+      "category": "05",
+      "summary": "Integrated cloud productivity suite with collaboration tools",
+      "g7j_url": "https://www.g7j.com/saas/google-workspace",
+      "official_url": "https://workspace.google.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$6/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:2382",
+      "slug": "grammarly-business",
+      "name": "Grammarly",
+      "category": "01",
+      "summary": "AI-powered writing assistant for professional communication.",
+      "g7j_url": "https://www.g7j.com/saas/grammarly-business",
+      "official_url": "https://grammarly.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$12/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:2928",
+      "slug": "gusto",
+      "name": "Gusto",
+      "category": "01",
+      "summary": "Gusto",
+      "g7j_url": "https://www.g7j.com/saas/gusto",
+      "official_url": "https://gusto.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$49/mo + $6/person"
+      }
+    },
+    {
+      "tool_id": "saas:2685",
+      "slug": "guusto",
+      "name": "Guusto",
+      "category": "01",
+      "summary": "Customer and employee loyalty rewards platform",
+      "g7j_url": "https://www.g7j.com/saas/guusto",
+      "official_url": "https://pc.weixin.qq.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:23754",
+      "slug": "hootsuite",
+      "name": "Hootsuite",
+      "category": "01",
+      "summary": "Hootsuite by Hootsuite Media",
+      "g7j_url": "https://www.g7j.com/saas/hootsuite",
+      "official_url": "https://hootsuite.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Per User",
+        "starting_price": "$99/month"
+      }
+    },
+    {
+      "tool_id": "saas:64",
+      "slug": "housecall-pro",
+      "name": "Housecall Pro",
+      "category": "03",
+      "summary": "Job costing and management software for service businesses",
+      "g7j_url": "https://www.g7j.com/saas/housecall-pro",
+      "official_url": "https://housecallpro.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:4818",
+      "slug": "hubspot-crm",
+      "name": "HubSpot CRM",
+      "category": "01",
+      "summary": "HubSpot CRM",
+      "g7j_url": "https://www.g7j.com/saas/hubspot-crm",
+      "official_url": "https://hubspot.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Free / $15/seat/mo"
+      }
+    },
+    {
+      "tool_id": "saas:6991",
+      "slug": "hubspot-marketing",
+      "name": "HubSpot Marketing Hub",
+      "category": "05",
+      "summary": "HubSpot Marketing Hub",
+      "g7j_url": "https://www.g7j.com/saas/hubspot-marketing",
+      "official_url": "https://hubspot.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$15/seat/mo"
+      }
+    },
+    {
+      "tool_id": "saas:15318",
+      "slug": "humanpal",
+      "name": "HumanPal",
+      "category": "01",
+      "summary": "AI-powered video creation platform with customizable avatars and emotions",
+      "g7j_url": "https://www.g7j.com/saas/humanpal",
+      "official_url": "https://jeuxvideo.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:3511",
+      "slug": "instagram",
+      "name": "Instagram",
+      "category": "01",
+      "summary": "Visual social media platform for content sharing and community engagement",
+      "g7j_url": "https://www.g7j.com/saas/instagram",
+      "official_url": "https://techspot.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:6068",
+      "slug": "jasper",
+      "name": "Jasper",
+      "category": "01",
+      "summary": "AI content creation platform with brand voice engine",
+      "g7j_url": "https://www.g7j.com/saas/jasper",
+      "official_url": "https://jasper.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free Trial",
+        "starting_price": "$4.92/mo"
+      }
+    },
+    {
+      "tool_id": "saas:271",
+      "slug": "jibble",
+      "name": "Jibble",
+      "category": "01",
+      "summary": "Time tracking with geofencing and selfie capture features",
+      "g7j_url": "https://www.g7j.com/saas/jibble",
+      "official_url": "https://www.jibble.io",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:15821",
+      "slug": "jira",
+      "name": "Jira",
+      "category": "05",
+      "summary": "Jira",
+      "g7j_url": "https://www.g7j.com/saas/jira",
+      "official_url": "https://www.atlassian.com/software/jira",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$7.53/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:193",
+      "slug": "jotform-4-0",
+      "name": "Jotform",
+      "category": "10",
+      "summary": "Jotform",
+      "g7j_url": "https://www.g7j.com/saas/jotform-4-0",
+      "official_url": "https://www.jotform.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": "$99/mo"
+      }
+    },
+    {
+      "tool_id": "saas:1903",
+      "slug": "kahoot",
+      "name": "Kahoot!",
+      "category": "01",
+      "summary": "Interactive quiz platform for learning engagement",
+      "g7j_url": "https://www.g7j.com/saas/kahoot",
+      "official_url": "https://kahoot.it",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:14988",
+      "slug": "lastpass",
+      "name": "LastPass",
+      "category": "10",
+      "summary": "LastPass",
+      "g7j_url": "https://www.g7j.com/saas/lastpass",
+      "official_url": "https://lastpass.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:20130",
+      "slug": "libreoffice",
+      "name": "LibreOffice",
+      "category": "01",
+      "summary": "LibreOffice by The Document Foundation",
+      "g7j_url": "https://www.g7j.com/saas/libreoffice",
+      "official_url": "https://libreoffice.org",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "free, subscription, open-source",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:5631",
+      "slug": "himama-preschool-child-care-app",
+      "name": "Lillio",
+      "category": "01",
+      "summary": "Lillio",
+      "g7j_url": "https://www.g7j.com/saas/himama-preschool-child-care-app",
+      "official_url": "https://lillio.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:2838",
+      "slug": "linkedin-jobs",
+      "name": "LinkedIn Jobs",
+      "category": "01",
+      "summary": "LinkedIn Jobs",
+      "g7j_url": "https://www.g7j.com/saas/linkedin-jobs",
+      "official_url": "https://linkedin.cn",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Pay-per-click"
+      }
+    },
+    {
+      "tool_id": "saas:2610",
+      "slug": "liveagent",
+      "name": "LiveAgent",
+      "category": "01",
+      "summary": "Unified customer engagement platform for support and communication",
+      "g7j_url": "https://www.g7j.com/saas/liveagent",
+      "official_url": "https://github.com/Stack-Cairn/LiveAgent",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:8865",
+      "slug": "lucidchart",
+      "name": "Lucidchart",
+      "category": "05",
+      "summary": "Lucidchart",
+      "g7j_url": "https://www.g7j.com/saas/lucidchart",
+      "official_url": "https://lucidchart.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:667",
+      "slug": "matlab",
+      "name": "MATLAB",
+      "category": "01",
+      "summary": "MATLAB",
+      "g7j_url": "https://www.g7j.com/saas/matlab",
+      "official_url": "https://matlab.mathworks.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:3297",
+      "slug": "mailerlite",
+      "name": "MailerLite",
+      "category": "01",
+      "summary": "Email marketing platform with automation and campaign management features",
+      "g7j_url": "https://www.g7j.com/saas/mailerlite",
+      "official_url": "https://www.mailerlite.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:989",
+      "slug": "malwarebytes-for-business",
+      "name": "Malwarebytes for Business",
+      "category": "10",
+      "summary": "Malwarebytes for Business",
+      "g7j_url": "https://www.g7j.com/saas/malwarebytes-for-business",
+      "official_url": "https://malwarebytes.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:1329",
+      "slug": "manageengine-desktop-central",
+      "name": "ManageEngine Endpoint Central",
+      "category": "10",
+      "summary": "ManageEngine Endpoint Central",
+      "g7j_url": "https://www.g7j.com/saas/manageengine-desktop-central",
+      "official_url": "https://manageengine.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:38158",
+      "slug": "facebook",
+      "name": "Meta for Business",
+      "category": "01",
+      "summary": "Meta for Business",
+      "g7j_url": "https://www.g7j.com/saas/facebook",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:2264",
+      "slug": "microsoft-365",
+      "name": "Microsoft 365",
+      "category": "01",
+      "summary": "Microsoft 365",
+      "g7j_url": "https://www.g7j.com/saas/microsoft-365",
+      "official_url": "https://www.microsoft.com/microsoft-365",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$0.91/mo"
+      }
+    },
+    {
+      "tool_id": "saas:1468",
+      "slug": "azure",
+      "name": "Microsoft Azure",
+      "category": "05",
+      "summary": "Microsoft Azure",
+      "g7j_url": "https://www.g7j.com/saas/azure",
+      "official_url": "https://azure.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:5282",
+      "slug": "dynamics-365",
+      "name": "Microsoft Dynamics 365",
+      "category": "01",
+      "summary": "Dynamics 365",
+      "g7j_url": "https://www.g7j.com/saas/dynamics-365",
+      "official_url": "https://www.microsoft.com/dynamics-365",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$65/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:2446",
+      "slug": "excel",
+      "name": "Microsoft Excel",
+      "category": "01",
+      "summary": "Spreadsheet application with extensive formula and data analysis capabilities",
+      "g7j_url": "https://www.g7j.com/saas/excel",
+      "official_url": "https://www.microsoft.com/microsoft-365/excel",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$6.99/mo"
+      }
+    },
+    {
+      "tool_id": "saas:30360",
+      "slug": "onedrive",
+      "name": "Microsoft OneDrive",
+      "category": "01",
+      "summary": "OneDrive",
+      "g7j_url": "https://www.g7j.com/saas/onedrive",
+      "official_url": "https://www.microsoft.com/zh-cn/microsoft-365/onedrive/online-cloud-storage",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$3.24/mo"
+      }
+    },
+    {
+      "tool_id": "saas:13821",
+      "slug": "microsoft-onenote",
+      "name": "Microsoft OneNote",
+      "category": "01",
+      "summary": "Microsoft OneNote",
+      "g7j_url": "https://www.g7j.com/saas/microsoft-onenote",
+      "official_url": "https://microsoft.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:66096",
+      "slug": "microsoft-outlook",
+      "name": "Microsoft Outlook",
+      "category": "01",
+      "summary": "Microsoft Outlook",
+      "g7j_url": "https://www.g7j.com/saas/microsoft-outlook",
+      "official_url": "https://microsoft.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:3628",
+      "slug": "power-bi",
+      "name": "Microsoft Power BI",
+      "category": "01",
+      "summary": "Microsoft Power BI",
+      "g7j_url": "https://www.g7j.com/saas/power-bi",
+      "official_url": "https://app.powerbi.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:2433",
+      "slug": "powerpoint",
+      "name": "Microsoft PowerPoint",
+      "category": "01",
+      "summary": "Comprehensive presentation software with extensive features",
+      "g7j_url": "https://www.g7j.com/saas/powerpoint",
+      "official_url": "https://www.microsoft.com/zh-cn/microsoft-365/powerpoint",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$6.99/mo"
+      }
+    },
+    {
+      "tool_id": "saas:35890",
+      "slug": "sql-server",
+      "name": "Microsoft SQL Server",
+      "category": "01",
+      "summary": "Microsoft SQL Server",
+      "g7j_url": "https://www.g7j.com/saas/sql-server",
+      "official_url": "https://sql.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:1407",
+      "slug": "sharepoint",
+      "name": "Microsoft SharePoint",
+      "category": "01",
+      "summary": "Microsoft SharePoint",
+      "g7j_url": "https://www.g7j.com/saas/sharepoint",
+      "official_url": "https://microsoft.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:25885",
+      "slug": "microsoft-teams",
+      "name": "Microsoft Teams",
+      "category": "01",
+      "summary": "Microsoft Teams by Microsoft",
+      "g7j_url": "https://www.g7j.com/saas/microsoft-teams",
+      "official_url": "https://www.microsoft.com/zh-cn/microsoft-teams",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$4/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:46658",
+      "slug": "wunderlist",
+      "name": "Microsoft To Do",
+      "category": "01",
+      "summary": "Microsoft To Do",
+      "g7j_url": "https://www.g7j.com/saas/wunderlist",
+      "official_url": "https://wunderlist.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:10642",
+      "slug": "microsoft-visual-studio",
+      "name": "Microsoft Visual Studio",
+      "category": "01",
+      "summary": "Integrated development environment (IDE) for building applications with support for multiple programming languages.",
+      "g7j_url": "https://www.g7j.com/saas/microsoft-visual-studio",
+      "official_url": "https://www.microsoft.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:2210",
+      "slug": "microsoft-word",
+      "name": "Microsoft Word",
+      "category": "01",
+      "summary": "Document processing and management software",
+      "g7j_url": "https://www.g7j.com/saas/microsoft-word",
+      "official_url": "https://microsoft.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:17831",
+      "slug": "mindbody",
+      "name": "Mindbody",
+      "category": "01",
+      "summary": "Mindbody",
+      "g7j_url": "https://www.g7j.com/saas/mindbody",
+      "official_url": "https://www.mindbodyonline.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": "$79/mo"
+      }
+    },
+    {
+      "tool_id": "saas:44426",
+      "slug": "moodle",
+      "name": "Moodle",
+      "category": "01",
+      "summary": "Moodle",
+      "g7j_url": "https://www.g7j.com/saas/moodle",
+      "official_url": "https://moodle.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free Trial",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:5025",
+      "slug": "my-pt-hub",
+      "name": "My PT Hub",
+      "category": "01",
+      "summary": "My PT Hub",
+      "g7j_url": "https://www.g7j.com/saas/my-pt-hub",
+      "official_url": "https://mypthub.net",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$25/mo"
+      }
+    },
+    {
+      "tool_id": "saas:3957",
+      "slug": "mysql",
+      "name": "MySQL",
+      "category": "10",
+      "summary": "MySQL",
+      "g7j_url": "https://www.g7j.com/saas/mysql",
+      "official_url": "https://github.com/go-sql-driver/mysql",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:6718",
+      "slug": "netsuite",
+      "name": "NetSuite",
+      "category": "10",
+      "summary": "NetSuite",
+      "g7j_url": "https://www.g7j.com/saas/netsuite",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:13691",
+      "slug": "nimble",
+      "name": "Nimble",
+      "category": "05",
+      "summary": "Nimble",
+      "g7j_url": "https://www.g7j.com/saas/nimble",
+      "official_url": "https://github.com/Quick/Nimble",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:20765",
+      "slug": "norton-security",
+      "name": "Norton AntiVirus",
+      "category": "10",
+      "summary": "Norton AntiVirus by Norton LifeLock",
+      "g7j_url": "https://www.g7j.com/saas/norton-security",
+      "official_url": "https://raduyb.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Flat Rate",
+        "starting_price": "$59.99/year"
+      }
+    },
+    {
+      "tool_id": "saas:3845",
+      "slug": "notepad",
+      "name": "Notepad++",
+      "category": "01",
+      "summary": "Free source code and text editor",
+      "g7j_url": "https://www.g7j.com/saas/notepad",
+      "official_url": "https://github.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:158",
+      "slug": "notion",
+      "name": "Notion",
+      "category": "05",
+      "summary": "Collaborative workspace with databases and knowledge management features",
+      "g7j_url": "https://www.g7j.com/saas/notion",
+      "official_url": "https://www.notion.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$10/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:9812",
+      "slug": "numbers",
+      "name": "Numbers",
+      "category": "01",
+      "summary": "Numbers",
+      "g7j_url": "https://www.g7j.com/saas/numbers",
+      "official_url": "https://numbers.co",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:14885",
+      "slug": "optisigns",
+      "name": "OptiSigns",
+      "category": "01",
+      "summary": "Digital signage and kiosk management platform",
+      "g7j_url": "https://www.g7j.com/saas/optisigns",
+      "official_url": "https://optisigns.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:2923",
+      "slug": "patriot-software",
+      "name": "Patriot Software",
+      "category": "01",
+      "summary": "Payroll and tax management software for small to medium businesses",
+      "g7j_url": "https://www.g7j.com/saas/patriot-software",
+      "official_url": "https://namepros.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:3779",
+      "slug": "paypal",
+      "name": "PayPal",
+      "category": "03",
+      "summary": "Online payment processing platform",
+      "g7j_url": "https://www.g7j.com/saas/paypal",
+      "official_url": "https://www.paypal.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Transaction Fee",
+        "starting_price": "2.99% + $0.49"
+      }
+    },
+    {
+      "tool_id": "saas:1958",
+      "slug": "paypal-here-app",
+      "name": "PayPal Point of Sale",
+      "category": "01",
+      "summary": "Mobile point of sale and payment processing solution",
+      "g7j_url": "https://www.g7j.com/saas/paypal-here-app",
+      "official_url": "https://paypal.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:30812",
+      "slug": "paychex-flex",
+      "name": "Paychex",
+      "category": "03",
+      "summary": "Paychex",
+      "g7j_url": "https://www.g7j.com/saas/paychex-flex",
+      "official_url": "https://paychex.io",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:2865",
+      "slug": "paycor-perform",
+      "name": "Paycor",
+      "category": "01",
+      "summary": "Paycor",
+      "g7j_url": "https://www.g7j.com/saas/paycor-perform",
+      "official_url": "https://paycor.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:7057",
+      "slug": "webpay",
+      "name": "Paylocity",
+      "category": "01",
+      "summary": "Paylocity",
+      "g7j_url": "https://www.g7j.com/saas/webpay",
+      "official_url": "https://paylocity.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:3134",
+      "slug": "pipedrive",
+      "name": "Pipedrive",
+      "category": "05",
+      "summary": "Pipedrive",
+      "g7j_url": "https://www.g7j.com/saas/pipedrive",
+      "official_url": "https://pipedrive.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$14/seat/mo"
+      }
+    },
+    {
+      "tool_id": "saas:7036",
+      "slug": "prezi-business",
+      "name": "Prezi",
+      "category": "01",
+      "summary": "Prezi",
+      "g7j_url": "https://www.g7j.com/saas/prezi-business",
+      "official_url": "https://prezi.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:6661",
+      "slug": "propresenter",
+      "name": "ProPresenter",
+      "category": "01",
+      "summary": "ProPresenter",
+      "g7j_url": "https://www.g7j.com/saas/propresenter",
+      "official_url": "https://renewedvision.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free Trial",
+        "starting_price": "$8.25/mo"
+      }
+    },
+    {
+      "tool_id": "saas:5634",
+      "slug": "procare-child-care-management",
+      "name": "Procare Solutions",
+      "category": "01",
+      "summary": "Procare Solutions",
+      "g7j_url": "https://www.g7j.com/saas/procare-child-care-management",
+      "official_url": "https://procare.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:6241",
+      "slug": "procore",
+      "name": "Procore",
+      "category": "01",
+      "summary": "Procore",
+      "g7j_url": "https://www.g7j.com/saas/procore",
+      "official_url": "https://procore.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:827",
+      "slug": "q-ris-3000-workflow",
+      "name": "Q/ris 3000 Workflow",
+      "category": "01",
+      "summary": "Medical Imaging Workflow Management System",
+      "g7j_url": "https://www.g7j.com/saas/q-ris-3000-workflow",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:5419",
+      "slug": "quickbooks-enterprise",
+      "name": "QuickBooks Enterprise",
+      "category": "03",
+      "summary": "QuickBooks Enterprise",
+      "g7j_url": "https://www.g7j.com/saas/quickbooks-enterprise",
+      "official_url": "https://quickbooks.intuit.com/desktop/enterprise/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$140.84/mo"
+      }
+    },
+    {
+      "tool_id": "saas:5437",
+      "slug": "quickbooks-online-1",
+      "name": "QuickBooks Online",
+      "category": "03",
+      "summary": "QuickBooks Online",
+      "g7j_url": "https://www.g7j.com/saas/quickbooks-online-1",
+      "official_url": "https://quickbooks.intuit.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$35/mo"
+      }
+    },
+    {
+      "tool_id": "saas:171",
+      "slug": "tsheets",
+      "name": "QuickBooks Time",
+      "category": "01",
+      "summary": "QuickBooks Time tracking and management solution",
+      "g7j_url": "https://www.g7j.com/saas/tsheets",
+      "official_url": "https://quickbooks.intuit.com/time-tracking/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$20/mo + $8/user"
+      }
+    },
+    {
+      "tool_id": "saas:1707",
+      "slug": "rippling",
+      "name": "Rippling",
+      "category": "10",
+      "summary": "Unified HR and IT management platform",
+      "g7j_url": "https://www.g7j.com/saas/rippling",
+      "official_url": "https://www.rippling.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:13528",
+      "slug": "s2k-enterprise",
+      "name": "S2K Enterprise",
+      "category": "01",
+      "summary": "S2K Enterprise",
+      "g7j_url": "https://www.g7j.com/saas/s2k-enterprise",
+      "official_url": "https://s2kenterprise.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:15891",
+      "slug": "s2k-enterprise-for-retail",
+      "name": "S2K Enterprise",
+      "category": "01",
+      "summary": "ERP system tailored for retail businesses with integrated inventory and shipping management.",
+      "g7j_url": "https://www.g7j.com/saas/s2k-enterprise-for-retail",
+      "official_url": "https://s2k.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:18642",
+      "slug": "s2k-enterprise-for-food",
+      "name": "S2K Enterprise for Food",
+      "category": "01",
+      "summary": "S2K Enterprise for Food",
+      "g7j_url": "https://www.g7j.com/saas/s2k-enterprise-for-food",
+      "official_url": "https://s2k.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:22285",
+      "slug": "concur-expense",
+      "name": "SAP Concur",
+      "category": "01",
+      "summary": "SAP Concur by SAP Concur",
+      "g7j_url": "https://www.g7j.com/saas/concur-expense",
+      "official_url": "https://www.concur.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Usage Based",
+        "starting_price": "$7/month"
+      }
+    },
+    {
+      "tool_id": "saas:5400",
+      "slug": "salesforce",
+      "name": "Salesforce Sales Cloud",
+      "category": "01",
+      "summary": "Salesforce Sales Cloud",
+      "g7j_url": "https://www.g7j.com/saas/salesforce",
+      "official_url": "https://www.salesforce.com/sales/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$25/mo"
+      }
+    },
+    {
+      "tool_id": "saas:2175",
+      "slug": "screenconnect",
+      "name": "ScreenConnect",
+      "category": "01",
+      "summary": "ScreenConnect",
+      "g7j_url": "https://www.g7j.com/saas/screenconnect",
+      "official_url": "https://screenconnect.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free Trial",
+        "starting_price": "$30/mo"
+      }
+    },
+    {
+      "tool_id": "saas:3178",
+      "slug": "semrush",
+      "name": "Semrush",
+      "category": "01",
+      "summary": "Semrush",
+      "g7j_url": "https://www.g7j.com/saas/semrush",
+      "official_url": "https://semrush.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$117/mo"
+      }
+    },
+    {
+      "tool_id": "saas:11106",
+      "slug": "shopify",
+      "name": "Shopify",
+      "category": "03",
+      "summary": "Shopify",
+      "g7j_url": "https://www.g7j.com/saas/shopify",
+      "official_url": "https://shopify.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$29/mo"
+      }
+    },
+    {
+      "tool_id": "saas:10051",
+      "slug": "signupgenius",
+      "name": "SignUpGenius",
+      "category": "01",
+      "summary": "SignUpGenius",
+      "g7j_url": "https://www.g7j.com/saas/signupgenius",
+      "official_url": "https://signupgenius.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:1772",
+      "slug": "docsketch",
+      "name": "SignWell",
+      "category": "01",
+      "summary": "Digital Signature and Document Management Platform",
+      "g7j_url": "https://www.g7j.com/saas/docsketch",
+      "official_url": "https://signwell.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$12/mo"
+      }
+    },
+    {
+      "tool_id": "saas:4405",
+      "slug": "simplepractice",
+      "name": "SimplePractice",
+      "category": "10",
+      "summary": "SimplePractice",
+      "g7j_url": "https://www.g7j.com/saas/simplepractice",
+      "official_url": "https://simplepractice.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:2172",
+      "slug": "slack",
+      "name": "Slack",
+      "category": "01",
+      "summary": "Slack",
+      "g7j_url": "https://www.g7j.com/saas/slack",
+      "official_url": "https://slack.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$7.25/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:1588",
+      "slug": "smartsheet",
+      "name": "Smartsheet",
+      "category": "05",
+      "summary": "Smartsheet",
+      "g7j_url": "https://www.g7j.com/saas/smartsheet",
+      "official_url": "https://smartsheet.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$12/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:5378",
+      "slug": "square-payments-processing",
+      "name": "Square Payments",
+      "category": "03",
+      "summary": "Payment processing platform for businesses",
+      "g7j_url": "https://www.g7j.com/saas/square-payments-processing",
+      "official_url": "https://squareup.com/us/en",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:4482",
+      "slug": "square-point-of-sale",
+      "name": "Square Point of Sale",
+      "category": "03",
+      "summary": "Square Point of Sale",
+      "g7j_url": "https://www.g7j.com/saas/square-point-of-sale",
+      "official_url": "https://squareup.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:6080",
+      "slug": "squarespace",
+      "name": "Squarespace",
+      "category": "05",
+      "summary": "Squarespace",
+      "g7j_url": "https://www.g7j.com/saas/squarespace",
+      "official_url": "https://squarespace.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$19/mo"
+      }
+    },
+    {
+      "tool_id": "saas:5155",
+      "slug": "stripe",
+      "name": "Stripe",
+      "category": "03",
+      "summary": "Stripe",
+      "g7j_url": "https://www.g7j.com/saas/stripe",
+      "official_url": "https://stripe.com/en-cn",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Transaction Fee",
+        "starting_price": "2.9% + $0.30"
+      }
+    },
+    {
+      "tool_id": "saas:20081",
+      "slug": "surveymonkey",
+      "name": "SurveyMonkey",
+      "category": "05",
+      "summary": "SurveyMonkey by Momentive",
+      "g7j_url": "https://www.g7j.com/saas/surveymonkey",
+      "official_url": "https://surveymonkey.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$30/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:3224",
+      "slug": "systeme",
+      "name": "Systeme",
+      "category": "05",
+      "summary": "Systeme.io is an all-in-one marketing platform offering sales funnels, email marketing, and website building tools.",
+      "g7j_url": "https://www.g7j.com/saas/systeme",
+      "official_url": "https://systeme.io",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$17/mo"
+      }
+    },
+    {
+      "tool_id": "saas:3678",
+      "slug": "tableau",
+      "name": "Tableau",
+      "category": "01",
+      "summary": "Tableau",
+      "g7j_url": "https://www.g7j.com/saas/tableau",
+      "official_url": "https://tableau.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": "$15/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:15315",
+      "slug": "talkingphotos",
+      "name": "TalkingPhotos",
+      "category": "01",
+      "summary": "Video creation platform with talking avatar functionality",
+      "g7j_url": "https://www.g7j.com/saas/talkingphotos",
+      "official_url": "https://talkingphotos.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": "$97/mo"
+      }
+    },
+    {
+      "tool_id": "saas:289",
+      "slug": "taxdome",
+      "name": "TaxDome",
+      "category": "05",
+      "summary": "Tax practice management platform with customizable workflows and client portal",
+      "g7j_url": "https://www.g7j.com/saas/taxdome",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:1331",
+      "slug": "teamviewer",
+      "name": "TeamViewer",
+      "category": "01",
+      "summary": "TeamViewer ONE",
+      "g7j_url": "https://www.g7j.com/saas/teamviewer",
+      "official_url": "https://www.teamviewer.com/cn/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$24.90/mo"
+      }
+    },
+    {
+      "tool_id": "saas:2289",
+      "slug": "telegram",
+      "name": "Telegram",
+      "category": "01",
+      "summary": "Cloud-based cross-platform instant messaging and communication service",
+      "g7j_url": "https://www.g7j.com/saas/telegram",
+      "official_url": "https://telegram.org",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Free"
+      }
+    },
+    {
+      "tool_id": "saas:16516",
+      "slug": "ten-thousand-coffees",
+      "name": "Ten Thousand Coffees (10KC)",
+      "category": "01",
+      "summary": "Ten Thousand Coffees (10KC)",
+      "g7j_url": "https://www.g7j.com/saas/ten-thousand-coffees",
+      "official_url": "https://tenthousandcoffees.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:40682",
+      "slug": "ebillity-time-tracker",
+      "name": "Time Tracker by eBillity",
+      "category": "01",
+      "summary": "Time Tracker by eBillity",
+      "g7j_url": "https://www.g7j.com/saas/ebillity-time-tracker",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:90",
+      "slug": "todoist-for-business",
+      "name": "Todoist",
+      "category": "01",
+      "summary": "Todoist",
+      "g7j_url": "https://www.g7j.com/saas/todoist-for-business",
+      "official_url": "https://todoist.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$7/mo"
+      }
+    },
+    {
+      "tool_id": "saas:248",
+      "slug": "toggl",
+      "name": "Toggl",
+      "category": "01",
+      "summary": "Time tracking and capacity planning software",
+      "g7j_url": "https://www.g7j.com/saas/toggl",
+      "official_url": "https://toggl.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": "$2/mo"
+      }
+    },
+    {
+      "tool_id": "saas:7191",
+      "slug": "mcafee-endpoint-security",
+      "name": "Trellix Endpoint Security",
+      "category": "10",
+      "summary": "Trellix Endpoint Security",
+      "g7j_url": "https://www.g7j.com/saas/mcafee-endpoint-security",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:96",
+      "slug": "trello",
+      "name": "Trello",
+      "category": "05",
+      "summary": "Trello",
+      "g7j_url": "https://www.g7j.com/saas/trello",
+      "official_url": "https://trello.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$5/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:31453",
+      "slug": "twitter",
+      "name": "Twitter/X",
+      "category": "01",
+      "summary": "Twitter/X",
+      "g7j_url": "https://www.g7j.com/saas/twitter",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:49653",
+      "slug": "enquetes-maken",
+      "name": "UmfrageOnline",
+      "category": "01",
+      "summary": "UmfrageOnline",
+      "g7j_url": "https://www.g7j.com/saas/enquetes-maken",
+      "official_url": "https://enquetesmaken.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:1964",
+      "slug": "vagaro",
+      "name": "Vagaro",
+      "category": "05",
+      "summary": "Vagaro",
+      "g7j_url": "https://www.g7j.com/saas/vagaro",
+      "official_url": "https://vagaro.io",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:14781",
+      "slug": "vantage-circle",
+      "name": "Vantage Circle",
+      "category": "01",
+      "summary": "Vantage Circle",
+      "g7j_url": "https://www.g7j.com/saas/vantage-circle",
+      "official_url": "https://vantagecircle.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "Custom Pricing"
+      }
+    },
+    {
+      "tool_id": "saas:5374",
+      "slug": "venmo",
+      "name": "Venmo",
+      "category": "03",
+      "summary": "Payment processing platform with social features",
+      "g7j_url": "https://www.g7j.com/saas/venmo",
+      "official_url": "https://venmo.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Transaction Fee",
+        "starting_price": "1.9% + $0.10"
+      }
+    },
+    {
+      "tool_id": "saas:75081",
+      "slug": "viber",
+      "name": "Viber",
+      "category": "01",
+      "summary": "Viber",
+      "g7j_url": "https://www.g7j.com/saas/viber",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:15477",
+      "slug": "videoexpress",
+      "name": "VideoExpress",
+      "category": "01",
+      "summary": "VideoExpress",
+      "g7j_url": "https://www.g7j.com/saas/videoexpress",
+      "official_url": "https://videoexpress.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:1570",
+      "slug": "visio",
+      "name": "Visio",
+      "category": "01",
+      "summary": "Visio",
+      "g7j_url": "https://www.g7j.com/saas/visio",
+      "official_url": "https://visio.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:2159",
+      "slug": "wetransfer",
+      "name": "WeTransfer",
+      "category": "01",
+      "summary": "Fast and simple file transfer service",
+      "g7j_url": "https://www.g7j.com/saas/wetransfer",
+      "official_url": "https://wetransfer.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:7012",
+      "slug": "webex",
+      "name": "Webex Suite",
+      "category": "01",
+      "summary": "Webex Suite",
+      "g7j_url": "https://www.g7j.com/saas/webex",
+      "official_url": "https://www.webex.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$12/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:21514",
+      "slug": "weebly",
+      "name": "Weebly",
+      "category": "05",
+      "summary": "Weebly by Square",
+      "g7j_url": "https://www.g7j.com/saas/weebly",
+      "official_url": "/it-management-software/a/weebly/alternatives/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Flat Rate",
+        "starting_price": "$10/month"
+      }
+    },
+    {
+      "tool_id": "saas:2510",
+      "slug": "whatsapp",
+      "name": "WhatsApp Business",
+      "category": "01",
+      "summary": "Secure messaging and calling platform with basic collaboration features",
+      "g7j_url": "https://www.g7j.com/saas/whatsapp",
+      "official_url": "https://business.whatsapp.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "Free"
+      }
+    },
+    {
+      "tool_id": "saas:2751",
+      "slug": "whova",
+      "name": "Whova",
+      "category": "01",
+      "summary": "Event management and attendee engagement platform",
+      "g7j_url": "https://www.g7j.com/saas/whova",
+      "official_url": "https://whova.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:21510",
+      "slug": "wix",
+      "name": "Wix",
+      "category": "05",
+      "summary": "Wix by Wix",
+      "g7j_url": "https://www.g7j.com/saas/wix",
+      "official_url": "https://wix.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$17/mo"
+      }
+    },
+    {
+      "tool_id": "saas:6075",
+      "slug": "wordpress",
+      "name": "WordPress",
+      "category": "05",
+      "summary": "WordPress",
+      "g7j_url": "https://www.g7j.com/saas/wordpress",
+      "official_url": "https://wordpress.org",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free",
+        "starting_price": "Free / Open Source"
+      }
+    },
+    {
+      "tool_id": "saas:6791",
+      "slug": "workday-hcm",
+      "name": "Workday HCM",
+      "category": "01",
+      "summary": "Workday HCM",
+      "g7j_url": "https://www.g7j.com/saas/workday-hcm",
+      "official_url": "https://workday.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "Custom Pricing"
+      }
+    },
+    {
+      "tool_id": "saas:2775",
+      "slug": "workhuman",
+      "name": "Workhuman",
+      "category": "01",
+      "summary": "Workhuman is an employee engagement platform with recognition, compensation, and career management features.",
+      "g7j_url": "https://www.g7j.com/saas/workhuman",
+      "official_url": "https://workhuman.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:3859",
+      "slug": "wrike",
+      "name": "Wrike",
+      "category": "05",
+      "summary": "Wrike",
+      "g7j_url": "https://www.g7j.com/saas/wrike",
+      "official_url": "https://www.wrike.com/vbk/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:3517",
+      "slug": "writesonic",
+      "name": "Writesonic",
+      "category": "01",
+      "summary": "AI writing tool focused on SEO and content speed",
+      "g7j_url": "https://www.g7j.com/saas/writesonic",
+      "official_url": "https://writesonic.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:5114",
+      "slug": "xero",
+      "name": "Xero",
+      "category": "10",
+      "summary": "Xero",
+      "g7j_url": "https://www.g7j.com/saas/xero",
+      "official_url": "https://xero.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$5/mo"
+      }
+    },
+    {
+      "tool_id": "saas:1773",
+      "slug": "eversign",
+      "name": "Xodo Sign",
+      "category": "01",
+      "summary": "Digital signature and document management solution",
+      "g7j_url": "https://www.g7j.com/saas/eversign",
+      "official_url": "https://xodo.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free Trial",
+        "starting_price": "$7.99/mo"
+      }
+    },
+    {
+      "tool_id": "saas:14882",
+      "slug": "yodeck",
+      "name": "Yodeck",
+      "category": "01",
+      "summary": "Digital signage platform for creating and managing dynamic displays",
+      "g7j_url": "https://www.g7j.com/saas/yodeck",
+      "official_url": "https://www.yodeck.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": "$1.02/mo"
+      }
+    },
+    {
+      "tool_id": "saas:1599",
+      "slug": "zapier",
+      "name": "Zapier",
+      "category": "05",
+      "summary": "Zapier",
+      "g7j_url": "https://www.g7j.com/saas/zapier",
+      "official_url": "https://zapier.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$19.99/mo"
+      }
+    },
+    {
+      "tool_id": "saas:18280",
+      "slug": "zendesk",
+      "name": "Zendesk Suite",
+      "category": "01",
+      "summary": "Zendesk Suite",
+      "g7j_url": "https://www.g7j.com/saas/zendesk",
+      "official_url": "https://zendesk.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$55/agent/mo"
+      }
+    },
+    {
+      "tool_id": "saas:39297",
+      "slug": "ziprecruiter",
+      "name": "ZipRecruiter",
+      "category": "01",
+      "summary": "ZipRecruiter",
+      "g7j_url": "https://www.g7j.com/saas/ziprecruiter",
+      "official_url": "https://www.ziprecruiter.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "Custom Pricing"
+      }
+    },
+    {
+      "tool_id": "saas:13693",
+      "slug": "zoho-crm",
+      "name": "Zoho CRM",
+      "category": "05",
+      "summary": "Zoho CRM",
+      "g7j_url": "https://www.g7j.com/saas/zoho-crm",
+      "official_url": "https://zoho.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$14/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:12886",
+      "slug": "zoho-desk",
+      "name": "Zoho Desk",
+      "category": "01",
+      "summary": "Zoho Desk",
+      "g7j_url": "https://www.g7j.com/saas/zoho-desk",
+      "official_url": "https://zoho.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:3247",
+      "slug": "zoho-social",
+      "name": "Zoho Social",
+      "category": "01",
+      "summary": "Social media management platform with scheduling and analytics",
+      "g7j_url": "https://www.g7j.com/saas/zoho-social",
+      "official_url": "https://www.zoho.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:9941",
+      "slug": "zoom-video-webinar",
+      "name": "Zoom Webinars",
+      "category": "01",
+      "summary": "Zoom Events and Webinars",
+      "g7j_url": "https://www.g7j.com/saas/zoom-video-webinar",
+      "official_url": "https://zoom.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Paid",
+        "starting_price": "$79/mo"
+      }
+    },
+    {
+      "tool_id": "saas:2290",
+      "slug": "zoom-video-conferencing",
+      "name": "Zoom Workplace",
+      "category": "01",
+      "summary": "Zoom Workplace",
+      "g7j_url": "https://www.g7j.com/saas/zoom-video-conferencing",
+      "official_url": "https://zoom.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$13.33/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:5585",
+      "slug": "brightwheel",
+      "name": "brightwheel",
+      "category": "01",
+      "summary": "Comprehensive school management platform",
+      "g7j_url": "https://www.g7j.com/saas/brightwheel",
+      "official_url": "https://tandfonline.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:1551",
+      "slug": "icloud",
+      "name": "iCloud",
+      "category": "01",
+      "summary": "iCloud",
+      "g7j_url": "https://www.g7j.com/saas/icloud",
+      "official_url": "https://icloud.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    },
+    {
+      "tool_id": "saas:1778",
+      "slug": "ilovepdf",
+      "name": "iLovePDF",
+      "category": "01",
+      "summary": "Online PDF document management and processing tools",
+      "g7j_url": "https://www.g7j.com/saas/ilovepdf",
+      "official_url": "https://www.ilovepdf.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$5/mo"
+      }
+    },
+    {
+      "tool_id": "saas:5614",
+      "slug": "ispring-suite",
+      "name": "iSpring Suite",
+      "category": "01",
+      "summary": "iSpring Suite",
+      "g7j_url": "https://www.g7j.com/saas/ispring-suite",
+      "official_url": "https://ispring.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Free Trial",
+        "starting_price": "$3.58/mo"
+      }
+    },
+    {
+      "tool_id": "saas:43",
+      "slug": "monday-com",
+      "name": "monday.com",
+      "category": "05",
+      "summary": "monday AI Work Platform",
+      "g7j_url": "https://www.g7j.com/saas/monday-com",
+      "official_url": "https://monday.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Freemium",
+        "starting_price": "$12/user/mo"
+      }
+    },
+    {
+      "tool_id": "saas:12401",
+      "slug": "progecad-2010-professional",
+      "name": "progeCAD 2010 Professional",
+      "category": "01",
+      "summary": "progeCAD 2010 Professional",
+      "g7j_url": "https://www.g7j.com/saas/progecad-2010-professional",
+      "official_url": "",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_model": "Subscription",
+        "starting_price": ""
+      }
+    }
+  ]
+}

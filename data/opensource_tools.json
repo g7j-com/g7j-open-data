@@ -1,0 +1,3207 @@
+{
+  "source": "https://www.g7j.com",
+  "bundle_hash": "3159944e1a91d0b5",
+  "count": 200,
+  "items": [
+    {
+      "tool_id": "opensource:150",
+      "slug": "sindresorhus-awesome",
+      "name": "awesome",
+      "category": "AI",
+      "summary": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
+      "g7j_url": "https://www.g7j.com/open-source/sindresorhus-awesome",
+      "official_url": "https://github.com/sindresorhus/awesome",
+      "github_url": "https://github.com/sindresorhus/awesome",
+      "stars": 555611,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "CC0-1.0"
+      }
+    },
+    {
+      "tool_id": "opensource:2642",
+      "slug": "public-apis-public-apis",
+      "name": "public-apis",
+      "category": "AI",
+      "summary": "A collective list of free APIs. Contribute to public-apis/public-apis development by creating an account on GitHub.",
+      "g7j_url": "https://www.g7j.com/open-source/public-apis-public-apis",
+      "official_url": "https://apilayer.com",
+      "github_url": "https://github.com/public-apis/public-apis",
+      "stars": 505613,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:8201",
+      "slug": "morluto-rea",
+      "name": "rea",
+      "category": "AI",
+      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "g7j_url": "https://www.g7j.com/open-source/morluto-rea",
+      "official_url": "https://rea.tools",
+      "github_url": "https://github.com/morluto/rea",
+      "stars": 505319,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:459",
+      "slug": "freecodecamp-freecodecamp",
+      "name": "freeCodeCamp",
+      "category": "AI",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "g7j_url": "https://www.g7j.com/open-source/freecodecamp-freecodecamp",
+      "official_url": "https://contribute.freecodecamp.org",
+      "github_url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "stars": 460421,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "BSD-3-Clause"
+      }
+    },
+    {
+      "tool_id": "opensource:7052",
+      "slug": "donnemartin-system-design-primer",
+      "name": "system-design-primer",
+      "category": "Data",
+      "summary": "Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.",
+      "g7j_url": "https://www.g7j.com/open-source/donnemartin-system-design-primer",
+      "official_url": "https://github.com/donnemartin/system-design-primer",
+      "github_url": "https://github.com/donnemartin/system-design-primer",
+      "stars": 380868,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "opensource:6403",
+      "slug": "nilbuild-developer-roadmap",
+      "name": "developer-roadmap",
+      "category": "AI",
+      "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+      "g7j_url": "https://www.g7j.com/open-source/nilbuild-developer-roadmap",
+      "official_url": "https://roadmap.sh",
+      "github_url": "https://github.com/nilbuild/developer-roadmap",
+      "stars": 374179,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "opensource:1746",
+      "slug": "mattpocock-skills",
+      "name": "skills",
+      "category": "AI",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "g7j_url": "https://www.g7j.com/open-source/mattpocock-skills",
+      "official_url": "https://aihero.dev/skills",
+      "github_url": "https://github.com/mattpocock/skills",
+      "stars": 353561,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7149",
+      "slug": "awesome-selfhosted-awesome-selfhosted",
+      "name": "awesome-selfhosted",
+      "category": "AI",
+      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "g7j_url": "https://www.g7j.com/open-source/awesome-selfhosted-awesome-selfhosted",
+      "official_url": "https://awesome-selfhosted.net",
+      "github_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "stars": 348034,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "opensource:6401",
+      "slug": "vinta-awesome-python",
+      "name": "awesome-python",
+      "category": "AI",
+      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "g7j_url": "https://www.g7j.com/open-source/vinta-awesome-python",
+      "official_url": "https://awesome-python.com",
+      "github_url": "https://github.com/vinta/awesome-python",
+      "stars": 341240,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "opensource:460",
+      "slug": "obra-superpowers",
+      "name": "superpowers",
+      "category": "AI",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "g7j_url": "https://www.g7j.com/open-source/obra-superpowers",
+      "official_url": "https://github.com/obra/superpowers",
+      "github_url": "https://github.com/obra/superpowers",
+      "stars": 341152,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1",
+      "slug": "affaan-m-ecc",
+      "name": "ECC",
+      "category": "AI",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "g7j_url": "https://www.g7j.com/open-source/affaan-m-ecc",
+      "official_url": "https://ecc.tools",
+      "github_url": "https://github.com/affaan-m/ECC",
+      "stars": 325509,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1751",
+      "slug": "deepseek-ai-deepseek-harness",
+      "name": "deepseek-harness",
+      "category": "Developer Tools",
+      "summary": "DeepSeek Harness: Everything is a Plugin. Contribute to deepseek-ai/deepseek-harness development by creating an account on GitHub.",
+      "g7j_url": "https://www.g7j.com/open-source/deepseek-ai-deepseek-harness",
+      "official_url": "https://deepseek.com/harness",
+      "github_url": "https://github.com/deepseek-ai/deepseek-harness",
+      "stars": 297850,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:461",
+      "slug": "practical-tutorials-project-based-learning",
+      "name": "project-based-learning",
+      "category": "AI",
+      "summary": "Curated list of project-based tutorials. Contribute to practical-tutorials/project-based-learning development by creating an account on GitHub.",
+      "g7j_url": "https://www.g7j.com/open-source/practical-tutorials-project-based-learning",
+      "official_url": "https://github.com/practical-tutorials/project-based-learning",
+      "github_url": "https://github.com/practical-tutorials/project-based-learning",
+      "stars": 291904,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1744",
+      "slug": "nousresearch-hermes-agent",
+      "name": "hermes-agent",
+      "category": "AI",
+      "summary": "The agent that grows with you. Contribute to NousResearch/hermes-agent development by creating an account on GitHub.",
+      "g7j_url": "https://www.g7j.com/open-source/nousresearch-hermes-agent",
+      "official_url": "https://hermesagent.com",
+      "github_url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 274743,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:16422",
+      "slug": "facebook-react",
+      "name": "react",
+      "category": "Web Frameworks",
+      "summary": "The library for web and native user interfaces. Contribute to react/react development by creating an account on GitHub.",
+      "g7j_url": "https://www.g7j.com/open-source/facebook-react",
+      "official_url": "https://react.dev",
+      "github_url": "https://github.com/react/react",
+      "stars": 252691,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:3063",
+      "slug": "anomalyco-opencode",
+      "name": "opencode",
+      "category": "AI",
+      "summary": "The open source coding agent. Contribute to anomalyco/opencode development by creating an account on GitHub.",
+      "g7j_url": "https://www.g7j.com/open-source/anomalyco-opencode",
+      "official_url": "https://opencode.ai",
+      "github_url": "https://github.com/anomalyco/opencode",
+      "stars": 234684,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:3812",
+      "slug": "firecrawl-firecrawl",
+      "name": "firecrawl",
+      "category": "AI",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "g7j_url": "https://www.g7j.com/open-source/firecrawl-firecrawl",
+      "official_url": "https://firecrawl.dev",
+      "github_url": "https://github.com/firecrawl/firecrawl",
+      "stars": 222197,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "opensource:151",
+      "slug": "dietrichgebert-ponytail",
+      "name": "ponytail",
+      "category": "AI",
+      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "g7j_url": "https://www.g7j.com/open-source/dietrichgebert-ponytail",
+      "official_url": "https://ponytail.dev",
+      "github_url": "https://github.com/DietrichGebert/ponytail",
+      "stars": 216990,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1605",
+      "slug": "yt-dlp-yt-dlp",
+      "name": "yt-dlp",
+      "category": "Developer Tools",
+      "summary": "A feature-rich command-line audio/video downloader",
+      "g7j_url": "https://www.g7j.com/open-source/yt-dlp-yt-dlp",
+      "official_url": "https://github.com/yt-dlp/yt-dlp",
+      "github_url": "https://github.com/yt-dlp/yt-dlp",
+      "stars": 216975,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Unlicense"
+      }
+    },
+    {
+      "tool_id": "opensource:7145",
+      "slug": "n8n-io-n8n",
+      "name": "n8n",
+      "category": "AI",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "g7j_url": "https://www.g7j.com/open-source/n8n-io-n8n",
+      "official_url": "https://n8n.io",
+      "github_url": "https://github.com/n8n-io/n8n",
+      "stars": 214753,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Sustainable-Use-License"
+      }
+    },
+    {
+      "tool_id": "opensource:4714",
+      "slug": "ossu-computer-science",
+      "name": "computer-science",
+      "category": "AI",
+      "summary": "🎓 Path to a free self-taught education in Computer Science!",
+      "g7j_url": "https://www.g7j.com/open-source/ossu-computer-science",
+      "official_url": "https://cs.ossu.dev",
+      "github_url": "https://github.com/ossu/computer-science",
+      "stars": 213773,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:462",
+      "slug": "microsoft-markitdown",
+      "name": "markitdown",
+      "category": "AI",
+      "summary": "Python tool for converting files and office documents to Markdown.",
+      "g7j_url": "https://www.g7j.com/open-source/microsoft-markitdown",
+      "official_url": "https://github.com/microsoft/markitdown",
+      "github_url": "https://github.com/microsoft/markitdown",
+      "stars": 203051,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1750",
+      "slug": "tensorflow-tensorflow",
+      "name": "tensorflow",
+      "category": "AI",
+      "summary": "An Open Source Machine Learning Framework for Everyone",
+      "g7j_url": "https://www.g7j.com/open-source/tensorflow-tensorflow",
+      "official_url": "https://tensorflow.org",
+      "github_url": "https://github.com/tensorflow/tensorflow",
+      "stars": 201463,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:1452",
+      "slug": "avelino-awesome-go",
+      "name": "awesome-go",
+      "category": "AI",
+      "summary": "A curated list of awesome Go frameworks, libraries and software",
+      "g7j_url": "https://www.g7j.com/open-source/avelino-awesome-go",
+      "official_url": "https://awesome-go.com",
+      "github_url": "https://github.com/avelino/awesome-go",
+      "stars": 200681,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:22",
+      "slug": "stablyai-orca",
+      "name": "orca",
+      "category": "AI",
+      "summary": "Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime.",
+      "g7j_url": "https://www.g7j.com/open-source/stablyai-orca",
+      "official_url": "https://orca.dev",
+      "github_url": "https://github.com/stablyai/orca",
+      "stars": 198175,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:4711",
+      "slug": "trekhleb-javascript-algorithms",
+      "name": "javascript-algorithms",
+      "category": "AI",
+      "summary": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
+      "g7j_url": "https://www.g7j.com/open-source/trekhleb-javascript-algorithms",
+      "official_url": "https://github.com/trekhleb/javascript-algorithms",
+      "github_url": "https://github.com/trekhleb/javascript-algorithms",
+      "stars": 196798,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1748",
+      "slug": "microsoft-vscode",
+      "name": "vscode",
+      "category": "Developer Tools",
+      "summary": "Visual Studio Code. Contribute to microsoft/vscode development by creating an account on GitHub.",
+      "g7j_url": "https://www.g7j.com/open-source/microsoft-vscode",
+      "official_url": "https://code.visualstudio.com",
+      "github_url": "https://github.com/microsoft/vscode",
+      "stars": 195812,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:588",
+      "slug": "ultraworkers-claw-code",
+      "name": "claw-code",
+      "category": "Developer Tools",
+      "summary": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "g7j_url": "https://www.g7j.com/open-source/ultraworkers-claw-code",
+      "official_url": "https://github.com/ultraworkers/claw-code",
+      "github_url": "https://github.com/ultraworkers/claw-code",
+      "stars": 195292,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:6",
+      "slug": "ohmyzsh-ohmyzsh",
+      "name": "ohmyzsh",
+      "category": "Developer Tools",
+      "summary": "🙃 A delightful community-driven (with 2,500+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest upda...",
+      "g7j_url": "https://www.g7j.com/open-source/ohmyzsh-ohmyzsh",
+      "official_url": "https://ohmyz.sh",
+      "github_url": "https://github.com/ohmyzsh/ohmyzsh",
+      "stars": 191414,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:463",
+      "slug": "ollama-ollama",
+      "name": "ollama",
+      "category": "AI",
+      "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "g7j_url": "https://www.g7j.com/open-source/ollama-ollama",
+      "official_url": "https://ollama.com",
+      "github_url": "https://github.com/ollama/ollama",
+      "stars": 190833,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:6398",
+      "slug": "significant-gravitas-autogpt",
+      "name": "AutoGPT",
+      "category": "AI",
+      "summary": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+      "g7j_url": "https://www.g7j.com/open-source/significant-gravitas-autogpt",
+      "official_url": "https://agpt.co",
+      "github_url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "stars": 188642,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "PolyForm-Source-Available"
+      }
+    },
+    {
+      "tool_id": "opensource:589",
+      "slug": "flutter-flutter",
+      "name": "flutter",
+      "category": "Developer Tools",
+      "summary": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
+      "g7j_url": "https://www.g7j.com/open-source/flutter-flutter",
+      "official_url": "https://flutter.dev",
+      "github_url": "https://github.com/flutter/flutter",
+      "stars": 181738,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "BSD-3-Clause"
+      }
+    },
+    {
+      "tool_id": "opensource:7045",
+      "slug": "f-prompts-chat",
+      "name": "prompts.chat",
+      "category": "AI",
+      "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "g7j_url": "https://www.g7j.com/open-source/f-prompts-chat",
+      "official_url": "https://prompts.chat",
+      "github_url": "https://github.com/f/prompts.chat",
+      "stars": 180417,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:2",
+      "slug": "msitarzewski-agency-agents",
+      "name": "agency-agents",
+      "category": "AI",
+      "summary": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "g7j_url": "https://www.g7j.com/open-source/msitarzewski-agency-agents",
+      "official_url": "https://github.com/msitarzewski/agency-agents",
+      "github_url": "https://github.com/msitarzewski/agency-agents",
+      "stars": 177015,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7",
+      "slug": "twbs-bootstrap",
+      "name": "bootstrap",
+      "category": "Developer Tools",
+      "summary": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "g7j_url": "https://www.g7j.com/open-source/twbs-bootstrap",
+      "official_url": "https://getbootstrap.com",
+      "github_url": "https://github.com/twbs/bootstrap",
+      "stars": 175219,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:8",
+      "slug": "huggingface-transformers",
+      "name": "transformers",
+      "category": "AI",
+      "summary": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+      "g7j_url": "https://www.g7j.com/open-source/huggingface-transformers",
+      "official_url": "https://github.com/huggingface/transformers",
+      "github_url": "https://github.com/huggingface/transformers",
+      "stars": 170045,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:465",
+      "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "name": "ui-ux-pro-max-skill",
+      "category": "AI",
+      "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "g7j_url": "https://www.g7j.com/open-source/nextlevelbuilder-ui-ux-pro-max-skill",
+      "official_url": "https://www.uupm.cc",
+      "github_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 165910,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7147",
+      "slug": "langgenius-dify",
+      "name": "dify",
+      "category": "AI",
+      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "g7j_url": "https://www.g7j.com/open-source/langgenius-dify",
+      "official_url": "https://dify.ai",
+      "github_url": "https://github.com/langgenius/dify",
+      "stars": 163387,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "opensource:13",
+      "slug": "graphify-labs-graphify",
+      "name": "graphify",
+      "category": "AI",
+      "summary": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "g7j_url": "https://www.g7j.com/open-source/graphify-labs-graphify",
+      "official_url": "https://graphify.com",
+      "github_url": "https://github.com/Graphify-Labs/graphify",
+      "stars": 163050,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:10",
+      "slug": "farion1231-cc-switch",
+      "name": "cc-switch",
+      "category": "AI",
+      "summary": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Grok Build & Hermes Agent. Only official website: ccswitch.io",
+      "g7j_url": "https://www.g7j.com/open-source/farion1231-cc-switch",
+      "official_url": "https://ccswitch.io",
+      "github_url": "https://github.com/farion1231/cc-switch",
+      "stars": 162725,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7760",
+      "slug": "open-webui-open-webui",
+      "name": "open-webui",
+      "category": "AI",
+      "summary": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "g7j_url": "https://www.g7j.com/open-source/open-webui-open-webui",
+      "official_url": "https://openwebui.com",
+      "github_url": "https://github.com/open-webui/open-webui",
+      "stars": 161576,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "BSD-3-Clause"
+      }
+    },
+    {
+      "tool_id": "opensource:7148",
+      "slug": "anthropics-claude-code",
+      "name": "claude-code",
+      "category": "Developer Tools",
+      "summary": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "g7j_url": "https://www.g7j.com/open-source/anthropics-claude-code",
+      "official_url": "https://code.claude.com/docs/en/overview",
+      "github_url": "https://github.com/anthropics/claude-code",
+      "stars": 159844,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": ""
+      }
+    },
+    {
+      "tool_id": "opensource:9",
+      "slug": "langflow-ai-langflow",
+      "name": "langflow",
+      "category": "AI",
+      "summary": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+      "g7j_url": "https://www.g7j.com/open-source/langflow-ai-langflow",
+      "official_url": "http://www.langflow.org",
+      "github_url": "https://github.com/langflow-ai/langflow",
+      "stars": 157393,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:464",
+      "slug": "github-spec-kit",
+      "name": "spec-kit",
+      "category": "AI",
+      "summary": "💫 Toolkit to help you get started with SDD or any other process!",
+      "g7j_url": "https://www.g7j.com/open-source/github-spec-kit",
+      "official_url": "https://github.com/github/spec-kit",
+      "github_url": "https://github.com/github/spec-kit",
+      "stars": 156349,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1470",
+      "slug": "comfy-org-comfyui",
+      "name": "ComfyUI",
+      "category": "AI",
+      "summary": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "g7j_url": "https://www.g7j.com/open-source/comfy-org-comfyui",
+      "official_url": "https://www.comfy.org",
+      "github_url": "https://github.com/Comfy-Org/ComfyUI",
+      "stars": 152171,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "GPL-3.0"
+      }
+    },
+    {
+      "tool_id": "opensource:1755",
+      "slug": "langchain-ai-langchain",
+      "name": "langchain",
+      "category": "AI",
+      "summary": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "g7j_url": "https://www.g7j.com/open-source/langchain-ai-langchain",
+      "official_url": "https://docs.langchain.com/langchain",
+      "github_url": "https://github.com/langchain-ai/langchain",
+      "stars": 150988,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1454",
+      "slug": "shubhamsaboo-awesome-llm-apps",
+      "name": "awesome-llm-apps",
+      "category": "AI",
+      "summary": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "g7j_url": "https://www.g7j.com/open-source/shubhamsaboo-awesome-llm-apps",
+      "official_url": "https://www.theunwindai.com",
+      "github_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "stars": 148649,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:6402",
+      "slug": "ripienaar-free-for-dev",
+      "name": "free-for-dev",
+      "category": "AI",
+      "summary": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+      "g7j_url": "https://www.g7j.com/open-source/ripienaar-free-for-dev",
+      "official_url": "https://free-for.dev",
+      "github_url": "https://github.com/ripienaar/free-for-dev",
+      "stars": 146117,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": ""
+      }
+    },
+    {
+      "tool_id": "opensource:11",
+      "slug": "garrytan-gstack",
+      "name": "gstack",
+      "category": "AI",
+      "summary": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+      "g7j_url": "https://www.g7j.com/open-source/garrytan-gstack",
+      "official_url": "https://github.com/garrytan/gstack",
+      "github_url": "https://github.com/garrytan/gstack",
+      "stars": 145082,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:16421",
+      "slug": "vercel-next-js",
+      "name": "next.js",
+      "category": "Web Frameworks",
+      "summary": "The React Framework. Contribute to vercel/next.js development by creating an account on GitHub.",
+      "g7j_url": "https://www.g7j.com/open-source/vercel-next-js",
+      "official_url": "https://nextjs.org",
+      "github_url": "https://github.com/vercel/next.js",
+      "stars": 144077,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:467",
+      "slug": "voltagent-awesome-design-md",
+      "name": "awesome-design-md",
+      "category": "Developer Tools",
+      "summary": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "g7j_url": "https://www.g7j.com/open-source/voltagent-awesome-design-md",
+      "official_url": "https://getdesign.md/design-md-pro",
+      "github_url": "https://github.com/VoltAgent/awesome-design-md",
+      "stars": 143115,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:501",
+      "slug": "microsoft-powertoys",
+      "name": "PowerToys",
+      "category": "Developer Tools",
+      "summary": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "g7j_url": "https://www.g7j.com/open-source/microsoft-powertoys",
+      "official_url": "https://github.com/microsoft/PowerToys",
+      "github_url": "https://github.com/microsoft/PowerToys",
+      "stars": 142597,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7955",
+      "slug": "ytdl-org-youtube-dl",
+      "name": "youtube-dl",
+      "category": "Security",
+      "summary": "Command-line program to download videos from YouTube.com and other video sites",
+      "g7j_url": "https://www.g7j.com/open-source/ytdl-org-youtube-dl",
+      "official_url": "http://ytdl-org.github.io/youtube-dl",
+      "github_url": "https://github.com/ytdl-org/youtube-dl",
+      "stars": 141817,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Unlicense"
+      }
+    },
+    {
+      "tool_id": "opensource:1749",
+      "slug": "ggml-org-llama-cpp",
+      "name": "llama.cpp",
+      "category": "AI",
+      "summary": "LLM inference in C/C++. Contribute to ggml-org/llama.cpp development by creating an account on GitHub.",
+      "g7j_url": "https://www.g7j.com/open-source/ggml-org-llama-cpp",
+      "official_url": "https://llama.app",
+      "github_url": "https://github.com/ggml-org/llama.cpp",
+      "stars": 139949,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1753",
+      "slug": "openai-codex",
+      "name": "codex",
+      "category": "AI",
+      "summary": "Lightweight coding agent that runs in your terminal",
+      "g7j_url": "https://www.g7j.com/open-source/openai-codex",
+      "official_url": "https://github.com/openai/codex",
+      "github_url": "https://github.com/openai/codex",
+      "stars": 139302,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:1747",
+      "slug": "excalidraw-excalidraw",
+      "name": "excalidraw",
+      "category": "Developer Tools",
+      "summary": "Virtual whiteboard for sketching hand-drawn like diagrams",
+      "g7j_url": "https://www.g7j.com/open-source/excalidraw-excalidraw",
+      "official_url": "https://excalidraw.com",
+      "github_url": "https://github.com/excalidraw/excalidraw",
+      "stars": 137716,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1471",
+      "slug": "rustdesk-rustdesk",
+      "name": "rustdesk",
+      "category": "Developer Tools",
+      "summary": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "g7j_url": "https://www.g7j.com/open-source/rustdesk-rustdesk",
+      "official_url": "https://rustdesk.com",
+      "github_url": "https://github.com/rustdesk/rustdesk",
+      "stars": 136527,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "opensource:18",
+      "slug": "leonxlnx-taste-skill",
+      "name": "taste-skill",
+      "category": "AI",
+      "summary": "SerpApi · SerpApi is the world's leading provider of search data, pioneering APIs that turn search engine results into structured, developer-ready information. interfaces.dev · A design engineering magazine by Jakub Krehel React Bits · animated React components for creative interfaces IMG.LY · CreativeEditor SDK Sen...",
+      "g7j_url": "https://www.g7j.com/open-source/leonxlnx-taste-skill",
+      "official_url": "https://tasteskill.dev",
+      "github_url": "https://github.com/Leonxlnx/taste-skill",
+      "stars": 131547,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:16426",
+      "slug": "shadcn-ui-ui",
+      "name": "ui",
+      "category": "Web Frameworks",
+      "summary": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+      "g7j_url": "https://www.g7j.com/open-source/shadcn-ui-ui",
+      "official_url": "https://ui.shadcn.com",
+      "github_url": "https://github.com/shadcn-ui/ui",
+      "stars": 131094,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:2678",
+      "slug": "debpalash-voicestudio",
+      "name": "VoiceStudio",
+      "category": "AI",
+      "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "g7j_url": "https://www.g7j.com/open-source/debpalash-voicestudio",
+      "official_url": "https://voicestudio.sh",
+      "github_url": "https://github.com/debpalash/VoiceStudio",
+      "stars": 130875,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "opensource:1752",
+      "slug": "kubernetes-kubernetes",
+      "name": "kubernetes",
+      "category": "Infrastructure",
+      "summary": "Production-Grade Container Scheduling and Management",
+      "g7j_url": "https://www.g7j.com/open-source/kubernetes-kubernetes",
+      "official_url": "https://kubernetes.io",
+      "github_url": "https://github.com/kubernetes/kubernetes",
+      "stars": 129011,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:489",
+      "slug": "pbakaus-impeccable",
+      "name": "impeccable",
+      "category": "AI",
+      "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, and catch AI slop before it ships.",
+      "g7j_url": "https://www.g7j.com/open-source/pbakaus-impeccable",
+      "official_url": "https://impeccable.style",
+      "github_url": "https://github.com/pbakaus/impeccable",
+      "stars": 128743,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:4712",
+      "slug": "hack-with-github-awesome-hacking",
+      "name": "Awesome-Hacking",
+      "category": "AI",
+      "summary": "A collection of various awesome lists for hackers, pentesters and security researchers",
+      "g7j_url": "https://www.g7j.com/open-source/hack-with-github-awesome-hacking",
+      "official_url": "https://github.com/Hack-with-Github/Awesome-Hacking",
+      "github_url": "https://github.com/Hack-with-Github/Awesome-Hacking",
+      "stars": 128720,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "CC0-1.0"
+      }
+    },
+    {
+      "tool_id": "opensource:468",
+      "slug": "earendil-works-pi",
+      "name": "pi",
+      "category": "AI",
+      "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "g7j_url": "https://www.g7j.com/open-source/earendil-works-pi",
+      "official_url": "https://github.com/earendil-works/pi",
+      "github_url": "https://github.com/earendil-works/pi",
+      "stars": 127847,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:6400",
+      "slug": "juliusbrussee-caveman",
+      "name": "caveman",
+      "category": "AI",
+      "summary": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
+      "g7j_url": "https://www.g7j.com/open-source/juliusbrussee-caveman",
+      "official_url": "https://docs.caveman.so/caveman",
+      "github_url": "https://github.com/JuliusBrussee/caveman",
+      "stars": 127778,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:590",
+      "slug": "react-react-native",
+      "name": "react-native",
+      "category": "Developer Tools",
+      "summary": "A framework for building native applications using React",
+      "g7j_url": "https://www.g7j.com/open-source/react-react-native",
+      "official_url": "https://reactnative.dev",
+      "github_url": "https://github.com/react/react-native",
+      "stars": 127169,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:469",
+      "slug": "tauricresearch-tradingagents",
+      "name": "TradingAgents",
+      "category": "AI",
+      "summary": "TradingAgents: Towards Agentic Finance Research. Contribute to TauricResearch/TradingAgents development by creating an account on GitHub.",
+      "g7j_url": "https://www.g7j.com/open-source/tauricresearch-tradingagents",
+      "official_url": "https://tauric.ai",
+      "github_url": "https://github.com/TauricResearch/TradingAgents",
+      "stars": 126850,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:471",
+      "slug": "addyosmani-agent-skills",
+      "name": "agent-skills",
+      "category": "AI",
+      "summary": "Skills encode the workflows, quality gates, and best practices that senior engineers use when building software. These ones are packaged so AI agents follow them consistently across every phase of development.",
+      "g7j_url": "https://www.g7j.com/open-source/addyosmani-agent-skills",
+      "official_url": "https://skills.addy.ie",
+      "github_url": "https://github.com/addyosmani/agent-skills",
+      "stars": 125869,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:466",
+      "slug": "microsoft-generative-ai-for-beginners",
+      "name": "generative-ai-for-beginners",
+      "category": "AI",
+      "summary": "21 Lessons, Get Started Building with Generative AI",
+      "g7j_url": "https://www.g7j.com/open-source/microsoft-generative-ai-for-beginners",
+      "official_url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "github_url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "stars": 125699,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1756",
+      "slug": "electron-electron",
+      "name": "electron",
+      "category": "Developer Tools",
+      "summary": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "g7j_url": "https://www.g7j.com/open-source/electron-electron",
+      "official_url": "https://electronjs.org",
+      "github_url": "https://github.com/electron/electron",
+      "stars": 124429,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:3065",
+      "slug": "browser-use-browser-use",
+      "name": "browser-use",
+      "category": "AI",
+      "summary": "Browser Use: open source browser agent infrastructure",
+      "g7j_url": "https://www.g7j.com/open-source/browser-use-browser-use",
+      "official_url": "https://browser-use.com",
+      "github_url": "https://github.com/browser-use/browser-use",
+      "stars": 123956,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7952",
+      "slug": "nodejs-node",
+      "name": "node",
+      "category": "Developer Tools",
+      "summary": "Node.js JavaScript runtime ✨🐢🚀✨. Contribute to nodejs/node development by creating an account on GitHub.",
+      "g7j_url": "https://www.g7j.com/open-source/nodejs-node",
+      "official_url": "https://nodejs.org",
+      "github_url": "https://github.com/nodejs/node",
+      "stars": 123763,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:474",
+      "slug": "sherlock-project-sherlock",
+      "name": "sherlock",
+      "category": "Developer Tools",
+      "summary": "Packages for ParrotOS and Ubuntu 24.04, maintained by a third party, appear to be broken . Users of these systems should defer to uv / pipx / pip or Docker.",
+      "g7j_url": "https://www.g7j.com/open-source/sherlock-project-sherlock",
+      "official_url": "https://sherlockproject.xyz",
+      "github_url": "https://github.com/sherlock-project/sherlock",
+      "stars": 123613,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:17",
+      "slug": "thedotmack-claude-mem",
+      "name": "claude-mem",
+      "category": "AI",
+      "summary": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "g7j_url": "https://www.g7j.com/open-source/thedotmack-claude-mem",
+      "official_url": "https://claude-mem.ai",
+      "github_url": "https://github.com/thedotmack/claude-mem",
+      "stars": 123542,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:482",
+      "slug": "paperclipai-paperclip",
+      "name": "paperclip",
+      "category": "AI",
+      "summary": "Paperclip is a Node.js server and React UI that orchestrates a team of AI agents to run a business. Bring your own agents, assign goals, and track work and costs from one dashboard. Choose models and harnesses per agent while keeping your team's tasks, skills, permissions, and history in one place.",
+      "g7j_url": "https://www.g7j.com/open-source/paperclipai-paperclip",
+      "official_url": "https://paperclip.ing",
+      "github_url": "https://github.com/paperclipai/paperclip",
+      "stars": 123223,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:3814",
+      "slug": "immich-app-immich",
+      "name": "immich",
+      "category": "Cross-Category",
+      "summary": "High performance self-hosted photo and video management solution.",
+      "g7j_url": "https://www.g7j.com/open-source/immich-app-immich",
+      "official_url": "https://immich.app",
+      "github_url": "https://github.com/immich-app/immich",
+      "stars": 122676,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "opensource:1754",
+      "slug": "godotengine-godot",
+      "name": "godot",
+      "category": "Developer Tools",
+      "summary": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "g7j_url": "https://www.g7j.com/open-source/godotengine-godot",
+      "official_url": "https://godotengine.org",
+      "github_url": "https://github.com/godotengine/godot",
+      "stars": 122531,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:153",
+      "slug": "panniantong-agent-reach",
+      "name": "Agent-Reach",
+      "category": "AI",
+      "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "g7j_url": "https://www.g7j.com/open-source/panniantong-agent-reach",
+      "official_url": "https://github.com/Panniantong/Agent-Reach",
+      "github_url": "https://github.com/Panniantong/Agent-Reach",
+      "stars": 122393,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:14",
+      "slug": "jaywcjlove-awesome-mac",
+      "name": "awesome-mac",
+      "category": "AI",
+      "summary": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
+      "g7j_url": "https://www.g7j.com/open-source/jaywcjlove-awesome-mac",
+      "official_url": "https://git.io/macx",
+      "github_url": "https://github.com/jaywcjlove/awesome-mac",
+      "stars": 121359,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "CC0-1.0"
+      }
+    },
+    {
+      "tool_id": "opensource:15",
+      "slug": "supabase-supabase",
+      "name": "supabase",
+      "category": "Data",
+      "summary": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+      "g7j_url": "https://www.g7j.com/open-source/supabase-supabase",
+      "official_url": "https://supabase.com",
+      "github_url": "https://github.com/supabase/supabase",
+      "stars": 116225,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:1757",
+      "slug": "openai-whisper",
+      "name": "whisper",
+      "category": "Developer Tools",
+      "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "g7j_url": "https://www.g7j.com/open-source/openai-whisper",
+      "official_url": "https://github.com/openai/whisper",
+      "github_url": "https://github.com/openai/whisper",
+      "stars": 115194,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:16",
+      "slug": "nexu-io-open-design",
+      "name": "open-design",
+      "category": "AI",
+      "summary": "🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: prototypes, landing pages, dashboards, slides, images & video — real files, HTML/PDF/PPTX/MP4 export. 🤖 Claude Code / Codex / Cursor / DeepSeek Harness / OpenC...",
+      "g7j_url": "https://www.g7j.com/open-source/nexu-io-open-design",
+      "official_url": "https://open-design.ai",
+      "github_url": "https://github.com/nexu-io/open-design",
+      "stars": 112879,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:27",
+      "slug": "tt-a1i-archify",
+      "name": "archify",
+      "category": "Developer Tools",
+      "summary": "Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams—self-contained HTML with motion and crisp export.",
+      "g7j_url": "https://www.g7j.com/open-source/tt-a1i-archify",
+      "official_url": "https://archify.si",
+      "github_url": "https://github.com/tt-a1i/archify",
+      "stars": 112606,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7954",
+      "slug": "papers-we-love-papers-we-love",
+      "name": "papers-we-love",
+      "category": "Developer Tools",
+      "summary": "Papers from the computer science community to read and discuss.",
+      "g7j_url": "https://www.g7j.com/open-source/papers-we-love-papers-we-love",
+      "official_url": "http://paperswelove.org",
+      "github_url": "https://github.com/papers-we-love/papers-we-love",
+      "stars": 112573,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": ""
+      }
+    },
+    {
+      "tool_id": "opensource:1602",
+      "slug": "fatedier-frp",
+      "name": "frp",
+      "category": "Infrastructure",
+      "summary": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
+      "g7j_url": "https://www.g7j.com/open-source/fatedier-frp",
+      "official_url": "https://github.com/fatedier/frp",
+      "github_url": "https://github.com/fatedier/frp",
+      "stars": 111209,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:1459",
+      "slug": "heygen-com-hyperframes",
+      "name": "hyperframes",
+      "category": "AI",
+      "summary": "HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that.",
+      "g7j_url": "https://www.g7j.com/open-source/heygen-com-hyperframes",
+      "official_url": "https://hyperframes.studio",
+      "github_url": "https://github.com/heygen-com/hyperframes",
+      "stars": 110840,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:7948",
+      "slug": "rasbt-llms-from-scratch",
+      "name": "LLMs-from-scratch",
+      "category": "AI",
+      "summary": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "g7j_url": "https://www.g7j.com/open-source/rasbt-llms-from-scratch",
+      "official_url": "https://amzn.to/4fqvn0D",
+      "github_url": "https://github.com/rasbt/LLMs-from-scratch",
+      "stars": 110245,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:3",
+      "slug": "google-gemini-gemini-cli",
+      "name": "gemini-cli",
+      "category": "AI",
+      "summary": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "g7j_url": "https://www.g7j.com/open-source/google-gemini-gemini-cli",
+      "official_url": "https://geminicli.com",
+      "github_url": "https://github.com/google-gemini/gemini-cli",
+      "stars": 110132,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:4",
+      "slug": "d4vinci-scrapling",
+      "name": "Scrapling",
+      "category": "AI",
+      "summary": "🕷️ An adaptive Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+      "g7j_url": "https://www.g7j.com/open-source/d4vinci-scrapling",
+      "official_url": "https://scrapling.readthedocs.io/en/latest",
+      "github_url": "https://github.com/D4Vinci/Scrapling",
+      "stars": 110030,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "BSD-3-Clause"
+      }
+    },
+    {
+      "tool_id": "opensource:1758",
+      "slug": "axios-axios",
+      "name": "axios",
+      "category": "AI",
+      "summary": "Promise based HTTP client for the browser and node.js",
+      "g7j_url": "https://www.g7j.com/open-source/axios-axios",
+      "official_url": "https://axios-http.com",
+      "github_url": "https://github.com/axios/axios",
+      "stars": 109560,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:161",
+      "slug": "ruvnet-ruview",
+      "name": "RuView",
+      "category": "AI",
+      "summary": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "g7j_url": "https://www.g7j.com/open-source/ruvnet-ruview",
+      "official_url": "https://cognitum.one",
+      "github_url": "https://github.com/ruvnet/RuView",
+      "stars": 107837,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7150",
+      "slug": "pytorch-pytorch",
+      "name": "pytorch",
+      "category": "AI",
+      "summary": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "g7j_url": "https://www.g7j.com/open-source/pytorch-pytorch",
+      "official_url": "https://pytorch.org",
+      "github_url": "https://github.com/pytorch/pytorch",
+      "stars": 106199,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "BSD-3-Clause"
+      }
+    },
+    {
+      "tool_id": "opensource:7918",
+      "slug": "goldbergyoni-nodebestpractices",
+      "name": "nodebestpractices",
+      "category": "Developer Tools",
+      "summary": "✅ The Node.js best practices list (July 2026). Contribute to goldbergyoni/nodebestpractices development by creating an account on GitHub.",
+      "g7j_url": "https://www.g7j.com/open-source/goldbergyoni-nodebestpractices",
+      "official_url": "https://github.com/goldbergyoni/nodebestpractices",
+      "github_url": "https://github.com/goldbergyoni/nodebestpractices",
+      "stars": 105820,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "CC-BY-SA-4.0"
+      }
+    },
+    {
+      "tool_id": "opensource:261",
+      "slug": "microsoft-terminal",
+      "name": "terminal",
+      "category": "Developer Tools",
+      "summary": "The new Windows Terminal and the original Windows console host, all in the same place!",
+      "g7j_url": "https://www.g7j.com/open-source/microsoft-terminal",
+      "official_url": "https://github.com/microsoft/terminal",
+      "github_url": "https://github.com/microsoft/terminal",
+      "stars": 105698,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:470",
+      "slug": "fastapi-fastapi",
+      "name": "fastapi",
+      "category": "Security",
+      "summary": "FastAPI framework, high performance, easy to learn, fast to code, ready for production.",
+      "g7j_url": "https://www.g7j.com/open-source/fastapi-fastapi",
+      "official_url": "https://fastapi.tiangolo.com",
+      "github_url": "https://github.com/fastapi/fastapi",
+      "stars": 105582,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1759",
+      "slug": "localsend-localsend",
+      "name": "localsend",
+      "category": "Developer Tools",
+      "summary": "[ci-badge]: https://github.com/localsend/localsend/actions/workflows/ci.yml/badge.svg [ci-workflow]: https://github.com/localsend/localsend/actions/workflows/ci.yml [translate-badge]: https://hosted.weblate.org/widget/localsend/app/svg-badge.svg [translate-link]: https://hosted.weblate.org/engage/localsend/ [packaging.",
+      "g7j_url": "https://www.g7j.com/open-source/localsend-localsend",
+      "official_url": "https://localsend.org",
+      "github_url": "https://github.com/localsend/localsend",
+      "stars": 105078,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:7152",
+      "slug": "neovim-neovim",
+      "name": "neovim",
+      "category": "Developer Tools",
+      "summary": "- Simplify maintenance and encourage contributions - Split the work between multiple developers - Enable [advanced UIs] without modifications to the core - Maximize extensibility.",
+      "g7j_url": "https://www.g7j.com/open-source/neovim-neovim",
+      "official_url": "https://neovim.io",
+      "github_url": "https://github.com/neovim/neovim",
+      "stars": 104492,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:472",
+      "slug": "microsoft-playwright",
+      "name": "playwright",
+      "category": "AI",
+      "summary": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
+      "g7j_url": "https://www.g7j.com/open-source/microsoft-playwright",
+      "official_url": "https://playwright.dev",
+      "github_url": "https://github.com/microsoft/playwright",
+      "stars": 102967,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:1760",
+      "slug": "angular-angular",
+      "name": "angular",
+      "category": "Developer Tools",
+      "summary": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages.",
+      "g7j_url": "https://www.g7j.com/open-source/angular-angular",
+      "official_url": "https://angular.dev",
+      "github_url": "https://github.com/angular/angular",
+      "stars": 101760,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:479",
+      "slug": "opencut-app-opencut",
+      "name": "OpenCut",
+      "category": "AI",
+      "summary": "- First-class third party plugins (made possible by a plugin-first architecture) - Desktop, mobile, and browser from one codebase (Rust core) - MCP server (for AI agents) - Headless mode (automation, batch rendering) - A scripting tab directly in the editor.",
+      "g7j_url": "https://www.g7j.com/open-source/opencut-app-opencut",
+      "official_url": "https://opencut.app",
+      "github_url": "https://github.com/OpenCut-app/OpenCut",
+      "stars": 100752,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:3763",
+      "slug": "hacksider-deep-live-cam",
+      "name": "Deep-Live-Cam",
+      "category": "AI",
+      "summary": "Real-time face swap and video deepfake with a single click and only a single image.",
+      "g7j_url": "https://www.g7j.com/open-source/hacksider-deep-live-cam",
+      "official_url": "https://deeplivecam.net",
+      "github_url": "https://github.com/hacksider/Deep-Live-Cam",
+      "stars": 99735,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "opensource:4275",
+      "slug": "punkpeye-awesome-mcp-servers",
+      "name": "awesome-mcp-servers",
+      "category": "AI",
+      "summary": "MCP is an open protocol that enables AI models to securely interact with local and remote resources through standardized server implementations. This list focuses on production-ready and experimental MCP servers that extend AI capabilities through file access, database connections, API integrations, and other contex...",
+      "g7j_url": "https://www.g7j.com/open-source/punkpeye-awesome-mcp-servers",
+      "official_url": "https://glama.ai/mcp/servers",
+      "github_url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "stars": 99397,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7154",
+      "slug": "stirling-tools-stirling-pdf",
+      "name": "Stirling-PDF",
+      "category": "Cross-Category",
+      "summary": "Stirling PDF is a powerful, open-source PDF editing platform. Run it as a personal desktop app, in the browser, or deploy it on your own servers with a private API. Edit, sign, redact, convert, and automate PDFs without sending documents to external services.",
+      "g7j_url": "https://www.g7j.com/open-source/stirling-tools-stirling-pdf",
+      "official_url": "https://stirling.com",
+      "github_url": "https://github.com/Stirling-Tools/Stirling-PDF",
+      "stars": 99297,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:16424",
+      "slug": "tailwindlabs-tailwindcss",
+      "name": "tailwindcss",
+      "category": "Web Frameworks",
+      "summary": "If you're interested in contributing to Tailwind CSS, please read our contributing docs before submitting a pull request.",
+      "g7j_url": "https://www.g7j.com/open-source/tailwindlabs-tailwindcss",
+      "official_url": "https://tailwindcss.com/",
+      "github_url": "https://github.com/tailwindlabs/tailwindcss",
+      "stars": 99231,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1761",
+      "slug": "vllm-project-vllm",
+      "name": "vllm",
+      "category": "AI",
+      "summary": "🔥 We have built a vLLM website to help you get started with vLLM. Please visit vllm.ai to learn more. For events, please visit vllm.ai/events to join us.",
+      "g7j_url": "https://www.g7j.com/open-source/vllm-project-vllm",
+      "official_url": "https://vllm.ai",
+      "github_url": "https://github.com/vllm-project/vllm",
+      "stars": 99184,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:1610",
+      "slug": "3b1b-manim",
+      "name": "manim",
+      "category": "Infrastructure",
+      "summary": "Manim is an engine for precise programmatic animations, designed for creating explanatory math videos.",
+      "g7j_url": "https://www.g7j.com/open-source/3b1b-manim",
+      "official_url": "https://github.com/3b1b/manim",
+      "github_url": "https://github.com/3b1b/manim",
+      "stars": 97948,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7153",
+      "slug": "oven-sh-bun",
+      "name": "bun",
+      "category": "Developer Tools",
+      "summary": "Bun is an all-in-one toolkit for JavaScript and TypeScript apps. It ships as a single executable called bun.",
+      "g7j_url": "https://www.g7j.com/open-source/oven-sh-bun",
+      "official_url": "https://bun.com",
+      "github_url": "https://github.com/oven-sh/bun",
+      "stars": 97456,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:591",
+      "slug": "microsoft-web-dev-for-beginners",
+      "name": "Web-Dev-For-Beginners",
+      "category": "Developer Tools",
+      "summary": "Learn the fundamentals of web development with our 12-week comprehensive course by Microsoft Cloud Advocates. Each of the 24 lessons dives into JavaScript, CSS, and HTML through hands-on projects like terrariums, browser extensions, and space games. Engage with quizzes, discussions, and practical assignments. Enhanc...",
+      "g7j_url": "https://www.g7j.com/open-source/microsoft-web-dev-for-beginners",
+      "official_url": "https://github.com/microsoft/Web-Dev-For-Beginners",
+      "github_url": "https://github.com/microsoft/Web-Dev-For-Beginners",
+      "stars": 97344,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:502",
+      "slug": "egonex-ai-understand-anything",
+      "name": "Understand-Anything",
+      "category": "Developer Tools",
+      "summary": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+      "g7j_url": "https://www.g7j.com/open-source/egonex-ai-understand-anything",
+      "official_url": "https://understand-anything.com",
+      "github_url": "https://github.com/Egonex-AI/Understand-Anything",
+      "stars": 97132,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:3818",
+      "slug": "odysseus-dev-odysseus",
+      "name": "odysseus",
+      "category": "Cross-Category",
+      "summary": "A self-hosted AI workspace for chat, agents, research, documents, email, notes, calendar, and local model workflows.",
+      "g7j_url": "https://www.g7j.com/open-source/odysseus-dev-odysseus",
+      "official_url": "https://odysseus-dev.github.io/odysseus",
+      "github_url": "https://github.com/odysseus-dev/odysseus",
+      "stars": 96493,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "opensource:592",
+      "slug": "nvm-sh-nvm",
+      "name": "nvm",
+      "category": "Developer Tools",
+      "summary": "- Installing and Updating - Install & Update Script - Installing in Docker - Installing in Docker for CICD-Jobs - Troubleshooting on Linux - Troubleshooting on macOS - Verify Installation - Version Categories - Migrating Global Packages While Installing - Migrating Global Packages Between Installed Versions - Defaul...",
+      "g7j_url": "https://www.g7j.com/open-source/nvm-sh-nvm",
+      "official_url": "https://github.com/nvm-sh/nvm",
+      "github_url": "https://github.com/nvm-sh/nvm",
+      "stars": 96486,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:473",
+      "slug": "puppeteer-puppeteer",
+      "name": "puppeteer",
+      "category": "Developer Tools",
+      "summary": "Modern package managers (including npm (see the RFC), pnpm, Yarn, Bun, and Deno) block dependency install scripts by default. If the install script is blocked, Puppeteer will not download the browser during installation, leading to runtime errors.",
+      "g7j_url": "https://www.g7j.com/open-source/puppeteer-puppeteer",
+      "official_url": "https://pptr.dev",
+      "github_url": "https://github.com/puppeteer/puppeteer",
+      "stars": 95977,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:481",
+      "slug": "openhands-openhands",
+      "name": "OpenHands",
+      "category": "AI",
+      "summary": "The self-hosted developer control center for coding agents and automations. Run OpenHands, Claude Code, Codex, Gemini, Pi, OpenCode, or any ACP-compatible agent across local, remote, and cloud backends.",
+      "g7j_url": "https://www.g7j.com/open-source/openhands-openhands",
+      "official_url": "https://openhands.dev",
+      "github_url": "https://github.com/OpenHands/OpenHands",
+      "stars": 95926,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1472",
+      "slug": "koala73-worldmonitor",
+      "name": "worldmonitor",
+      "category": "AI",
+      "summary": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+      "g7j_url": "https://www.g7j.com/open-source/koala73-worldmonitor",
+      "official_url": "https://www.worldmonitor.app",
+      "github_url": "https://github.com/koala73/worldmonitor",
+      "stars": 95837,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "opensource:475",
+      "slug": "louislam-uptime-kuma",
+      "name": "uptime-kuma",
+      "category": "Cross-Category",
+      "summary": "It is a temporary live demo, all data will be deleted after 10 minutes. Sponsored by Uptime Kuma Sponsors.",
+      "g7j_url": "https://www.g7j.com/open-source/louislam-uptime-kuma",
+      "official_url": "https://uptime.kuma.pet",
+      "github_url": "https://github.com/louislam/uptime-kuma",
+      "stars": 95752,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:476",
+      "slug": "infiniflow-ragflow",
+      "name": "ragflow",
+      "category": "AI",
+      "summary": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
+      "g7j_url": "https://www.g7j.com/open-source/infiniflow-ragflow",
+      "official_url": "https://ragflow.io",
+      "github_url": "https://github.com/infiniflow/ragflow",
+      "stars": 95722,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:28",
+      "slug": "diegosouzapw-omniroute",
+      "name": "OmniRoute",
+      "category": "AI",
+      "summary": "Never stop coding. Free MIT AI gateway: one endpoint, 359 providers (150+ free), 1200+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by hun...",
+      "g7j_url": "https://www.g7j.com/open-source/diegosouzapw-omniroute",
+      "official_url": "https://omniroute.online",
+      "github_url": "https://github.com/diegosouzapw/OmniRoute",
+      "stars": 95185,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7151",
+      "slug": "iluwatar-java-design-patterns",
+      "name": "java-design-patterns",
+      "category": "Data",
+      "summary": "Read in different language : zh, zh-TW ,ko, fr, tr, ar, es, pt, id, ru, de, ja, vi, bn, np, it, da.",
+      "g7j_url": "https://www.g7j.com/open-source/iluwatar-java-design-patterns",
+      "official_url": "https://java-design-patterns.com",
+      "github_url": "https://github.com/iluwatar/java-design-patterns",
+      "stars": 94986,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:152",
+      "slug": "paddlepaddle-paddleocr",
+      "name": "PaddleOCR",
+      "category": "AI",
+      "summary": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "g7j_url": "https://www.g7j.com/open-source/paddlepaddle-paddleocr",
+      "official_url": "https://www.paddleocr.com",
+      "github_url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "stars": 94725,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:594",
+      "slug": "astral-sh-uv",
+      "name": "uv",
+      "category": "Developer Tools",
+      "summary": "- A single tool to replace pip, pip-tools, pipx, poetry, pyenv, twine, virtualenv, and - 10-100x faster than pip. - Provides comprehensive project management, with a - Runs scripts, with support for inline dependency metadata. - Installs and manages Python versions. - Runs and installs tools published as Python pack...",
+      "g7j_url": "https://www.g7j.com/open-source/astral-sh-uv",
+      "official_url": "https://docs.astral.sh/uv",
+      "github_url": "https://github.com/astral-sh/uv",
+      "stars": 93527,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:593",
+      "slug": "home-assistant-core",
+      "name": "core",
+      "category": "Infrastructure",
+      "summary": ":house_with_garden: Open source home automation that puts local control and privacy first.",
+      "g7j_url": "https://www.g7j.com/open-source/home-assistant-core",
+      "official_url": "https://www.home-assistant.io",
+      "github_url": "https://github.com/home-assistant/core",
+      "stars": 93034,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:1606",
+      "slug": "microsoft-ml-for-beginners",
+      "name": "ML-For-Beginners",
+      "category": "AI",
+      "summary": "Arabic | Bengali | Bulgarian | Burmese (Myanmar) | Chinese (Simplified) | Chinese (Traditional, Hong Kong) | Chinese (Traditional, Macau) | Chinese (Traditional, Taiwan) | Croatian | Czech | Danish | Dutch | Estonian | Finnish | French | German | Greek | Hebrew | Hindi | Hungarian | Indonesian | Italian | Japanese |...",
+      "g7j_url": "https://www.g7j.com/open-source/microsoft-ml-for-beginners",
+      "official_url": "https://github.com/microsoft/ML-For-Beginners",
+      "github_url": "https://github.com/microsoft/ML-For-Beginners",
+      "stars": 92920,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1762",
+      "slug": "bitcoin-bitcoin",
+      "name": "bitcoin",
+      "category": "Infrastructure",
+      "summary": "For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/.",
+      "g7j_url": "https://www.g7j.com/open-source/bitcoin-bitcoin",
+      "official_url": "https://bitcoincore.org/en/download",
+      "github_url": "https://github.com/bitcoin/bitcoin",
+      "stars": 92504,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:478",
+      "slug": "opencv-opencv",
+      "name": "opencv",
+      "category": "AI",
+      "summary": "One pull request per issue; Choose the right base branch: all new work goes to 5.x, while 4.x accepts only bug fixes and other minor fixes; Include tests and documentation; Clean up \"oops\" commits before submitting; Follow the coding style guide.",
+      "g7j_url": "https://www.g7j.com/open-source/opencv-opencv",
+      "official_url": "https://opencv.org",
+      "github_url": "https://github.com/opencv/opencv",
+      "stars": 92112,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:477",
+      "slug": "storybookjs-storybook",
+      "name": "storybook",
+      "category": "Developer Tools",
+      "summary": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation",
+      "g7j_url": "https://www.g7j.com/open-source/storybookjs-storybook",
+      "official_url": "https://storybook.js.org",
+      "github_url": "https://github.com/storybookjs/storybook",
+      "stars": 92006,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:262",
+      "slug": "mermaid-js-mermaid",
+      "name": "mermaid",
+      "category": "Developer Tools",
+      "summary": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
+      "g7j_url": "https://www.g7j.com/open-source/mermaid-js-mermaid",
+      "official_url": "https://mermaid.ai/open-source",
+      "github_url": "https://github.com/mermaid-js/mermaid",
+      "stars": 91597,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1763",
+      "slug": "gohugoio-hugo",
+      "name": "hugo",
+      "category": "Security",
+      "summary": "[Git]: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git [Go]: https://go.dev/doc/install [bep]: https://github.com/bep [bugs]: https://github.com/gohugoio/hugo/issues?q=is%3Aopen+is%3Aissue+label%3ABug [contributing]: CONTRIBUTING.md [create a proposal]: https://github.com/gohugoio/hugo/issues/new?label...",
+      "g7j_url": "https://www.g7j.com/open-source/gohugoio-hugo",
+      "official_url": "https://gohugo.io",
+      "github_url": "https://github.com/gohugoio/hugo",
+      "stars": 90783,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:20",
+      "slug": "rtk-ai-rtk",
+      "name": "rtk",
+      "category": "AI",
+      "summary": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+      "g7j_url": "https://www.g7j.com/open-source/rtk-ai-rtk",
+      "official_url": "https://www.rtk-ai.app",
+      "github_url": "https://github.com/rtk-ai/rtk",
+      "stars": 90465,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:2636",
+      "slug": "calesthio-openmontage",
+      "name": "OpenMontage",
+      "category": "AI",
+      "summary": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
+      "g7j_url": "https://www.g7j.com/open-source/calesthio-openmontage",
+      "official_url": "https://www.openmontage.video",
+      "github_url": "https://github.com/calesthio/OpenMontage",
+      "stars": 89916,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "opensource:480",
+      "slug": "gin-gonic-gin",
+      "name": "gin",
+      "category": "Infrastructure",
+      "summary": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
+      "g7j_url": "https://www.g7j.com/open-source/gin-gonic-gin",
+      "official_url": "https://gin-gonic.com",
+      "github_url": "https://github.com/gin-gonic/gin",
+      "stars": 89774,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:26",
+      "slug": "career-ops-hq-career-ops",
+      "name": "career-ops",
+      "category": "AI",
+      "summary": "Open-source AI job search: scan job portals, evaluate listings into a structured A-H report with a global 1-5 score, tailor your CV, track applications — runs locally in your AI coding CLI (Claude Code, Codex, OpenCode, Antigravity…)",
+      "g7j_url": "https://www.g7j.com/open-source/career-ops-hq-career-ops",
+      "official_url": "https://career-ops.org",
+      "github_url": "https://github.com/career-ops-hq/career-ops",
+      "stars": 89625,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:19",
+      "slug": "unclecode-crawl4ai",
+      "name": "crawl4ai",
+      "category": "Developer Tools",
+      "summary": "🚀🤖 Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper. Don't be shy, join here: https://discord.gg/jP8KfhDhyN",
+      "g7j_url": "https://www.g7j.com/open-source/unclecode-crawl4ai",
+      "official_url": "https://crawl4ai.com/signin",
+      "github_url": "https://github.com/unclecode/crawl4ai",
+      "stars": 89222,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:775",
+      "slug": "cloudflare-security-audit-skill",
+      "name": "security-audit-skill",
+      "category": "Security",
+      "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "g7j_url": "https://www.g7j.com/open-source/cloudflare-security-audit-skill",
+      "official_url": "https://github.com/cloudflare/security-audit-skill",
+      "github_url": "https://github.com/cloudflare/security-audit-skill",
+      "stars": 89129,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:3817",
+      "slug": "chatgptnextweb-nextchat",
+      "name": "NextChat",
+      "category": "AI",
+      "summary": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
+      "g7j_url": "https://www.g7j.com/open-source/chatgptnextweb-nextchat",
+      "official_url": "https://nextchat.club",
+      "github_url": "https://github.com/ChatGPTNextWeb/NextChat",
+      "stars": 88982,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:6399",
+      "slug": "lobehub-lobehub",
+      "name": "lobehub",
+      "category": "AI",
+      "summary": "🤯 LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by hiring, scheduling, and reporting on your entire AI team.",
+      "g7j_url": "https://www.g7j.com/open-source/lobehub-lobehub",
+      "official_url": "https://lobehub.com",
+      "github_url": "https://github.com/lobehub/lobehub",
+      "stars": 86792,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "opensource:484",
+      "slug": "bytedance-deer-flow",
+      "name": "deer-flow",
+      "category": "AI",
+      "summary": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "g7j_url": "https://www.g7j.com/open-source/bytedance-deer-flow",
+      "official_url": "https://deerflow.tech",
+      "github_url": "https://github.com/bytedance/deer-flow",
+      "stars": 86642,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:499",
+      "slug": "mvanhorn-last30days-skill",
+      "name": "last30days-skill",
+      "category": "AI",
+      "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "g7j_url": "https://www.g7j.com/open-source/mvanhorn-last30days-skill",
+      "official_url": "https://github.com/mvanhorn/last30days-skill",
+      "github_url": "https://github.com/mvanhorn/last30days-skill",
+      "stars": 86046,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7155",
+      "slug": "mlabonne-llm-course",
+      "name": "llm-course",
+      "category": "AI",
+      "summary": "1. 🧩 LLM Fundamentals is optional and covers fundamental knowledge about mathematics, Python, and neural networks. 2. 🧑‍🔬 The LLM Scientist focuses on building the best possible LLMs using the latest techniques. 3. 👷 The LLM Engineer focuses on creating LLM-based applications and deploying them.",
+      "g7j_url": "https://www.g7j.com/open-source/mlabonne-llm-course",
+      "official_url": "https://mlabonne.github.io/blog",
+      "github_url": "https://github.com/mlabonne/llm-course",
+      "stars": 85860,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:31",
+      "slug": "hugohe3-ppt-master",
+      "name": "ppt-master",
+      "category": "AI",
+      "summary": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
+      "g7j_url": "https://www.g7j.com/open-source/hugohe3-ppt-master",
+      "official_url": "https://hugohe3.github.io/ppt-master-examples",
+      "github_url": "https://github.com/hugohe3/ppt-master",
+      "stars": 85790,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7860",
+      "slug": "laravel-laravel",
+      "name": "laravel",
+      "category": "AI",
+      "summary": "Laravel is a web application framework with expressive, elegant syntax. We’ve already laid the foundation for your next big idea — freeing you to create without sweating the small things.",
+      "g7j_url": "https://www.g7j.com/open-source/laravel-laravel",
+      "official_url": "https://laravel.com",
+      "github_url": "https://github.com/laravel/laravel",
+      "stars": 85581,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": ""
+      }
+    },
+    {
+      "tool_id": "opensource:6405",
+      "slug": "opendatalab-mineru",
+      "name": "MinerU",
+      "category": "Data",
+      "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "g7j_url": "https://www.g7j.com/open-source/opendatalab-mineru",
+      "official_url": "https://opendatalab.github.io/MinerU",
+      "github_url": "https://github.com/opendatalab/MinerU",
+      "stars": 85463,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "opensource:7157",
+      "slug": "developer-y-cs-video-courses",
+      "name": "cs-video-courses",
+      "category": "AI",
+      "summary": "- Please check NOTES for general information about this list. - Please refer CONTRIBUTING.md for contribution guidelines. - Please feel free to raise any genuine issue you may have, however, it has been noticed that few people open empty issues to raise their GitHub contribution on their account. Such spammers will be.",
+      "g7j_url": "https://www.g7j.com/open-source/developer-y-cs-video-courses",
+      "official_url": "https://github.com/Developer-Y/cs-video-courses",
+      "github_url": "https://github.com/Developer-Y/cs-video-courses",
+      "stars": 85214,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": ""
+      }
+    },
+    {
+      "tool_id": "opensource:483",
+      "slug": "junegunn-fzf",
+      "name": "fzf",
+      "category": "Developer Tools",
+      "summary": "fzf is a general-purpose command-line fuzzy finder and an interactive terminal toolkit.",
+      "g7j_url": "https://www.g7j.com/open-source/junegunn-fzf",
+      "official_url": "https://junegunn.github.io/fzf",
+      "github_url": "https://github.com/junegunn/fzf",
+      "stars": 84994,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:5",
+      "slug": "ruvnet-ruflo",
+      "name": "ruflo",
+      "category": "AI",
+      "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "g7j_url": "https://www.g7j.com/open-source/ruvnet-ruflo",
+      "official_url": "https://cognitum.one/ruPro",
+      "github_url": "https://github.com/ruvnet/ruflo",
+      "stars": 84803,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:486",
+      "slug": "unslothai-unsloth",
+      "name": "unsloth",
+      "category": "AI",
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4, MiniMax-H3, Gemma 4, FLUX and more.",
+      "g7j_url": "https://www.g7j.com/open-source/unslothai-unsloth",
+      "official_url": "https://unsloth.ai",
+      "github_url": "https://github.com/unslothai/unsloth",
+      "stars": 84752,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:16425",
+      "slug": "vitejs-vite",
+      "name": "vite",
+      "category": "Developer Tools",
+      "summary": "- 💡 Instant Server Start - ⚡️ Lightning Fast HMR - 🔩 Universal Plugin Interface - 🔑 Fully Typed APIs.",
+      "g7j_url": "https://www.g7j.com/open-source/vitejs-vite",
+      "official_url": "http://vite.dev",
+      "github_url": "https://github.com/vitejs/vite",
+      "stars": 84576,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:485",
+      "slug": "jesseduffield-lazygit",
+      "name": "lazygit",
+      "category": "Developer Tools",
+      "summary": "I (Jesse) co-founded Subble to save your company time and money by finding unused and over-provisioned SaaS licences. Check it out!.",
+      "g7j_url": "https://www.g7j.com/open-source/jesseduffield-lazygit",
+      "official_url": "https://github.com/jesseduffield/lazygit",
+      "github_url": "https://github.com/jesseduffield/lazygit",
+      "stars": 84560,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:601",
+      "slug": "rohitg00-ai-engineering-from-scratch",
+      "name": "ai-engineering-from-scratch",
+      "category": "AI",
+      "summary": "Implement model internals, retrieval pipelines, and agent runtimes. Test them, inspect failures, and keep the code and evaluation results.",
+      "g7j_url": "https://www.g7j.com/open-source/rohitg00-ai-engineering-from-scratch",
+      "official_url": "https://aiengineeringfromscratch.com",
+      "github_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "stars": 83722,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:155",
+      "slug": "swisskyrepo-payloadsallthethings",
+      "name": "PayloadsAllTheThings",
+      "category": "Security",
+      "summary": "A list of useful payloads and bypasses for Web Application Security. Feel free to improve with your payloads and techniques!.",
+      "g7j_url": "https://www.g7j.com/open-source/swisskyrepo-payloadsallthethings",
+      "official_url": "https://swisskyrepo.github.io/PayloadsAllTheThings",
+      "github_url": "https://github.com/swisskyrepo/PayloadsAllTheThings",
+      "stars": 83708,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:487",
+      "slug": "microsoft-ai-agents-for-beginners",
+      "name": "ai-agents-for-beginners",
+      "category": "AI",
+      "summary": "Arabic | Bengali | Bulgarian | Burmese (Myanmar) | Chinese (Simplified) | Chinese (Traditional, Hong Kong) | Chinese (Traditional, Macau) | Chinese (Traditional, Taiwan) | Croatian | Czech | Danish | Dutch | Estonian | Finnish | French | German | Greek | Hebrew | Hindi | Hungarian | Indonesian | Italian | Japanese |...",
+      "g7j_url": "https://www.g7j.com/open-source/microsoft-ai-agents-for-beginners",
+      "official_url": "https://aka.ms/ai-agents-beginners",
+      "github_url": "https://github.com/microsoft/ai-agents-for-beginners",
+      "stars": 83603,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:266",
+      "slug": "cathrynlavery-diagram-design",
+      "name": "diagram-design",
+      "category": "Infrastructure",
+      "summary": "Editorial diagram design for Claude Code, Codex, and Pi. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "g7j_url": "https://www.g7j.com/open-source/cathrynlavery-diagram-design",
+      "official_url": "https://diagramdesign.dev",
+      "github_url": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 83137,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7161",
+      "slug": "toeverything-affine",
+      "name": "AFFiNE",
+      "category": "Cross-Category",
+      "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "g7j_url": "https://www.g7j.com/open-source/toeverything-affine",
+      "official_url": "https://affine.pro",
+      "github_url": "https://github.com/toeverything/AFFiNE",
+      "stars": 83115,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:595",
+      "slug": "z4nzu-hackingtool",
+      "name": "hackingtool",
+      "category": "Developer Tools",
+      "summary": "219 curated tools across 21 categories — recon, OSINT, web, wireless, phishing, forensics, post-exploitation and more — with an AI layer that turns plain English into the right tool and the exact command.",
+      "g7j_url": "https://www.g7j.com/open-source/z4nzu-hackingtool",
+      "official_url": "https://github.com/Z4nzu/hackingtool",
+      "github_url": "https://github.com/Z4nzu/hackingtool",
+      "stars": 82820,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1614",
+      "slug": "blader-humanizer",
+      "name": "humanizer",
+      "category": "AI",
+      "summary": "Humanizer makes AI-written text sound like a person wrote it, without changing what it says. It is built on Wikipedia's Signs of AI writing, the guide Wikipedia editors use to catch AI-generated text, and it works in Claude Code, Codex, and any other agent that supports skills.",
+      "g7j_url": "https://www.g7j.com/open-source/blader-humanizer",
+      "official_url": "https://skills.sh/blader/humanizer",
+      "github_url": "https://github.com/blader/humanizer",
+      "stars": 82726,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:24",
+      "slug": "headroomlabs-ai-headroom",
+      "name": "headroom",
+      "category": "AI",
+      "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "g7j_url": "https://www.g7j.com/open-source/headroomlabs-ai-headroom",
+      "official_url": "https://docs.headroomlabs.ai/docs",
+      "github_url": "https://github.com/headroomlabs-ai/headroom",
+      "stars": 82368,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:4715",
+      "slug": "tonsky-firacode",
+      "name": "FiraCode",
+      "category": "Developer Tools",
+      "summary": "Programmers use a lot of symbols, often encoded with several characters. For the human brain, sequences like ->, <=, or := are single logical tokens, even if they take two or three characters on the screen. Your eye spends a non-zero amount of energy to scan, parse and join multiple characters into a single logical...",
+      "g7j_url": "https://www.g7j.com/open-source/tonsky-firacode",
+      "official_url": "https://github.com/tonsky/FiraCode",
+      "github_url": "https://github.com/tonsky/FiraCode",
+      "stars": 82246,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "OFL-1.1"
+      }
+    },
+    {
+      "tool_id": "opensource:503",
+      "slug": "spring-projects-spring-boot",
+      "name": "spring-boot",
+      "category": "Developer Tools",
+      "summary": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
+      "g7j_url": "https://www.g7j.com/open-source/spring-projects-spring-boot",
+      "official_url": "https://spring.io/projects/spring-boot",
+      "github_url": "https://github.com/spring-projects/spring-boot",
+      "stars": 82021,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:3825",
+      "slug": "netdata-netdata",
+      "name": "netdata",
+      "category": "AI",
+      "summary": "MENU: WHO WE ARE | KEY FEATURES | GETTING STARTED | HOW IT WORKS | FAQ | DOCS | COMMUNITY | CONTRIBUTE | LICENSE.",
+      "g7j_url": "https://www.g7j.com/open-source/netdata-netdata",
+      "official_url": "https://www.netdata.cloud",
+      "github_url": "https://github.com/netdata/netdata",
+      "stars": 81968,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "GPL-3.0"
+      }
+    },
+    {
+      "tool_id": "opensource:6407",
+      "slug": "composiohq-awesome-claude-skills",
+      "name": "awesome-claude-skills",
+      "category": "AI",
+      "summary": "A comprehensive and curated list of 1000+ production ready and practical Claude Skills and Plugins for enhancing productivity across usecases on not just Claude.ai, Claude Code, but also across coding agents like Codex, Cursor, Gemini CLI, Antigravity and more.",
+      "g7j_url": "https://www.g7j.com/open-source/composiohq-awesome-claude-skills",
+      "official_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "github_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "stars": 81958,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": ""
+      }
+    },
+    {
+      "tool_id": "opensource:1611",
+      "slug": "abi-screenshot-to-code",
+      "name": "screenshot-to-code",
+      "category": "Cross-Category",
+      "summary": "Convert screenshots, mockups, Figma designs, and screen recordings into clean, functional code using AI. The easiest way to try this is using the hosted version at screenshottocode.com, independently run by evolvAI LLC (email: screenshottocode@evolvai.biz).",
+      "g7j_url": "https://www.g7j.com/open-source/abi-screenshot-to-code",
+      "official_url": "https://screenshottocode.com",
+      "github_url": "https://github.com/abi/screenshot-to-code",
+      "stars": 81859,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:156",
+      "slug": "shareai-lab-learn-claude-code",
+      "name": "learn-claude-code",
+      "category": "AI",
+      "summary": "Agency -- the capacity to perceive, reason, and act -- comes from model training, not from external code orchestration. But a working agent product needs both the model and the harness. The model is the driver. The harness is the vehicle. This repository teaches you how to build the vehicle.",
+      "g7j_url": "https://www.g7j.com/open-source/shareai-lab-learn-claude-code",
+      "official_url": "https://learn.shareai.run",
+      "github_url": "https://github.com/shareAI-lab/learn-claude-code",
+      "stars": 81843,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:29",
+      "slug": "usestrix-strix",
+      "name": "strix",
+      "category": "AI",
+      "summary": "Strix are autonomous AI penetration testing agents that act just like real hackers - they run your code dynamically, find vulnerabilities, and validate them through actual proofs-of-concept. Built for developers and security teams who need fast, accurate security testing without the overhead of manual pentesting or...",
+      "g7j_url": "https://www.g7j.com/open-source/usestrix-strix",
+      "official_url": "https://strix.ai",
+      "github_url": "https://github.com/usestrix/strix",
+      "stars": 81291,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:6410",
+      "slug": "alishahryar1-free-claude-code",
+      "name": "free-claude-code",
+      "category": "AI",
+      "summary": "Use Claude Code, Codex, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "g7j_url": "https://www.g7j.com/open-source/alishahryar1-free-claude-code",
+      "official_url": "https://github.com/Alishahryar1/free-claude-code",
+      "github_url": "https://github.com/Alishahryar1/free-claude-code",
+      "stars": 81220,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "opensource:21",
+      "slug": "hoppscotch-hoppscotch",
+      "name": "hoppscotch",
+      "category": "Developer Tools",
+      "summary": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
+      "g7j_url": "https://www.g7j.com/open-source/hoppscotch-hoppscotch",
+      "official_url": "https://hoppscotch.io",
+      "github_url": "https://github.com/hoppscotch/hoppscotch",
+      "stars": 81180,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1764",
+      "slug": "awesomedata-awesome-public-datasets",
+      "name": "awesome-public-datasets",
+      "category": "AI",
+      "summary": "A topic-centric list of HQ open datasets. Contribute to awesomedata/awesome-public-datasets development by creating an account on GitHub.",
+      "g7j_url": "https://www.g7j.com/open-source/awesomedata-awesome-public-datasets",
+      "official_url": "https://awesomedataworld.slack.com",
+      "github_url": "https://github.com/awesomedata/awesome-public-datasets",
+      "stars": 81095,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7060",
+      "slug": "asabeneh-30-days-of-python",
+      "name": "30-Days-Of-Python",
+      "category": "Data",
+      "summary": "The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days. This challenge may take more than 100 days. Follow your own pace. These videos may help too: https://www.youtube.com/channel/UC7PNRuno1rzYPb1xLa4yktw",
+      "g7j_url": "https://www.g7j.com/open-source/asabeneh-30-days-of-python",
+      "official_url": "https://github.com/Asabeneh/30-Days-Of-Python",
+      "github_url": "https://github.com/Asabeneh/30-Days-Of-Python",
+      "stars": 81035,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": ""
+      }
+    },
+    {
+      "tool_id": "opensource:7156",
+      "slug": "dair-ai-prompt-engineering-guide",
+      "name": "Prompt-Engineering-Guide",
+      "category": "AI",
+      "summary": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
+      "g7j_url": "https://www.g7j.com/open-source/dair-ai-prompt-engineering-guide",
+      "official_url": "https://www.promptingguide.ai",
+      "github_url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+      "stars": 80936,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:2658",
+      "slug": "appflowy-io-appflowy",
+      "name": "AppFlowy",
+      "category": "Cross-Category",
+      "summary": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
+      "g7j_url": "https://www.g7j.com/open-source/appflowy-io-appflowy",
+      "official_url": "https://appflowy.com",
+      "github_url": "https://github.com/AppFlowy-IO/AppFlowy",
+      "stars": 80695,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "opensource:263",
+      "slug": "colbymchenry-codegraph",
+      "name": "codegraph",
+      "category": "AI",
+      "summary": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
+      "g7j_url": "https://www.g7j.com/open-source/colbymchenry-codegraph",
+      "official_url": "https://colbymchenry.github.io/codegraph",
+      "github_url": "https://github.com/colbymchenry/codegraph",
+      "stars": 80524,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7173",
+      "slug": "remotion-dev-remotion",
+      "name": "remotion",
+      "category": "AI",
+      "summary": "- Make videos agentically: Turn your idea into a video using your agent. - Make videos interactively: Edit and animate like in a regular video editor. - Make videos programmatically: Leverage web technology and own your video as code.",
+      "g7j_url": "https://www.g7j.com/open-source/remotion-dev-remotion",
+      "official_url": "https://remotion.dev",
+      "github_url": "https://github.com/remotion-dev/remotion",
+      "stars": 80501,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1767",
+      "slug": "caddyserver-caddy",
+      "name": "caddy",
+      "category": "Infrastructure",
+      "summary": "- Easy configuration with the Caddyfile - Powerful configuration with its native JSON config - Dynamic configuration with the JSON API - Config adapters if you don't like JSON - Automatic HTTPS by default - ZeroSSL and Let's Encrypt for public names - Fully-managed local CA for internal names & IPs - Can coordinate...",
+      "g7j_url": "https://www.g7j.com/open-source/caddyserver-caddy",
+      "official_url": "https://caddyserver.com",
+      "github_url": "https://github.com/caddyserver/caddy",
+      "stars": 80273,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:2859",
+      "slug": "anuraghazra-github-readme-stats",
+      "name": "github-readme-stats",
+      "category": "Cross-Category",
+      "summary": ":zap: Dynamically generated stats for your github readmes",
+      "g7j_url": "https://www.g7j.com/open-source/anuraghazra-github-readme-stats",
+      "official_url": "https://github-readme-stats.vercel.app",
+      "github_url": "https://github.com/anuraghazra/github-readme-stats",
+      "stars": 79840,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7956",
+      "slug": "elastic-elasticsearch",
+      "name": "elasticsearch",
+      "category": "AI",
+      "summary": "Free and Open Source, Distributed, RESTful Search Engine",
+      "g7j_url": "https://www.g7j.com/open-source/elastic-elasticsearch",
+      "official_url": "https://www.elastic.co/products/elasticsearch",
+      "github_url": "https://github.com/elastic/elasticsearch",
+      "stars": 79618,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "SSPL-1.0"
+      }
+    },
+    {
+      "tool_id": "opensource:1474",
+      "slug": "grafana-grafana",
+      "name": "grafana",
+      "category": "Infrastructure",
+      "summary": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "g7j_url": "https://www.g7j.com/open-source/grafana-grafana",
+      "official_url": "https://grafana.com",
+      "github_url": "https://github.com/grafana/grafana",
+      "stars": 78629,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "opensource:2659",
+      "slug": "tw93-mole",
+      "name": "Mole",
+      "category": "Developer Tools",
+      "summary": "🐹 Clean, uninstall, analyze, optimize, and monitor your Mac. Free open-source CLI, plus a native Mac app.",
+      "g7j_url": "https://www.g7j.com/open-source/tw93-mole",
+      "official_url": "https://mole.fit",
+      "github_url": "https://github.com/tw93/Mole",
+      "stars": 78552,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "GPL-3.0"
+      }
+    },
+    {
+      "tool_id": "opensource:7162",
+      "slug": "redis-redis",
+      "name": "redis",
+      "category": "AI",
+      "summary": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
+      "g7j_url": "https://www.g7j.com/open-source/redis-redis",
+      "official_url": "http://redis.io",
+      "github_url": "https://github.com/redis/redis",
+      "stars": 78095,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "SSPL-1.0"
+      }
+    },
+    {
+      "tool_id": "opensource:1607",
+      "slug": "tesseract-ocr-tesseract",
+      "name": "tesseract",
+      "category": "AI",
+      "summary": "This package contains an OCR engine - libtesseract and a command line program - tesseract.",
+      "g7j_url": "https://www.g7j.com/open-source/tesseract-ocr-tesseract",
+      "official_url": "https://tesseract-ocr.github.io",
+      "github_url": "https://github.com/tesseract-ocr/tesseract",
+      "stars": 77997,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:7163",
+      "slug": "tensorflow-models",
+      "name": "models",
+      "category": "AI",
+      "summary": "The TensorFlow Model Garden is a repository with a number of different implementations of state-of-the-art (SOTA) models and modeling solutions for TensorFlow users. We aim to demonstrate the best practices for modeling so that TensorFlow users can take full advantage of TensorFlow for their research and product dev...",
+      "g7j_url": "https://www.g7j.com/open-source/tensorflow-models",
+      "official_url": "https://github.com/tensorflow/models",
+      "github_url": "https://github.com/tensorflow/models",
+      "stars": 77652,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:500",
+      "slug": "jingyaogong-minimind",
+      "name": "minimind",
+      "category": "AI",
+      "summary": "CPU: Intel(R) Core(TM) i9-10980XE CPU @ 3.00GHz GPU: NVIDIA GeForce RTX 3090 (24GB) 8.",
+      "g7j_url": "https://www.g7j.com/open-source/jingyaogong-minimind",
+      "official_url": "https://jingyaogong.github.io/minimind",
+      "github_url": "https://github.com/jingyaogong/minimind",
+      "stars": 77586,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:23",
+      "slug": "ocornut-imgui",
+      "name": "imgui",
+      "category": "Infrastructure",
+      "summary": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies",
+      "g7j_url": "https://www.g7j.com/open-source/ocornut-imgui",
+      "official_url": "https://github.com/ocornut/imgui",
+      "github_url": "https://github.com/ocornut/imgui",
+      "stars": 77555,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1766",
+      "slug": "fission-ai-openspec",
+      "name": "OpenSpec",
+      "category": "AI",
+      "summary": "Follow @0xTab on X for updates · Join the OpenSpec Discord for help and questions.",
+      "g7j_url": "https://www.g7j.com/open-source/fission-ai-openspec",
+      "official_url": "https://openspec.dev",
+      "github_url": "https://github.com/Fission-AI/OpenSpec",
+      "stars": 77459,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7961",
+      "slug": "binhnguyennus-awesome-scalability",
+      "name": "awesome-scalability",
+      "category": "AI",
+      "summary": "An updated and organized reading list for illustrating the patterns of scalable, reliable, and performant large-scale systems. Concepts are explained in the articles of prominent engineers and credible references. Case studies are taken from battle-tested systems that serve millions to billions of users.",
+      "g7j_url": "https://www.g7j.com/open-source/binhnguyennus-awesome-scalability",
+      "official_url": "https://github.com/binhnguyennus/awesome-scalability",
+      "github_url": "https://github.com/binhnguyennus/awesome-scalability",
+      "stars": 76657,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:633",
+      "slug": "madslorentzen-ai-job-search",
+      "name": "ai-job-search",
+      "category": "AI",
+      "summary": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
+      "g7j_url": "https://www.g7j.com/open-source/madslorentzen-ai-job-search",
+      "official_url": "https://github.com/MadsLorentzen/ai-job-search",
+      "github_url": "https://github.com/MadsLorentzen/ai-job-search",
+      "stars": 76647,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7158",
+      "slug": "openbb-finance-openbb",
+      "name": "OpenBB",
+      "category": "AI",
+      "summary": "Open Data Platform by OpenBB (ODP) is the open-source toolset that helps data engineers integrate proprietary, licensed, and public data sources into downstream applications like AI copilots and research dashboards.",
+      "g7j_url": "https://www.g7j.com/open-source/openbb-finance-openbb",
+      "official_url": "https://openbb.co",
+      "github_url": "https://github.com/OpenBB-finance/OpenBB",
+      "stars": 76637,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:1609",
+      "slug": "hiyouga-llamafactory",
+      "name": "LlamaFactory",
+      "category": "AI",
+      "summary": "Start cloud training: - Colab (free): https://colab.research.google.com/drive/1eRTPn37ltBbYsISy9Aw2NuI2Aq5CQrD9?usp=sharing - PAI-DSW (free trial): https://gallery.pai-ml.com/#/preview/deepLearning/nlp/llamafactory - AMD GPU Cloud (free credits): https://github.com/AMD-AIM/AMDDevelopersNotebooks/blob/main/en/AMDdeve...",
+      "g7j_url": "https://www.g7j.com/open-source/hiyouga-llamafactory",
+      "official_url": "https://llamafactory.readthedocs.io",
+      "github_url": "https://github.com/hiyouga/LlamaFactory",
+      "stars": 76634,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:488",
+      "slug": "apache-superset",
+      "name": "superset",
+      "category": "Infrastructure",
+      "summary": "Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements. See the NOTICE file distributed with this work for additional information regarding copyright ownership. The ASF licenses this file to you under the Apache License, Version 2.0 (the \"License\"); you may not use this fil...",
+      "g7j_url": "https://www.g7j.com/open-source/apache-superset",
+      "official_url": "https://superset.apache.org",
+      "github_url": "https://github.com/apache/superset",
+      "stars": 76037,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:1455",
+      "slug": "eugeny-tabby",
+      "name": "tabby",
+      "category": "AI",
+      "summary": "Tabby (formerly Terminus) is a highly configurable terminal emulator, SSH and serial client for Windows, macOS and Linux.",
+      "g7j_url": "https://www.g7j.com/open-source/eugeny-tabby",
+      "official_url": "https://tabby.sh",
+      "github_url": "https://github.com/Eugeny/tabby",
+      "stars": 75923,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:715",
+      "slug": "vectorize-io-hindsight",
+      "name": "hindsight",
+      "category": "AI",
+      "summary": "Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember.",
+      "g7j_url": "https://www.g7j.com/open-source/vectorize-io-hindsight",
+      "official_url": "https://hindsight.ai/oss",
+      "github_url": "https://github.com/vectorize-io/hindsight",
+      "stars": 75280,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:7164",
+      "slug": "josephmisiti-awesome-machine-learning",
+      "name": "awesome-machine-learning",
+      "category": "AI",
+      "summary": "A curated list of awesome machine learning frameworks, libraries and software (by language). Inspired by awesome-php.",
+      "g7j_url": "https://www.g7j.com/open-source/josephmisiti-awesome-machine-learning",
+      "official_url": "https://github.com/josephmisiti/awesome-machine-learning",
+      "github_url": "https://github.com/josephmisiti/awesome-machine-learning",
+      "stars": 75032,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "opensource:25",
+      "slug": "fffaraz-awesome-cpp",
+      "name": "awesome-cpp",
+      "category": "AI",
+      "summary": "A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.",
+      "g7j_url": "https://www.g7j.com/open-source/fffaraz-awesome-cpp",
+      "official_url": "http://fffaraz.github.io/awesome-cpp",
+      "github_url": "https://github.com/fffaraz/awesome-cpp",
+      "stars": 75008,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:491",
+      "slug": "asgeirtj-system-prompts-leaks",
+      "name": "system_prompts_leaks",
+      "category": "AI",
+      "summary": "Documented system prompts from Anthropic - Claude Fable 5.1, Opus 5.5, Claude Design, Claude Code. OpenAI - ChatGPT GPT-6-Astra, Codex. Google - Gemini 3.8 Flash, 3.1 Pro, Antigravity. xAI - Grok, Grok Bot, Cursor, Kimi and more! Updated regularly.",
+      "g7j_url": "https://www.g7j.com/open-source/asgeirtj-system-prompts-leaks",
+      "official_url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "github_url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "stars": 74942,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "CC0-1.0"
+      }
+    },
+    {
+      "tool_id": "opensource:34",
+      "slug": "hkuds-cli-anything",
+      "name": "CLI-Anything",
+      "category": "Automation",
+      "summary": "Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. CLI-Anything: Bridging the Gap Between AI Agents and the World's Software.",
+      "g7j_url": "https://www.g7j.com/open-source/hkuds-cli-anything",
+      "official_url": "https://clianything.cc",
+      "github_url": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 74902,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:1457",
+      "slug": "shanraisshan-claude-code-best-practice",
+      "name": "claude-code-best-practice",
+      "category": "AI",
+      "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "g7j_url": "https://www.g7j.com/open-source/shanraisshan-claude-code-best-practice",
+      "official_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "github_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "stars": 74269,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:504",
+      "slug": "unionlabs-union",
+      "name": "union",
+      "category": "Infrastructure",
+      "summary": "The trust-minimized, zero-knowledge bridging protocol, designed for censorship resistance, extremely high security, and usage in decentralized finance.",
+      "g7j_url": "https://www.g7j.com/open-source/unionlabs-union",
+      "official_url": "https://union.build",
+      "github_url": "https://github.com/unionlabs/union",
+      "stars": 73789,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:7160",
+      "slug": "strapi-strapi",
+      "name": "strapi",
+      "category": "Cross-Category",
+      "summary": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
+      "g7j_url": "https://www.g7j.com/open-source/strapi-strapi",
+      "official_url": "https://strapi.io",
+      "github_url": "https://github.com/strapi/strapi",
+      "stars": 73690,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1770",
+      "slug": "vuejs-awesome-vue",
+      "name": "awesome-vue",
+      "category": "Cross-Category",
+      "summary": "Resource from plugin:github:github at repo://vuejs/awesome-vue/sha/14fa265df1bd0a3d78fca341a9739a42bf6cd95d/contents/README.md].",
+      "g7j_url": "https://www.g7j.com/open-source/vuejs-awesome-vue",
+      "official_url": "https://github.com/vuejs/awesome-vue",
+      "github_url": "https://github.com/vuejs/awesome-vue",
+      "stars": 73544,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:4276",
+      "slug": "nektos-act",
+      "name": "act",
+      "category": "Infrastructure",
+      "summary": "- Fast Feedback - Rather than having to commit/push every time you want to test out the changes you are making to your .github/workflows/ files (or for any changes to embedded GitHub actions), you can use act to run the actions locally. The environment variables and filesystem are all configured to match what GitHub...",
+      "g7j_url": "https://www.g7j.com/open-source/nektos-act",
+      "official_url": "https://nektosact.com",
+      "github_url": "https://github.com/nektos/act",
+      "stars": 72972,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "opensource:1475",
+      "slug": "dani-garcia-vaultwarden",
+      "name": "vaultwarden",
+      "category": "Cross-Category",
+      "summary": "An alternative server implementation of the Bitwarden Client API, written in Rust and compatible with official Bitwarden clients [disclaimer], perfect for self-hosted deployment where running the official resource-heavy service might not be ideal.",
+      "g7j_url": "https://www.g7j.com/open-source/dani-garcia-vaultwarden",
+      "official_url": "https://github.com/dani-garcia/vaultwarden",
+      "github_url": "https://github.com/dani-garcia/vaultwarden",
+      "stars": 72923,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "opensource:16423",
+      "slug": "moby-moby",
+      "name": "moby",
+      "category": "Cloud & DevOps",
+      "summary": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+      "g7j_url": "https://www.g7j.com/open-source/moby-moby",
+      "official_url": "https://mobyproject.org/",
+      "github_url": "https://github.com/moby/moby",
+      "stars": 72418,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "opensource:490",
+      "slug": "cline-cline",
+      "name": "cline",
+      "category": "AI",
+      "summary": "Run Cline in your terminal. Interactive chat or fully headless for CI/CD and scripting.",
+      "g7j_url": "https://www.g7j.com/open-source/cline-cline",
+      "official_url": "https://cline.bot",
+      "github_url": "https://github.com/cline/cline",
+      "stars": 72260,
+      "is_open_source": true,
+      "is_mcp": false,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    }
+  ]
+}

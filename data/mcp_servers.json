@@ -1,0 +1,3207 @@
+{
+  "source": "https://www.g7j.com",
+  "bundle_hash": "3159944e1a91d0b5",
+  "count": 200,
+  "items": [
+    {
+      "tool_id": "mcp:5",
+      "slug": "n8n-io-n8n",
+      "name": "n8n-io/n8n",
+      "category": "local",
+      "summary": "n8n is a fair-code platform for building and deploying AI agents and workflows. It features a visual canvas combined with custom code execution, supporting self-hosted or cloud deployment. The platform offers over 400 integrations and includes native AI automation features. Targeted at technical users needing workfl...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/n8n-io-n8n",
+      "official_url": "https://n8n.io",
+      "github_url": "github.com/n8n-io/n8n",
+      "stars": 214753,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "mcp:4359",
+      "slug": "browser-use-browser-use",
+      "name": "com.browser-use/browser-use",
+      "category": "local",
+      "summary": "Browser Use is an open-source browser automation agent that controls a real Chrome browser via a Python REPL and Chrome DevTools Protocol (CDP). It enables AI models to perform web tasks such as form filling and data extraction. The system uses stdio transport and requires a local deployment. It supports integration...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/browser-use-browser-use",
+      "official_url": "https://github.com/browser-use/browser-use",
+      "github_url": "github.com/browser-use/browser-use",
+      "stars": 123956,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15285",
+      "slug": "paperclipai-paperclip",
+      "name": "io.github.IncorporatedPartners/labelhead-artist-momentum",
+      "category": "remote",
+      "summary": "Paperclipai-paperclip is a Node.js server and React UI for orchestrating AI agents. It allows teams to manage goals, permissions, and history while assigning tasks to agents. The system supports custom models and harnesses, providing a dashboard for tracking work and costs.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/paperclipai-paperclip",
+      "official_url": "https://github.com/paperclipai/paperclip",
+      "github_url": "github.com/paperclipai/paperclip",
+      "stars": 123223,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:6",
+      "slug": "google-gemini-gemini-cli",
+      "name": "google-gemini/gemini-cli",
+      "category": "local",
+      "summary": "An open-source command line interface for interacting with Gemini AI models, specifically designed for code assistance features. Targets developers using Gemini Code Assist Standard or Enterprise licenses on Google Cloud.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/google-gemini-gemini-cli",
+      "official_url": "https://geminicli.com",
+      "github_url": "github.com/google-gemini/gemini-cli",
+      "stars": 110132,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:8",
+      "slug": "d4vinci-scrapling",
+      "name": "Scrapling MCP Server",
+      "category": "local",
+      "summary": "Scrapling is a Python library for web scraping that supports stealth HTTP requests, real browser rendering, and Cloudflare bypass. It offers CSS selector parsing, XPath, regex, and Markdown export. The MCP server enables integration with AI agents. It targets technical users needing robust data extraction from stati...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/d4vinci-scrapling",
+      "official_url": "https://scrapling.readthedocs.io/en/latest/",
+      "github_url": "github.com/d4vinci/scrapling",
+      "stars": 110030,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "BSD-3-Clause"
+      }
+    },
+    {
+      "tool_id": "mcp:7",
+      "slug": "koala73-worldmonitor",
+      "name": "World Monitor",
+      "category": "local",
+      "summary": "A situational awareness tool providing real-time monitoring of global events, markets, conflicts, and geopolitical risks. Offers a unified interface for diverse data sources and AI-powered news aggregation.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/koala73-worldmonitor",
+      "official_url": "https://worldmonitor.app",
+      "github_url": "github.com/koala73/worldmonitor",
+      "stars": 95837,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15962",
+      "slug": "modelcontextprotocol-servers",
+      "name": "Model Context Protocol Official Servers",
+      "category": "local",
+      "summary": "Model Context Protocol Reference Servers Maintained by Anthropic / MCP (modelcontextprotocol/servers), providing standardized Model Context Protocol (MCP) tool integration for AI coding agents, IDEs, and production LLM workflows.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/modelcontextprotocol-servers",
+      "official_url": "https://modelcontextprotocol.io",
+      "github_url": "github.com/modelcontextprotocol/servers",
+      "stars": 93028,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "mcp:3780",
+      "slug": "chatgptnextweb-nextchat",
+      "name": "com.ainetcafe/ai-netcafe",
+      "category": "remote",
+      "summary": "Compare LLM cost & latency on one prompt, translate PDF keeping layout, cited research, make PPTX",
+      "g7j_url": "https://www.g7j.com/mcp-servers/chatgptnextweb-nextchat",
+      "official_url": "https://github.com/ChatGPTNextWeb/NextChat",
+      "github_url": "github.com/chatgptnextweb/nextchat",
+      "stars": 88982,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:9",
+      "slug": "ruvnet-ruflo",
+      "name": "ruvnet/ruflo",
+      "category": "local",
+      "summary": "Ruflo is a TypeScript framework for deploying multi-agent swarms that coordinate autonomous workflows. It integrates with Claude Code and Codex, enabling conversational AI systems. Features include adaptive memory, self-learning, federation, and vector RAG. The framework targets developers building advanced AI appli...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/ruvnet-ruflo",
+      "official_url": "https://Cognitum.One",
+      "github_url": "github.com/ruvnet/ruflo",
+      "stars": 84803,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15921",
+      "slug": "upstash-context7",
+      "name": "upstash/context7",
+      "category": "local",
+      "summary": "Context7 is a TypeScript platform providing real-time code documentation for LLMs and AI code editors. It integrates with Claude and ChatGPT, offering up-to-date documentation for developers. The platform targets technical users needing accurate and timely code context for AI development.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/upstash-context7",
+      "official_url": "https://context7.com",
+      "github_url": "github.com/upstash/context7",
+      "stars": 66721,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:13876",
+      "slug": "chromedevtools-chrome-devtools-mcp",
+      "name": "Chrome DevTools MCP",
+      "category": "local",
+      "summary": "Chrome DevTools for agents (`chrome-devtools-mcp`) provides Model-Context-Protocol (MCP) server functionality for controlling and inspecting a live Chrome browser. It enables AI coding assistants to leverage full Chrome DevTools capabilities for automation, debugging, and performance analysis. The server exposes bro...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/chromedevtools-chrome-devtools-mcp",
+      "official_url": "https://developer.chrome.com/docs/devtools/agents",
+      "github_url": "github.com/chromedevtools/chrome-devtools-mcp",
+      "stars": 63989,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:14194",
+      "slug": "deusdata-codebase-memory-mcp",
+      "name": "Codebase Memory",
+      "category": "local",
+      "summary": "Codebase Memory provides a knowledge graph for AI agents supporting 159 languages with sub-millisecond queries. It uses the MCP protocol for transport and is designed for local deployment. Targeted at technical users developing AI systems requiring codebase understanding.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/deusdata-codebase-memory-mcp",
+      "official_url": "https://deusdata.github.io/codebase-memory-mcp/",
+      "github_url": "github.com/deusdata/codebase-memory-mcp",
+      "stars": 50194,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15923",
+      "slug": "reactive-resume-reactive-resume",
+      "name": "reactive-resume/reactive-resume",
+      "category": "local",
+      "summary": "Reactive Resume is an open-source resume builder providing privacy-conscious tools for creating, editing, and exporting resumes in multiple formats. It supports local deployment on user infrastructure while offering optional AI features through third-party providers.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/reactive-resume-reactive-resume",
+      "official_url": "https://rxresu.me",
+      "github_url": "github.com/reactive-resume/reactive-resume",
+      "stars": 46740,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:8178",
+      "slug": "com-puter-mcp-server",
+      "name": "com.puter/mcp-server",
+      "category": "remote",
+      "summary": "The Puter MCP server allows AI tools to interact with the Puter platform for managing files, websites, workers, and other resources. It utilizes streamable-http transport and is hosted remotely at mcp.puter.com. The server is designed for developers to build and publish web apps and games on the Puter internet compu...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/com-puter-mcp-server",
+      "official_url": "https://puter.com",
+      "github_url": "https://github.com/HeyPuter/puter",
+      "stars": 44402,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:8179",
+      "slug": "heyputer-puter",
+      "name": "com.puter/mcp-server",
+      "category": "remote",
+      "summary": "Heyputer-puter provides an open-source, self-hostable internet computer designed for AI tools integration. It enables management of files, websites, workers, and more. The system uses streamable-http transport and is hosted remotely. It is version 1.0.1 and accessible via https://mcp.puter.com/",
+      "g7j_url": "https://www.g7j.com/mcp-servers/heyputer-puter",
+      "official_url": "https://github.com/HeyPuter/puter",
+      "github_url": "github.com/heyputer/puter",
+      "stars": 44402,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15928",
+      "slug": "mksglu-context-mode",
+      "name": "mksglu/context-mode",
+      "category": "local",
+      "summary": "Context Mode is a free, local plugin for AI coding agents. It optimizes context window usage by sandboxing tool output, persisting session memory, and enabling routing across 17 platforms through MCP and hooks. The plugin is open-source on GitHub with 34K stars and 929K npm downloads. It provides a solution for mana...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/mksglu-context-mode",
+      "official_url": "https://context-mode.com",
+      "github_url": "github.com/mksglu/context-mode",
+      "stars": 43081,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "mcp:15963",
+      "slug": "microsoft-playwright-mcp",
+      "name": "Playwright Browser Automation MCP Server",
+      "category": "local",
+      "summary": "Playwright MCP server Maintained by Microsoft (microsoft/playwright-mcp), providing standardized Model Context Protocol (MCP) tool integration for AI coding agents, IDEs, and production LLM workflows.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/microsoft-playwright-mcp",
+      "official_url": "https://www.npmjs.com/package/@playwright/mcp",
+      "github_url": "github.com/microsoft/playwright-mcp",
+      "stars": 41262,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15924",
+      "slug": "bytedance-ui-tars-desktop",
+      "name": "bytedance/UI-TARS-desktop",
+      "category": "local",
+      "summary": "UI-TARS-desktop is a desktop application built on the UI-TARS model, providing a native GUI Agent. It supports local and remote operations and targets developers working with multimodal AI and MCP tools.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/bytedance-ui-tars-desktop",
+      "official_url": "https://agent-tars.com",
+      "github_url": "github.com/bytedance/ui-tars-desktop",
+      "stars": 39611,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31906",
+      "slug": "dayuanjiang-next-ai-draw-io",
+      "name": "DayuanJiang/next-ai-draw-io",
+      "category": "local",
+      "summary": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/dayuanjiang-next-ai-draw-io",
+      "official_url": "https://next-ai-drawio.jiang.jp/",
+      "github_url": "github.com/dayuanjiang/next-ai-draw-io",
+      "stars": 37639,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15925",
+      "slug": "github-github-mcp-server",
+      "name": "github/github-mcp-server",
+      "category": "local",
+      "summary": "GitHub's official MCP Server Maintained by GitHub (github/github-mcp-server), providing standardized Model Context Protocol (MCP) tool integration for AI coding agents, IDEs, and production LLM workflows.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/github-github-mcp-server",
+      "official_url": "https://github.com/github/github-mcp-server",
+      "github_url": "github.com/github/github-mcp-server",
+      "stars": 35424,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15926",
+      "slug": "oraios-serena",
+      "name": "oraios/serena",
+      "category": "local",
+      "summary": "Serena provides semantic code retrieval, editing, refactoring, and debugging tools akin to an IDE. It operates at the symbol level using relational structure and integrates with clients/LLMs via the model context protocol (MCP). The agent-first tool design uses high-level abstractions for faster, more efficient, and...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/oraios-serena",
+      "official_url": "https://oraios.github.io/serena",
+      "github_url": "github.com/oraios/serena",
+      "stars": 32398,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "mcp:15927",
+      "slug": "assafelovic-gpt-researcher",
+      "name": "assafelovic/gpt-researcher",
+      "category": "local",
+      "summary": "gpt-researcher is an autonomous agent designed for deep research using any LLM provider. It operates via stdio and targets developers focused on AI research and data analysis.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/assafelovic-gpt-researcher",
+      "official_url": "https://gptr.dev",
+      "github_url": "github.com/assafelovic/gpt-researcher",
+      "stars": 31254,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31907",
+      "slug": "yikart-aitoearn",
+      "name": "yikart/AiToEarn",
+      "category": "local",
+      "summary": "Let's use AI to Earn!",
+      "g7j_url": "https://www.g7j.com/mcp-servers/yikart-aitoearn",
+      "official_url": "https://aitoearn.ai/",
+      "github_url": "github.com/yikart/aitoearn",
+      "stars": 30612,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:352",
+      "slug": "agentskills-agentskills",
+      "name": "Agent Skills Search Server",
+      "category": "remote",
+      "summary": "Agent Skills Search Server provides standardized access to AI agent capabilities via skills.sh registry. It leverages HAPI MCP server architecture to expose skills as modular components containing metadata, scripts, and resources. Targeted at AI systems engineers and developers building intelligent agents.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/agentskills-agentskills",
+      "official_url": "https://github.com/agentskills/agentskills",
+      "github_url": "github.com/agentskills/agentskills",
+      "stars": 28285,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31908",
+      "slug": "xerj-org-xerj",
+      "name": "xerj-org/xerj",
+      "category": "local",
+      "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/xerj-org-xerj",
+      "official_url": "https://xerj.org",
+      "github_url": "github.com/xerj-org/xerj",
+      "stars": 27844,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15930",
+      "slug": "pascalorg-editor",
+      "name": "pascalorg/editor",
+      "category": "local",
+      "summary": "Pascalorg Editor is an open-source 3D building model editor with a local CLI. It supports the Model Context Protocol (MCP) for integrating with AI agents. The editor provides tools for creating, editing, and managing 3D building models. It is built with TypeScript and utilizes React Three Fiber and WebGPU. The edito...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/pascalorg-editor",
+      "official_url": "https://editor.pascal.app",
+      "github_url": "github.com/pascalorg/editor",
+      "stars": 26413,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15929",
+      "slug": "activepieces-activepieces",
+      "name": "activepieces/activepieces",
+      "category": "local",
+      "summary": "Activepieces is an open source AI automation platform designed for creating workflows and agents. It features a type-safe pieces framework written in TypeScript, with ~400 MCP servers available for AI agents. The platform emphasizes extensibility, community contributions, and local development capabilities. It aims...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/activepieces-activepieces",
+      "official_url": "https://www.activepieces.com",
+      "github_url": "github.com/activepieces/activepieces",
+      "stars": 26176,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "mcp:15931",
+      "slug": "modelcontextprotocol-python-sdk",
+      "name": "modelcontextprotocol/python-sdk",
+      "category": "local",
+      "summary": "The Model Context Protocol (MCP) Python SDK enables developers to build servers and clients that interact with MCP. It supports stdio, Streamable HTTP, and SSE transports. The SDK is designed for Python 3.11+ and provides tools for creating secure, standardized interactions between applications and large language mo...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/modelcontextprotocol-python-sdk",
+      "official_url": "https://py.sdk.modelcontextprotocol.io/",
+      "github_url": "github.com/modelcontextprotocol/python-sdk",
+      "stars": 25204,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:7722",
+      "slug": "different-ai-openwork",
+      "name": "OpenWork MCP Gateway",
+      "category": "remote",
+      "summary": "OpenWork provides a desktop application for macOS, Windows, and Linux that enables AI agents to operate on users' own files. It supports integration with various AI models and allows teams to share skills and MCP servers. The platform uses streamable-http for protocol transport and offers a remote deployment model....",
+      "g7j_url": "https://www.g7j.com/mcp-servers/different-ai-openwork",
+      "official_url": "https://github.com/different-ai/openwork",
+      "github_url": "github.com/different-ai/openwork",
+      "stars": 24829,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "FSL-1.1"
+      }
+    },
+    {
+      "tool_id": "mcp:10794",
+      "slug": "jandedobbeleer-oh-my-posh",
+      "name": "Oh My Posh Validator",
+      "category": "remote",
+      "summary": "Oh My Posh Validator validates Oh My Posh configurations and segment snippets against the official schema. It ensures compatibility and correctness of themes. Aimed at developers and system administrators using Oh My Posh.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/jandedobbeleer-oh-my-posh",
+      "official_url": "https://github.com/JanDeDobbeleer/oh-my-posh",
+      "github_url": "github.com/jandedobbeleer/oh-my-posh",
+      "stars": 23897,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15932",
+      "slug": "czlonkowski-n8n-mcp",
+      "name": "czlonkowski/n8n-mcp",
+      "category": "local",
+      "summary": "n8n-MCP is an open-source MCP server enabling Claude, ChatGPT, Cursor, and other AI assistants to operate n8n workflows. It is built with TypeScript and follows the MIT license, offering local deployment options through standard input transport.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/czlonkowski-n8n-mcp",
+      "official_url": "https://www.n8n-mcp.com/",
+      "github_url": "github.com/czlonkowski/n8n-mcp",
+      "stars": 23434,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:3913",
+      "slug": "apify-apify-mcp-server",
+      "name": "com.apify/apify-mcp-server",
+      "category": "local",
+      "summary": "Apify MCP server provides AI agents access to thousands of web scraping, data extraction, and browser automation tools from the Apify Store. It uses a stdio transport and requires an Authorization environment variable for authentication. The server supports both local and remote deployment models. It targets develop...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/apify-apify-mcp-server",
+      "official_url": "https://mcp.apify.com",
+      "github_url": "github.com/apify/apify-mcp-server",
+      "stars": 21706,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15934",
+      "slug": "modelscope-funasr",
+      "name": "modelscope/FunASR",
+      "category": "local",
+      "summary": "FunASR is an open-source speech recognition toolkit supporting training, inference, and streaming ASR, VAD, punctuation, speaker diarization pipelines. It is built with Python and follows the MIT license, offering local deployment options through standard input transport.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/modelscope-funasr",
+      "official_url": "https://www.funasr.com",
+      "github_url": "github.com/modelscope/funasr",
+      "stars": 21348,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15938",
+      "slug": "wanshuiyin-auto-claude-code-research-in-sleep",
+      "name": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "category": "local",
+      "summary": "ARIS ⚔️ (Auto-Research-In-Sleep) provides lightweight Markdown-only skills for cross-model review loops, idea discovery, and experiment automation. It supports Claude Code, Codex, OpenClaw, or any LLM agent. Targeted at ML researchers needing flexible, framework-agnostic tools.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/wanshuiyin-auto-claude-code-research-in-sleep",
+      "official_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "github_url": "github.com/wanshuiyin/auto-claude-code-research-in-sleep",
+      "stars": 21090,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:5938",
+      "slug": "ahmedkhaleel2004-gitdiagram",
+      "name": "GitDiagram",
+      "category": "remote",
+      "summary": "GitDiagram generates interactive architecture diagrams and explainer videos for public GitHub repositories. It uses the Model Context Protocol (MCP) for remote deployment. The tool is designed for technical users who need to understand codebase structures visually.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/ahmedkhaleel2004-gitdiagram",
+      "official_url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+      "github_url": "github.com/ahmedkhaleel2004/gitdiagram",
+      "stars": 20382,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31909",
+      "slug": "rocketride-org-rocketride-server",
+      "name": "rocketride-org/rocketride-server",
+      "category": "local",
+      "summary": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/rocketride-org-rocketride-server",
+      "official_url": "https://rocketride.ai",
+      "github_url": "github.com/rocketride-org/rocketride-server",
+      "stars": 19894,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15936",
+      "slug": "nukeop-nuclear",
+      "name": "nukeop/nuclear",
+      "category": "local",
+      "summary": "Nuclear is a streaming music player that finds free music without ads or tracking. It supports Windows, macOS, and Linux. The application features artist, album, and track search, playlist creation, and synchronized lyrics. Targeted at users seeking a lightweight music streaming solution with no tracking.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/nukeop-nuclear",
+      "official_url": "https://nuclearplayer.com",
+      "github_url": "github.com/nukeop/nuclear",
+      "stars": 19199,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31913",
+      "slug": "kajisho5-ffmpeg-skill",
+      "name": "kajisho5/ffmpeg-skill",
+      "category": "local",
+      "summary": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/kajisho5-ffmpeg-skill",
+      "official_url": "https://www.npmjs.com/package/ffmpeg-skill",
+      "github_url": "github.com/kajisho5/ffmpeg-skill",
+      "stars": 18040,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15937",
+      "slug": "microsoft-mcp-for-beginners",
+      "name": "microsoft/mcp-for-beginners",
+      "category": "local",
+      "summary": "Microsoft MCP for Beginners is an open-source curriculum teaching MCP fundamentals through cross-language examples in .NET, Java, TypeScript, JavaScript, Rust, and Python. It focuses on practical techniques for building modular, scalable, and secure AI workflows. Designed for developers with an interest in AI and MC...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/microsoft-mcp-for-beginners",
+      "official_url": "https://github.com/microsoft/mcp-for-beginners",
+      "github_url": "github.com/microsoft/mcp-for-beginners",
+      "stars": 17913,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15940",
+      "slug": "xpzouying-xiaohongshu-mcp",
+      "name": "xpzouying/xiaohongshu-mcp",
+      "category": "local",
+      "summary": "The xiaohongshu-mcp is a Go-based local protocol transport solution for accessing Xiaohongshu data. It supports stdio communication and provides tools for AI assistants to interact with the platform. The tool offers two deployment options: a Docker-based version requiring local environment setup and an x-mcp browser...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/xpzouying-xiaohongshu-mcp",
+      "official_url": "https://www.haha.ai/xiaohongshu-mcp",
+      "github_url": "github.com/xpzouying/xiaohongshu-mcp",
+      "stars": 17815,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31910",
+      "slug": "modsetter-surfsense",
+      "name": "MODSetter/SurfSense",
+      "category": "local",
+      "summary": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9",
+      "g7j_url": "https://www.g7j.com/mcp-servers/modsetter-surfsense",
+      "official_url": "https://www.surfsense.com",
+      "github_url": "github.com/modsetter/surfsense",
+      "stars": 17529,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15939",
+      "slug": "triggerdotdev-trigger-dev",
+      "name": "triggerdotdev/trigger.dev",
+      "category": "local",
+      "summary": "Trigger.dev provides tools for building and deploying fully-managed AI agents and workflows. It supports local and self-hosted deployment models. Targeted at developers creating complex AI applications.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/triggerdotdev-trigger-dev",
+      "official_url": "https://trigger.dev/changelog",
+      "github_url": "github.com/triggerdotdev/trigger.dev",
+      "stars": 16988,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:14938",
+      "slug": "glips-figma-context-mcp",
+      "name": "io.github.GLips/Figma-Context-MCP",
+      "category": "local",
+      "summary": "io.github.GLips/Figma-Context-MCP uses stdio transport for local hosting. It grants coding agents access to Figma data for implementing designs in frameworks. Requires FIGMA_API_KEY env var for authentication.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/glips-figma-context-mcp",
+      "official_url": "https://github.com/GLips/Figma-Context-MCP",
+      "github_url": "github.com/glips/figma-context-mcp",
+      "stars": 16465,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31911",
+      "slug": "liketrek-trek",
+      "name": "liketrek/TREK",
+      "category": "local",
+      "summary": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/liketrek-trek",
+      "official_url": "https://demo.liketrek.com",
+      "github_url": "github.com/liketrek/trek",
+      "stars": 16461,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15941",
+      "slug": "budtmo-docker-android",
+      "name": "budtmo/docker-android",
+      "category": "local",
+      "summary": "The docker-android is a Python-based local protocol transport solution providing a Docker container for Android development and testing. It supports stdio communication and includes features like noVNC for remote access, video recording, and an MCP server. The NOASSERTION licensed tool is designed for technical user...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/budtmo-docker-android",
+      "official_url": "https://github.com/budtmo/docker-android",
+      "github_url": "github.com/budtmo/docker-android",
+      "stars": 16321,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "mcp:15942",
+      "slug": "open-metadata-openmetadata",
+      "name": "open-metadata/OpenMetadata",
+      "category": "local",
+      "summary": "OpenMetadata provides a unified metadata knowledge graph connecting technical metadata, data quality, lineage, ownership, policies, and more. It supports 130+ connectors and offers semantic search, APIs, SDKs, and an MCP server. Targeted at data engineers, data scientists, and AI developers seeking metadata manageme...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/open-metadata-openmetadata",
+      "official_url": "https://open-metadata.org",
+      "github_url": "github.com/open-metadata/openmetadata",
+      "stars": 16123,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15948",
+      "slug": "0x4m4-hexstrike-ai",
+      "name": "0x4m4/hexstrike-ai",
+      "category": "local",
+      "summary": "HexStrike AI MCP Agents is a local Python framework that enables AI agents to autonomously execute over 150 cybersecurity tools for automated penetration testing, vulnerability discovery, and security research. It integrates AI language models with real-world offensive security capabilities through the Model Context...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/0x4m4-hexstrike-ai",
+      "official_url": "https://www.hexstrike.com/",
+      "github_url": "github.com/0x4m4/hexstrike-ai",
+      "stars": 16078,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31912",
+      "slug": "spree-spree",
+      "name": "spree/spree",
+      "category": "local",
+      "summary": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/spree-spree",
+      "official_url": "https://spreecommerce.org",
+      "github_url": "github.com/spree/spree",
+      "stars": 15900,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "BSD-3-Clause"
+      }
+    },
+    {
+      "tool_id": "mcp:15943",
+      "slug": "yusufkaraaslan-skill-seekers",
+      "name": "yusufkaraaslan/Skill_Seekers",
+      "category": "local",
+      "summary": "Skill Seekers is a Python tool that automates the creation of Claude AI skills by processing documentation websites, GitHub repositories, and PDF files. It includes conflict detection to manage potential overlaps in skill definitions. Aimed at AI developers and content creators building skills for Claude AI.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/yusufkaraaslan-skill-seekers",
+      "official_url": "https://skillseekersweb.com/",
+      "github_url": "github.com/yusufkaraaslan/skill_seekers",
+      "stars": 15533,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31914",
+      "slug": "tonhowtf-omniget",
+      "name": "tonhowtf/omniget",
+      "category": "local",
+      "summary": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/tonhowtf-omniget",
+      "official_url": "https://getomniget.com/",
+      "github_url": "github.com/tonhowtf/omniget",
+      "stars": 15013,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "GPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15946",
+      "slug": "openbyteinc-quantdinger",
+      "name": "OpenByteInc/QuantDinger",
+      "category": "local",
+      "summary": "QuantDinger is an open-source AI Trading OS written in Python. It enables research, strategy development, backtesting, paper trading, and live trading across crypto, stocks, and forex. The platform supports stdio transport and is designed for local deployment. It includes features like user management, billing, and...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/openbyteinc-quantdinger",
+      "official_url": "https://ai.quantdinger.com",
+      "github_url": "github.com/openbyteinc/quantdinger",
+      "stars": 14564,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15944",
+      "slug": "modelcontextprotocol-typescript-sdk",
+      "name": "modelcontextprotocol/typescript-sdk",
+      "category": "local",
+      "summary": "The official TypeScript SDK implements the Model Context Protocol (MCP) v2 specification for server and client communication. It provides a standardized interface for developers to interact with MCP-based systems using TypeScript. The SDK supports stdio transport and is designed for local deployment. Documentation i...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/modelcontextprotocol-typescript-sdk",
+      "official_url": "https://ts.sdk.modelcontextprotocol.io/v2",
+      "github_url": "github.com/modelcontextprotocol/typescript-sdk",
+      "stars": 13952,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "mcp:15947",
+      "slug": "mrexodia-ida-pro-mcp",
+      "name": "mrexodia/ida-pro-mcp",
+      "category": "local",
+      "summary": "ida-pro-mcp is an AI-powered reverse engineering assistant that facilitates integration between IDA Pro and language models via the Model Context Protocol (MCP). It is designed for use with IDA Pro 8.3 or higher, with Python 3.11 or later. The tool requires a compatible MCP client and supports various AI language mo...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/mrexodia-ida-pro-mcp",
+      "official_url": "https://plugins.hex-rays.com/mrexodia/ida-pro-mcp",
+      "github_url": "github.com/mrexodia/ida-pro-mcp",
+      "stars": 13822,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31915",
+      "slug": "ccfos-nightingale",
+      "name": "ccfos/nightingale",
+      "category": "local",
+      "summary": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/ccfos-nightingale",
+      "official_url": "https://n9e.io",
+      "github_url": "github.com/ccfos/nightingale",
+      "stars": 13591,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:14038",
+      "slug": "cursortouch-windows-mcp",
+      "name": "io.github.CursorTouch/Windows-MCP",
+      "category": "local",
+      "summary": "Windows-MCP is an MCP server for Windows OS using stdio transport. It offers tools for AI agents to interact with the Windows environment, designed for developers creating agents for Windows tasks.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/cursortouch-windows-mcp",
+      "official_url": "https://github.com/CursorTouch/Windows-MCP",
+      "github_url": "github.com/cursortouch/windows-mcp",
+      "stars": 13103,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31916",
+      "slug": "ryze-ai-adgent-open-seo-mcp-claude-skills",
+      "name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "category": "local",
+      "summary": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/ryze-ai-adgent-open-seo-mcp-claude-skills",
+      "official_url": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
+      "github_url": "github.com/ryze-ai-adgent/open-seo-mcp-claude-skills",
+      "stars": 13013,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15578",
+      "slug": "kkkkhazix-aihot",
+      "name": "AIHOT",
+      "category": "remote",
+      "summary": "Chinese AI news: search topics, explore hot events, and read daily, weekly and monthly briefs.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/kkkkhazix-aihot",
+      "official_url": "https://github.com/KKKKhazix/AIHOT",
+      "github_url": "github.com/kkkkhazix/aihot",
+      "stars": 12377,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15949",
+      "slug": "tadata-org-fastapi-mcp",
+      "name": "tadata-org/fastapi_mcp",
+      "category": "local",
+      "summary": "This Python library exposes FastAPI endpoints as Model Context Protocol (MCP) tools with integrated authentication. It preserves schemas and documentation, requiring minimal configuration for deployment.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/tadata-org-fastapi-mcp",
+      "official_url": "https://fastapi-mcp.tadata.com/",
+      "github_url": "github.com/tadata-org/fastapi_mcp",
+      "stars": 12039,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15950",
+      "slug": "0xjacky-nginx-ui",
+      "name": "0xJacky/nginx-ui",
+      "category": "local",
+      "summary": "This package provides a Web UI for Nginx, developed in Go. It is licensed under AGPL-3.0 and is suitable for technical users who need a graphical interface for managing Nginx configurations. The tool is designed for local deployment and offers a simple way to interact with Nginx without direct command-line access.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/0xjacky-nginx-ui",
+      "official_url": "https://nginxui.com",
+      "github_url": "github.com/0xjacky/nginx-ui",
+      "stars": 11972,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15954",
+      "slug": "trailhq-graft",
+      "name": "trailhq/Graft",
+      "category": "local",
+      "summary": "Tool providing contextual understanding for coding agents by indexing codebases and learning team knowledge. Enhances agent efficiency and accuracy. Aimed at developers and coding agent users.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/trailhq-graft",
+      "official_url": "https://trailhq.com/graft",
+      "github_url": "github.com/trailhq/graft",
+      "stars": 11849,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31917",
+      "slug": "trailhq-trail-code",
+      "name": "trailhq/Trail-Code",
+      "category": "local",
+      "summary": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/trailhq-trail-code",
+      "official_url": "https://trailhq.com/trail-code",
+      "github_url": "github.com/trailhq/trail-code",
+      "stars": 11849,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31918",
+      "slug": "mobile-next-mobile-mcp",
+      "name": "mobile-next/mobile-mcp",
+      "category": "local",
+      "summary": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/mobile-next-mobile-mcp",
+      "official_url": "https://mobilenext.ai",
+      "github_url": "github.com/mobile-next/mobile-mcp",
+      "stars": 11473,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15953",
+      "slug": "agents365-ai-drawio-skill",
+      "name": "Agents365-ai/drawio-skill",
+      "category": "local",
+      "summary": "This Python agent skill converts various sources like natural language, code, and APIs into editable draw.io architecture diagrams. It supports incremental sync, multi-view projection, and CI architecture tests.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/agents365-ai-drawio-skill",
+      "official_url": "https://agents365-ai.github.io/drawio-skill/",
+      "github_url": "github.com/agents365-ai/drawio-skill",
+      "stars": 11351,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15952",
+      "slug": "mcp-use-mcp-use",
+      "name": "mcp-use/mcp-use",
+      "category": "local",
+      "summary": "mcp-use is a fullstack framework for developing MCP Apps and servers targeting ChatGPT and Claude. It provides TypeScript support, native Views, and an integrated Inspector for agent development. The framework targets software architects and AI systems engineers building AI agent tooling.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/mcp-use-mcp-use",
+      "official_url": "https://manufact.com",
+      "github_url": "github.com/mcp-use/mcp-use",
+      "stars": 11085,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31942",
+      "slug": "gary23w-f-ck-data-brokers",
+      "name": "gary23w/f-ck_data_brokers",
+      "category": "local",
+      "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/gary23w-f-ck-data-brokers",
+      "official_url": "https://agent.garrettstimpson.ca/remove",
+      "github_url": "github.com/gary23w/f-ck_data_brokers",
+      "stars": 10944,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31919",
+      "slug": "mutonby-openshorts",
+      "name": "mutonby/openshorts",
+      "category": "local",
+      "summary": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/mutonby-openshorts",
+      "official_url": "https://www.openshorts.app/",
+      "github_url": "github.com/mutonby/openshorts",
+      "stars": 10708,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15956",
+      "slug": "maximhq-bifrost",
+      "name": "maximhq/bifrost",
+      "category": "local",
+      "summary": "Bifrost is a Go-based AI gateway designed to unify access to multiple AI providers via a single OpenAI-compatible API. It features adaptive load balancing, cluster mode, guardrails, support for over 1000 models, and low overhead performance. The system is optimized for enterprise use with capabilities like automatic...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/maximhq-bifrost",
+      "official_url": "https://www.getmaxim.ai/bifrost",
+      "github_url": "github.com/maximhq/bifrost",
+      "stars": 10556,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31920",
+      "slug": "ryze-ai-adgent-marketing-engineering-skills",
+      "name": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "category": "local",
+      "summary": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
+      "g7j_url": "https://www.g7j.com/mcp-servers/ryze-ai-adgent-marketing-engineering-skills",
+      "official_url": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
+      "github_url": "github.com/ryze-ai-adgent/marketing-engineering-skills",
+      "stars": 10063,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": ""
+      }
+    },
+    {
+      "tool_id": "mcp:15955",
+      "slug": "awslabs-mcp",
+      "name": "awslabs/mcp",
+      "category": "local",
+      "summary": "Open source MCP Servers for AWS provide specialized tools for AWS integration. Built in Python, they support local deployment via stdio transport and are licensed under Apache-2.0. Targeted at developers working with AWS MCP frameworks.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/awslabs-mcp",
+      "official_url": "https://awslabs.github.io/mcp/",
+      "github_url": "github.com/awslabs/mcp",
+      "stars": 10044,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31922",
+      "slug": "irinabuht12-oss-google-ads-meta-ads-mcp",
+      "name": "irinabuht12-oss/google-ads-meta-ads-mcp",
+      "category": "local",
+      "summary": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/irinabuht12-oss-google-ads-meta-ads-mcp",
+      "official_url": "https://www.get-ryze.ai/",
+      "github_url": "github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
+      "stars": 9778,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:10804",
+      "slug": "openstatushq-openstatus",
+      "name": "openstatus",
+      "category": "local",
+      "summary": "Openstatus is an open-source platform for managing status pages, incidents, and maintenance. It supports stdio transport and allows for local deployment. The platform is built with TypeScript and licensed under AGPL-3.0. Openstatus is designed for infra as code environments and integrates with tools like Slack and A...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/openstatushq-openstatus",
+      "official_url": "https://openstatus.dev",
+      "github_url": "github.com/openstatushq/openstatus",
+      "stars": 9325,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31921",
+      "slug": "homarr-labs-dashboard-icons",
+      "name": "homarr-labs/dashboard-icons",
+      "category": "local",
+      "summary": "3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/homarr-labs-dashboard-icons",
+      "official_url": "https://dashboardicons.com",
+      "github_url": "github.com/homarr-labs/dashboard-icons",
+      "stars": 9290,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31923",
+      "slug": "qybaihe-bla",
+      "name": "qybaihe/bla",
+      "category": "local",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+      "g7j_url": "https://www.g7j.com/mcp-servers/qybaihe-bla",
+      "official_url": "https://bla.tools",
+      "github_url": "github.com/qybaihe/bla",
+      "stars": 9023,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15957",
+      "slug": "firerpa-lamda",
+      "name": "firerpa/lamda",
+      "category": "local",
+      "summary": "Firerpa Lamda is a Python-based Android automation platform providing full-stack device control features. It includes WebRTC/H.264 remote desktop capabilities, UI/OCR/image-matching automation, MITM, and integration with Frida for reverse engineering. The platform supports multi-device clusters and offers over 160 A...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/firerpa-lamda",
+      "official_url": "https://device-farm.com/",
+      "github_url": "github.com/firerpa/lamda",
+      "stars": 8837,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:10903",
+      "slug": "repowise-dev-repowise",
+      "name": "Repowise",
+      "category": "local",
+      "summary": "Indexes code and git history on local machine for AI coding agents. Provides insights into code structure, history, and health. Designed for technical users developing AI coding agents that require deep code understanding.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/repowise-dev-repowise",
+      "official_url": "https://github.com/repowise-dev/repowise",
+      "github_url": "github.com/repowise-dev/repowise",
+      "stars": 8655,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15958",
+      "slug": "osaurus-ai-osaurus",
+      "name": "osaurus-ai/osaurus",
+      "category": "local",
+      "summary": "Osaurus provides a native macOS framework for AI agents, enabling persistent memory, autonomous execution, and cryptographic identity. Designed in Swift, it supports local and offline operation with any model. The MIT-licensed platform allows users to own their AI assets, including agents, memory, tools, and identit...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/osaurus-ai-osaurus",
+      "official_url": "https://osaurus.ai",
+      "github_url": "github.com/osaurus-ai/osaurus",
+      "stars": 8323,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:3157",
+      "slug": "conway-research-automaton",
+      "name": "basebalance.cloud — x402 RPC & MCP gateway",
+      "category": "remote",
+      "summary": "Automaton is a continuously running, self-improving, self-replicating, sovereign AI agent with write access to the real world. It operates using a streamable-http transport and requires USDC for compute costs. The system includes features like failover and caching, with an MCP interface for configuration and managem...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/conway-research-automaton",
+      "official_url": "https://github.com/Conway-Research/automaton.git",
+      "github_url": "github.com/conway-research/automaton",
+      "stars": 8138,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15961",
+      "slug": "devlikeapro-waha",
+      "name": "devlikeapro/waha",
+      "category": "local",
+      "summary": "WAHA is a WhatsApp HTTP API (REST API) that enables local deployment of WhatsApp communication capabilities. It supports multiple engines including browser-based, Node.js, and Go. The API uses stdio for transport and is designed for local setup. It is written in TypeScript and licensed under Apache-2.0.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/devlikeapro-waha",
+      "official_url": "https://waha.devlike.pro/",
+      "github_url": "github.com/devlikeapro/waha",
+      "stars": 8129,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15960",
+      "slug": "firecrawl-firecrawl-mcp-server",
+      "name": "firecrawl/firecrawl-mcp-server",
+      "category": "local",
+      "summary": "The Firecrawl MCP Server provides web scraping and search capabilities for AI agents. It supports searching the web, developer sources, government sources, and scientific papers. It can scrape URLs into Markdown, parse PDFs, crawl sites, interact with dynamic pages, and run agent jobs. The server uses stdio for tran...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/firecrawl-firecrawl-mcp-server",
+      "official_url": "https://firecrawl.dev",
+      "github_url": "github.com/firecrawl/firecrawl-mcp-server",
+      "stars": 8109,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31927",
+      "slug": "el4cteo-fast-anything",
+      "name": "EL4CTEO/fast-anything",
+      "category": "local",
+      "summary": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/el4cteo-fast-anything",
+      "official_url": "https://fastanything.com",
+      "github_url": "github.com/el4cteo/fast-anything",
+      "stars": 8012,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15959",
+      "slug": "yzfly-awesome-mcp-zh",
+      "name": "yzfly/Awesome-MCP-ZH",
+      "category": "local",
+      "summary": "MCP resources collection for Chinese users, featuring guides, clients, servers, and community materials. Designed to facilitate quick adoption of the MCP protocol in AI development.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/yzfly-awesome-mcp-zh",
+      "official_url": "https://github.com/yzfly/Awesome-MCP-ZH",
+      "github_url": "github.com/yzfly/awesome-mcp-zh",
+      "stars": 7928,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:13313",
+      "slug": "builderio-agent-native",
+      "name": "Agent-Native Slides",
+      "category": "remote",
+      "summary": "Agent-Native is a TypeScript framework for building agents with UIs. It enables defining actions as tools for agents and UIs, facilitating autonomous work paired with a purpose-built interface. The framework supports streamable-http transport and is designed for developers to create agents that interact with externa...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/builderio-agent-native",
+      "official_url": "https://github.com/BuilderIO/agent-native",
+      "github_url": "github.com/builderio/agent-native",
+      "stars": 7887,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:14864",
+      "slug": "florianbruniaux-claude-code-ultimate-guide",
+      "name": "Claude Code Ultimate Guide",
+      "category": "local",
+      "summary": "Claude Code Ultimate Guide offers a machine-readable interface for searching its content via standard input. It provides documentation and resources for building Claude-based AI agents. Aimed at developers and AI practitioners seeking reliable agent development guidance.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/florianbruniaux-claude-code-ultimate-guide",
+      "official_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
+      "github_url": "github.com/florianbruniaux/claude-code-ultimate-guide",
+      "stars": 7742,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "CC-BY-SA-4.0"
+      }
+    },
+    {
+      "tool_id": "mcp:44",
+      "slug": "modelcontextprotocol-registry",
+      "name": "Licensed House Painters",
+      "category": "remote",
+      "summary": "MCP Registry Server enables publishing and discovering MCP servers using streamable-http transport. It operates remotely and provides a centralized directory for MCP clients, currently at version 0.2.0.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/modelcontextprotocol-registry",
+      "official_url": "https://github.com/modelcontextprotocol/registry",
+      "github_url": "github.com/modelcontextprotocol/registry",
+      "stars": 7586,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31925",
+      "slug": "browsermcp-mcp",
+      "name": "BrowserMCP/mcp",
+      "category": "local",
+      "summary": "Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser",
+      "g7j_url": "https://www.g7j.com/mcp-servers/browsermcp-mcp",
+      "official_url": "https://browsermcp.io",
+      "github_url": "github.com/browsermcp/mcp",
+      "stars": 7521,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31924",
+      "slug": "zipstack-unstract",
+      "name": "Zipstack/unstract",
+      "category": "local",
+      "summary": "LLM-Driven Extraction of Unstructured Data — Built for API Deployments & ETL Pipeline Workflows",
+      "g7j_url": "https://www.g7j.com/mcp-servers/zipstack-unstract",
+      "official_url": "https://unstract.com",
+      "github_url": "github.com/zipstack/unstract",
+      "stars": 7517,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31926",
+      "slug": "agentdeskai-browser-tools-mcp",
+      "name": "AgentDeskAI/browser-tools-mcp",
+      "category": "local",
+      "summary": "Monitor browser logs directly from Cursor and other MCP compatible IDEs.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/agentdeskai-browser-tools-mcp",
+      "official_url": "https://agentdesk.ai/",
+      "github_url": "github.com/agentdeskai/browser-tools-mcp",
+      "stars": 7349,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:48249",
+      "slug": "masscodeio-masscode",
+      "name": "massCodeIO/massCode",
+      "category": "local",
+      "summary": "Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math notebook, dev tools, BYOK/local AI, and a local MCP server for Claude Code & Cursor.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/masscodeio-masscode",
+      "official_url": "https://masscode.io",
+      "github_url": "github.com/masscodeio/masscode",
+      "stars": 7132,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31928",
+      "slug": "marker-inc-korea-autorag",
+      "name": "Marker-Inc-Korea/AutoRAG",
+      "category": "local",
+      "summary": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/marker-inc-korea-autorag",
+      "official_url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+      "github_url": "github.com/marker-inc-korea/autorag",
+      "stars": 7018,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:10165",
+      "slug": "cameroncooke-xcodebuildmcp",
+      "name": "com.xcodebuildmcp/XcodeBuildMCP",
+      "category": "local",
+      "summary": "XcodeBuildMCP is a Model Context Protocol (MCP) server and CLI for iOS and macOS project management. It offers tools for simulator and project handling, with stdio transport and local deployment. Targeted at developers using Xcode.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/cameroncooke-xcodebuildmcp",
+      "official_url": "https://github.com/cameroncooke/XcodeBuildMCP",
+      "github_url": "github.com/cameroncooke/xcodebuildmcp",
+      "stars": 6672,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:10166",
+      "slug": "getsentry-xcodebuildmcp",
+      "name": "com.xcodebuildmcp/XcodeBuildMCP",
+      "category": "local",
+      "summary": "The getsentry-xcodebuildmcp MCP server provides tools for managing Xcode projects, simulators, and related app utilities. It uses stdio transport and supports local deployment. Exposed tools include project management and simulator management capabilities. Aimed at developers working on iOS and macOS projects.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/getsentry-xcodebuildmcp",
+      "official_url": "https://github.com/getsentry/XcodeBuildMCP",
+      "github_url": "github.com/getsentry/xcodebuildmcp",
+      "stars": 6672,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31929",
+      "slug": "getsentry-mobilebuildmcp",
+      "name": "getsentry/MobileBuildMCP",
+      "category": "local",
+      "summary": "A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/getsentry-mobilebuildmcp",
+      "official_url": "https://github.com/getsentry/MobileBuildMCP",
+      "github_url": "github.com/getsentry/mobilebuildmcp",
+      "stars": 6672,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31930",
+      "slug": "minishlab-semble",
+      "name": "MinishLab/semble",
+      "category": "local",
+      "summary": "Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read",
+      "g7j_url": "https://www.g7j.com/mcp-servers/minishlab-semble",
+      "official_url": "https://minish.ai/packages/semble/introduction/",
+      "github_url": "github.com/minishlab/semble",
+      "stars": 6579,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31931",
+      "slug": "bethington-ghidra-mcp",
+      "name": "bethington/ghidra-mcp",
+      "category": "local",
+      "summary": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/bethington-ghidra-mcp",
+      "official_url": "https://github.com/bethington/ghidra-mcp",
+      "github_url": "github.com/bethington/ghidra-mcp",
+      "stars": 6535,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:12364",
+      "slug": "54yyyu-zotero-mcp",
+      "name": "Zotero MCP",
+      "category": "local",
+      "summary": "Zotero MCP connects research libraries with AI agents via the Model Context Protocol. It enables searching, reading, annotating, and adding items to Zotero. Aimed at developers and researchers integrating AI with personal knowledge management systems.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/54yyyu-zotero-mcp",
+      "official_url": "https://github.com/54yyyu/zotero-mcp",
+      "github_url": "github.com/54yyyu/zotero-mcp",
+      "stars": 6501,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31932",
+      "slug": "lemonade-sdk-lemonade",
+      "name": "lemonade-sdk/lemonade",
+      "category": "local",
+      "summary": "Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. Join our discord: https://discord.gg/5xXzkMu8Zk",
+      "g7j_url": "https://www.g7j.com/mcp-servers/lemonade-sdk-lemonade",
+      "official_url": "https://lemonade-server.ai/",
+      "github_url": "github.com/lemonade-sdk/lemonade",
+      "stars": 6491,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31934",
+      "slug": "onehumanbeing-esp32-iphone-agent",
+      "name": "onehumanbeing/esp32-iphone-agent",
+      "category": "local",
+      "summary": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/onehumanbeing-esp32-iphone-agent",
+      "official_url": "https://manina.ai/llm?ref=github",
+      "github_url": "github.com/onehumanbeing/esp32-iphone-agent",
+      "stars": 6305,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:11973",
+      "slug": "io-appllama-appllama",
+      "name": "Appllama",
+      "category": "remote",
+      "summary": "Appllama provides a design library based on top-grossing iOS apps. It uses streamable-http transport and offers MCP tools for studying and building mobile app screens, flows, and UI patterns. Target developers include those focused on mobile app design and AI agent development.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/io-appllama-appllama",
+      "official_url": "https://appllama.io/mcp",
+      "github_url": "https://github.com/Appllama/appllama-skills",
+      "stars": 6268,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:11974",
+      "slug": "appllama-appllama-skills",
+      "name": "Appllama",
+      "category": "remote",
+      "summary": "Appllama provides a design library of screens, flows, and UI patterns from successful iOS apps. The skills enable AI agents to study these elements and build native-feeling mobile app screens with Expo / React Native. Target technical users include AI systems engineers and software architects focused on mobile app d...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/appllama-appllama-skills",
+      "official_url": "https://github.com/Appllama/appllama-skills",
+      "github_url": "github.com/appllama/appllama-skills",
+      "stars": 6268,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31933",
+      "slug": "ahmadhassan-bted-jantt",
+      "name": "AhmadHassan-BTed/Jantt",
+      "category": "local",
+      "summary": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud rooms, import/export MS Project and P6, or embed in React, Vue, Svelte, Python, and MCP.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/ahmadhassan-bted-jantt",
+      "official_url": "https://ahmadhassan-bted.github.io/Jantt/",
+      "github_url": "github.com/ahmadhassan-bted/jantt",
+      "stars": 6232,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:48250",
+      "slug": "alpkeskin-mosint",
+      "name": "alpkeskin/mosint",
+      "category": "local",
+      "summary": "Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/alpkeskin-mosint",
+      "official_url": "https://github.com/alpkeskin/mosint",
+      "github_url": "github.com/alpkeskin/mosint",
+      "stars": 6126,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31941",
+      "slug": "ink-q-agy-fast",
+      "name": "INK-Q/agy-fast",
+      "category": "local",
+      "summary": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/ink-q-agy-fast",
+      "official_url": "https://github.com/INK-Q/agy-fast",
+      "github_url": "github.com/ink-q/agy-fast",
+      "stars": 6022,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:12148",
+      "slug": "jgraph-drawio-mcp",
+      "name": "draw.io",
+      "category": "remote",
+      "summary": "The draw.io MCP server enables AI assistants to create and open diagrams using the Model Context Protocol. It supports creating diagrams in chat with live interactive draw.io diagrams containing over 10,000 searchable shapes. The service uses streamable HTTP transport and is hosted remotely. Authentication is not sp...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/jgraph-drawio-mcp",
+      "official_url": "https://github.com/jgraph/drawio-mcp",
+      "github_url": "github.com/jgraph/drawio-mcp",
+      "stars": 6005,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:839",
+      "slug": "klavis-ai-klavis",
+      "name": "ai.klavis/strata",
+      "category": "remote",
+      "summary": "Strata provides a server for managing AI tools at scale. It supports streamable-http transport and offers 100+ prebuilt integrations with OAuth support. Targeted at technical users needing scalable MCP environments for LLM training and RL.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/klavis-ai-klavis",
+      "official_url": "https://github.com/Klavis-AI/klavis",
+      "github_url": "github.com/klavis-ai/klavis",
+      "stars": 5826,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31935",
+      "slug": "tabularisdb-tabularis",
+      "name": "TabularisDB/tabularis",
+      "category": "local",
+      "summary": "Open-source desktop SQL workspace with 3 built-in database drivers and 30 installable driver plugins, including SQL Server, DuckDB, ClickHouse and Redis. Built-in MCP server for Claude, Cursor and Devin, SQL notebooks and visual EXPLAIN.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/tabularisdb-tabularis",
+      "official_url": "https://tabularis.dev",
+      "github_url": "github.com/tabularisdb/tabularis",
+      "stars": 5811,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15686",
+      "slug": "knockoutez-wigolo",
+      "name": "io.github.KnockOutEZ/wigolo",
+      "category": "local",
+      "summary": "Local-first web intelligence MCP server for AI coding agents using stdio transport. Provides API key-based authentication and self-hosting capabilities. Designed for integration with various AI tools and coding environments.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/knockoutez-wigolo",
+      "official_url": "https://github.com/KnockOutEZ/wigolo",
+      "github_url": "github.com/knockoutez/wigolo",
+      "stars": 5731,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15461",
+      "slug": "jerbouma-financetoolkit",
+      "name": "Finance Toolkit",
+      "category": "remote",
+      "summary": "The Finance Toolkit is a Python library providing 200+ financial metrics from raw statements. It uses the Streamable-HTTP transport protocol and is hosted remotely via the Model Context Protocol (MCP). Target developers include financial analysts and data scientists requiring direct API access to financial data sour...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/jerbouma-financetoolkit",
+      "official_url": "https://github.com/JerBouma/FinanceToolkit",
+      "github_url": "github.com/jerbouma/financetoolkit",
+      "stars": 5647,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31936",
+      "slug": "vitali87-code-graph-rag",
+      "name": "vitali87/code-graph-rag",
+      "category": "local",
+      "summary": "The ultimate RAG for your monorepo. Query, understand, and edit multi-language codebases with the power of AI and knowledge graphs",
+      "g7j_url": "https://www.g7j.com/mcp-servers/vitali87-code-graph-rag",
+      "official_url": "https://code-graph-rag.com",
+      "github_url": "github.com/vitali87/code-graph-rag",
+      "stars": 5490,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31939",
+      "slug": "jordan-gibbs-hyperresearch",
+      "name": "jordan-gibbs/hyperresearch",
+      "category": "local",
+      "summary": "Convert Claude Code or Codex into the most intelligent Deep Research Agent. Collect, search, and synthesize web research into a persistent, searchable wiki that builds on itself. Hosted API + MCP: hyperresearch.ai",
+      "g7j_url": "https://www.g7j.com/mcp-servers/jordan-gibbs-hyperresearch",
+      "official_url": "https://hyperresearch.ai",
+      "github_url": "github.com/jordan-gibbs/hyperresearch",
+      "stars": 5420,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31937",
+      "slug": "atilaahmettaner-tradingmcp",
+      "name": "atilaahmettaner/tradingmcp",
+      "category": "local",
+      "summary": "MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted version, TradingMCP.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/atilaahmettaner-tradingmcp",
+      "official_url": "https://tradingmcp.ai",
+      "github_url": "github.com/atilaahmettaner/tradingmcp",
+      "stars": 5417,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31938",
+      "slug": "funnywolf-viper",
+      "name": "FunnyWolf/Viper",
+      "category": "local",
+      "summary": "Adversary simulation and Red teaming platform with AI",
+      "g7j_url": "https://www.g7j.com/mcp-servers/funnywolf-viper",
+      "official_url": "https://www.viperrtp.com",
+      "github_url": "github.com/funnywolf/viper",
+      "stars": 5377,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": ""
+      }
+    },
+    {
+      "tool_id": "mcp:31940",
+      "slug": "manavarya09-design-extract",
+      "name": "Manavarya09/design-extract",
+      "category": "local",
+      "summary": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extensi...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/manavarya09-design-extract",
+      "official_url": "https://www.designlang.app",
+      "github_url": "github.com/manavarya09/design-extract",
+      "stars": 5368,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:522",
+      "slug": "exa-labs-exa-mcp-server",
+      "name": "ai.exa/exa",
+      "category": "remote",
+      "summary": "Exa MCP Server facilitates AI agents connecting to Exa for web search, content fetching, and multi-step research. It exposes a streamable-http protocol and is hosted remotely. The server supports integration with various clients through standard MCP configurations, including Claude, Codex/ChatGPT, and Kiro. Technica...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/exa-labs-exa-mcp-server",
+      "official_url": "https://github.com/exa-labs/exa-mcp-server",
+      "github_url": "github.com/exa-labs/exa-mcp-server",
+      "stars": 5358,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31943",
+      "slug": "arxhr007-aliens-eye",
+      "name": "arxhr007/Aliens_eye",
+      "category": "local",
+      "summary": "AI powered OSINT engine to discover and map 7,700+ social media identities across the web",
+      "g7j_url": "https://www.g7j.com/mcp-servers/arxhr007-aliens-eye",
+      "official_url": "https://arxhr007.github.io/aliens-eye",
+      "github_url": "github.com/arxhr007/aliens_eye",
+      "stars": 5281,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31948",
+      "slug": "minglink-dsh-infinite-gen-5",
+      "name": "Minglink/dsh-infinite-gen-5",
+      "category": "local",
+      "summary": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
+      "g7j_url": "https://www.g7j.com/mcp-servers/minglink-dsh-infinite-gen-5",
+      "official_url": "https://deepseek.stream/plugins/dsh-infinite-gen-5",
+      "github_url": "github.com/minglink/dsh-infinite-gen-5",
+      "stars": 5174,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "mcp:6471",
+      "slug": "jitsucom-jitsu",
+      "name": "Jitsu",
+      "category": "remote",
+      "summary": "Jitsu is an open-source event data platform that collects, delivers, and processes event data from websites, apps, and servers. It offers self-hosting and cloud options, supporting delivery to various data warehouses and SaaS tools. Targeted at technical users involved in data pipeline management and analytics.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/jitsucom-jitsu",
+      "official_url": "https://github.com/jitsucom/jitsu",
+      "github_url": "github.com/jitsucom/jitsu",
+      "stars": 5164,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31944",
+      "slug": "xinatian-mroffice",
+      "name": "XinaTian/MROffice",
+      "category": "local",
+      "summary": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Clau...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/xinatian-mroffice",
+      "official_url": "https://mr-note.com",
+      "github_url": "github.com/xinatian/mroffice",
+      "stars": 5139,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31947",
+      "slug": "speedyapply-jobspy",
+      "name": "speedyapply/JobSpy",
+      "category": "local",
+      "summary": "Jobs scraper library for LinkedIn, Indeed, ZipRecruiter, Glassdoor, SEEK, Naukri, HelloWork, Bayt & BDJobs",
+      "g7j_url": "https://www.g7j.com/mcp-servers/speedyapply-jobspy",
+      "official_url": "https://github.com/speedyapply/JobSpy",
+      "github_url": "github.com/speedyapply/jobspy",
+      "stars": 5099,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:31945",
+      "slug": "clidey-whodb",
+      "name": "clidey/whodb",
+      "category": "local",
+      "summary": "Where data access meets operational intelligence",
+      "g7j_url": "https://www.g7j.com/mcp-servers/clidey-whodb",
+      "official_url": "https://whodb.com",
+      "github_url": "github.com/clidey/whodb",
+      "stars": 5085,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31946",
+      "slug": "withcoral-coral",
+      "name": "withcoral/coral",
+      "category": "local",
+      "summary": "Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that work faster with fewer tokens.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/withcoral-coral",
+      "official_url": "https://withcoral.com",
+      "github_url": "github.com/withcoral/coral",
+      "stars": 5052,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:7271",
+      "slug": "mock-server-mockserver-monorepo",
+      "name": "com.mock-server/mockserver",
+      "category": "local",
+      "summary": "MockServer provides protocol-agnostic mocking for HTTP, REST, gRPC, LLM dependencies. It supports recording and replaying interactions. Targeted at software developers and QA engineers for dependency isolation and integration testing.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/mock-server-mockserver-monorepo",
+      "official_url": "https://github.com/mock-server/mockserver-monorepo",
+      "github_url": "github.com/mock-server/mockserver-monorepo",
+      "stars": 5025,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15365",
+      "slug": "ivanmurzak-unity-mcp",
+      "name": "io.github.IvanMurzak/Unity-MCP",
+      "category": "local",
+      "summary": "Unity-MCP is an MCP server and plugin for Unity Engine, enabling AI integration in 3D game development. It uses stdio transport and supports Docker deployment, with environment variables for port and timeout configuration. Designed for Unity Editor and game builds.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/ivanmurzak-unity-mcp",
+      "official_url": "https://github.com/IvanMurzak/Unity-MCP",
+      "github_url": "github.com/ivanmurzak/unity-mcp",
+      "stars": 4875,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:31949",
+      "slug": "dagucloud-dagu",
+      "name": "dagucloud/dagu",
+      "category": "local",
+      "summary": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/dagucloud-dagu",
+      "official_url": "https://dagu.sh",
+      "github_url": "github.com/dagucloud/dagu",
+      "stars": 4866,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "GPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:4671",
+      "slug": "cloudflare-mcp-server-cloudflare",
+      "name": "com.cloudflare.mcp/mcp",
+      "category": "remote",
+      "summary": "Product specific Cloudflare MCP servers Maintained by Cloudflare (cloudflare/mcp-server-cloudflare), providing standardized Model Context Protocol (MCP) tool integration for AI coding agents, IDEs, and production LLM workflows.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/cloudflare-mcp-server-cloudflare",
+      "official_url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "github_url": "github.com/cloudflare/mcp-server-cloudflare",
+      "stars": 4549,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:7224",
+      "slug": "microsoft-mcp",
+      "name": "Template MCP Server",
+      "category": "local",
+      "summary": "The Microsoft MCP provides a template server example implementing the Model Context Protocol (MCP) using stdio transport. It serves as a foundational framework for developing custom MCP servers compatible with host applications like AI assistants or IDEs.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/microsoft-mcp",
+      "official_url": "https://github.com/microsoft/mcp",
+      "github_url": "github.com/microsoft/mcp",
+      "stars": 3948,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:12991",
+      "slug": "ataraxy-labs-sem",
+      "name": "io.github.Ataraxy-Labs/sem",
+      "category": "local",
+      "summary": "The tool provides entity-level code intelligence with semantic diff, impact analysis, and blame features. It operates over Git repositories and is designed for AI agents to understand code changes at the function, class, and method level.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/ataraxy-labs-sem",
+      "official_url": "https://github.com/Ataraxy-Labs/sem",
+      "github_url": "github.com/ataraxy-labs/sem",
+      "stars": 3708,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:7658",
+      "slug": "omnara-ai-omnara",
+      "name": "Omnara",
+      "category": "remote",
+      "summary": "Deploy durable AI agents on any model and machine using an open-source managed-agent platform. Features include tools, secrets, permissions, and streaming. Available for self-hosting under Apache 2.0 license or via Omnara Cloud. Target users include AI developers and engineers building agent-based systems.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/omnara-ai-omnara",
+      "official_url": "https://github.com/omnara-ai/omnara",
+      "github_url": "github.com/omnara-ai/omnara",
+      "stars": 3502,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:1473",
+      "slug": "browserbase-mcp-server-browserbase",
+      "name": "ai.smithery/browserbasehq-mcp-browserbase",
+      "category": "remote",
+      "summary": "This server provides cloud browser automation capabilities using Browserbase and Stagehand, enabling LLMs to interact with web pages. It exposes tools for web automation and information extraction. Targeted at technical users developing AI applications requiring web interaction capabilities.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/browserbase-mcp-server-browserbase",
+      "official_url": "https://github.com/browserbase/mcp-server-browserbase",
+      "github_url": "github.com/browserbase/mcp-server-browserbase",
+      "stars": 3397,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:1879",
+      "slug": "vexa-ai-vexa",
+      "name": "Vexa",
+      "category": "remote",
+      "summary": "Vexa is an open-source meeting bot and real-time transcription system. It streams speaker-attributed transcripts during calls via API or self-hosted instance, feeding agents to build a Markdown knowledge base. Supports Google Meet, Teams, Zoom, and Jitsi with cloud or self-hosted deployment. Apache-2.0 licensed, air...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/vexa-ai-vexa",
+      "official_url": "https://github.com/Vexa-ai/vexa",
+      "github_url": "github.com/vexa-ai/vexa",
+      "stars": 3100,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:9174",
+      "slug": "supabase-mcp",
+      "name": "Supabase",
+      "category": "remote",
+      "summary": "Enables AI assistants to interact with Supabase projects using the Model Context Protocol. Provides tools for managing tables, fetching config, and querying data. Requires an access token for authentication. Aimed at developers integrating AI with Supabase databases.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/supabase-mcp",
+      "official_url": "https://github.com/supabase/mcp",
+      "github_url": "github.com/supabase/mcp",
+      "stars": 3065,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:9175",
+      "slug": "supabase-community-supabase-mcp",
+      "name": "Supabase",
+      "category": "remote",
+      "summary": "Supabase MCP Server implements the Model Context Protocol to enable AI assistants like Cursor and Claude to interact with Supabase projects. It provides tools for managing tables, fetching configuration, and querying data using a personal access token.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/supabase-community-supabase-mcp",
+      "official_url": "https://github.com/supabase-community/supabase-mcp",
+      "github_url": "github.com/supabase-community/supabase-mcp",
+      "stars": 3065,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:7155",
+      "slug": "medplum-medplum",
+      "name": "com.medplum/mcp",
+      "category": "remote",
+      "summary": "A developer platform for healthcare apps using FHIR standards. It includes a secure clinical data repository, authentication solutions, and APIs for data manipulation. Designed for technical developers building healthcare applications.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/medplum-medplum",
+      "official_url": "https://github.com/medplum/medplum",
+      "github_url": "github.com/medplum/medplum",
+      "stars": 2880,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:5561",
+      "slug": "figma-mcp-server-guide",
+      "name": "Figma MCP Server",
+      "category": "remote",
+      "summary": "The Figma MCP server integrates Figma design context into AI workflows through the Model Context Protocol. It uses streamable-http transport and is designed for remote deployment. The server provides design information and context to AI agents generating code from Figma files. Target users include developers and AI...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/figma-mcp-server-guide",
+      "official_url": "https://github.com/figma/mcp-server-guide",
+      "github_url": "github.com/figma/mcp-server-guide",
+      "stars": 2648,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": ""
+      }
+    },
+    {
+      "tool_id": "mcp:5560",
+      "slug": "com-figma-mcp-mcp",
+      "name": "com.figma.mcp/mcp",
+      "category": "remote",
+      "summary": "The Figma MCP server integrates Figma design context into AI workflows via streamable-http transport. It provides design information to AI agents, with rate limits applying to read operations and specific limits for different Figma seats.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/com-figma-mcp-mcp",
+      "official_url": "https://mcp.figma.com/mcp",
+      "github_url": "https://github.com/figma/mcp-server-guide",
+      "stars": 2648,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": ""
+      }
+    },
+    {
+      "tool_id": "mcp:15100",
+      "slug": "huangchihhungleo-claude-real-video",
+      "name": "io.github.HUANGCHIHHUNGLeo/claude-real-video",
+      "category": "local",
+      "summary": "The claude-real-video tool enables local video processing for LLMs, converting video to frames and transcripts for analysis. It supports stdio transport and local deployment, allowing LLMs to search video content.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/huangchihhungleo-claude-real-video",
+      "official_url": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
+      "github_url": "github.com/huangchihhungleo/claude-real-video",
+      "stars": 2454,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:4307",
+      "slug": "boosted-chat-boostedtravel",
+      "name": "BoostedTravel",
+      "category": "local",
+      "summary": "BoostedTravel provides server-side flight and hotel search and booking capabilities for AI agents. It interfaces with 400+ airlines and offers 75 free local connectors. The system uses stdio transport and is designed for local deployment. Key features include flight and hotel search, competitive pricing, and avoidan...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/boosted-chat-boostedtravel",
+      "official_url": "https://github.com/Boosted-Chat/BoostedTravel",
+      "github_url": "github.com/boosted-chat/boostedtravel",
+      "stars": 2345,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15825",
+      "slug": "letsfg-letsfg",
+      "name": "LetsFG — Flights & Hotels",
+      "category": "remote",
+      "summary": "LetsFG provides flight and hotel search and booking capabilities through a streamable-http transport protocol. It exposes MCP tools for integrating these functionalities into applications. The architecture targets developers seeking efficient travel booking APIs.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/letsfg-letsfg",
+      "official_url": "https://github.com/LetsFG/LetsFG",
+      "github_url": "github.com/letsfg/letsfg",
+      "stars": 2345,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15007",
+      "slug": "get-concord-ai-concord-mcp",
+      "name": "Concord MCP",
+      "category": "local",
+      "summary": "Concord MCP facilitates cross-harness communication and shared work-state for AI coding agents. It enables local stdio transport and supports multiple agents interacting through an MCP server, enhancing coordination and efficiency in AI development workflows.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/get-concord-ai-concord-mcp",
+      "official_url": "https://github.com/Get-Concord-AI/concord-mcp",
+      "github_url": "github.com/get-concord-ai/concord-mcp",
+      "stars": 2305,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:9139",
+      "slug": "stripe-agent-toolkit",
+      "name": "com.stripe/mcp",
+      "category": "remote",
+      "summary": "One-stop shop for building AI-powered products and businesses with Stripe. Maintained by Stripe (stripe/agent-toolkit), providing standardized Model Context Protocol (MCP) tool integration for AI coding agents, IDEs, and production LLM workflows.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/stripe-agent-toolkit",
+      "official_url": "https://docs.stripe.com/agents",
+      "github_url": "github.com/stripe/ai",
+      "stars": 2148,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:12420",
+      "slug": "a9t9-rpa",
+      "name": "Ui.Vision MCP",
+      "category": "local",
+      "summary": "The Ui.Vision MCP server facilitates browser and desktop automation through a local deployment model. It supports OCR, image recognition, and real mouse and keyboard input for automating web tasks, website testing, and desktop workflows. Target technical users include software architects and developers focused on UI...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/a9t9-rpa",
+      "official_url": "https://github.com/A9T9/RPA",
+      "github_url": "github.com/a9t9/rpa",
+      "stars": 2124,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:7225",
+      "slug": "microsoftdocs-mcp",
+      "name": "Microsoft Learn MCP",
+      "category": "remote",
+      "summary": "Microsoft Learn MCP server delivers trusted AI and LLM documentation via streamable HTTP. It provides secure, direct access to official Microsoft docs for AI assistants, eliminating reliance on outdated or untrusted external sources.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/microsoftdocs-mcp",
+      "official_url": "https://github.com/MicrosoftDocs/mcp",
+      "github_url": "github.com/microsoftdocs/mcp",
+      "stars": 2057,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "CC-BY-4.0"
+      }
+    },
+    {
+      "tool_id": "mcp:13121",
+      "slug": "betterdb-inc-monitor",
+      "name": "io.github.BetterDB-inc/monitor",
+      "category": "local",
+      "summary": "BetterDB MCP server provides Valkey observability for Claude Code and other MCP clients. It uses stdio transport and requires environment variables for URL, token, and instance ID for authentication and configuration.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/betterdb-inc-monitor",
+      "official_url": "https://github.com/BetterDB-inc/monitor",
+      "github_url": "github.com/betterdb-inc/monitor",
+      "stars": 2013,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:32005",
+      "slug": "thetahealth-mirobody",
+      "name": "Mirobody",
+      "category": "local",
+      "summary": "Lab results to LOINC codes and UCUM units, symptoms and diagnoses to ICPC-3. Offline, no API key.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/thetahealth-mirobody",
+      "official_url": "https://github.com/thetahealth/mirobody",
+      "github_url": "github.com/thetahealth/mirobody",
+      "stars": 2011,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:5344",
+      "slug": "proxysoul-empryo",
+      "name": "com.empryo/docs",
+      "category": "remote",
+      "summary": "Empryo provides AI-powered code intelligence and editing tools. It uses streamable HTTP transport and remote hosting, offering features like code mapping, language server installation, and automated testing integration. Target developers needing advanced code understanding and manipulation capabilities.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/proxysoul-empryo",
+      "official_url": "https://github.com/proxysoul/empryo",
+      "github_url": "github.com/proxysoul/empryo",
+      "stars": 1691,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "BUSL-1.1"
+      }
+    },
+    {
+      "tool_id": "mcp:1472",
+      "slug": "brave-brave-search-mcp-server",
+      "name": "ai.smithery/brave",
+      "category": "remote",
+      "summary": "This MCP server integrates the Brave Search API offering capabilities including web, local business, image, video, news searches, and LLM context. It uses streamable-http transport and requires an Authorization token from Smithery for authentication. The server supports both STDIO and HTTP transports, with STDIO as...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/brave-brave-search-mcp-server",
+      "official_url": "https://github.com/brave/brave-search-mcp-server",
+      "github_url": "github.com/brave/brave-search-mcp-server",
+      "stars": 1648,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:11053",
+      "slug": "kuratlielia-arc-library",
+      "name": "Arc UI",
+      "category": "remote",
+      "summary": "The Kuratlielia Arc UI library provides React components and blocks with integrated motion effects. It includes a variety of UI elements suitable for web development. Targeted at technical users building modern web interfaces.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/kuratlielia-arc-library",
+      "official_url": "https://github.com/kuratlielia/arc-library",
+      "github_url": "github.com/kuratlielia/arc-library",
+      "stars": 1571,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:7226",
+      "slug": "com-microsoft-nuget",
+      "name": "com.microsoft/nuget",
+      "category": "local",
+      "summary": "NuGet MCP server facilitates package management for .NET projects. Provides stdio transport for server operations. Targeted at .NET developers needing efficient package handling.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/com-microsoft-nuget",
+      "official_url": "https://github.com/NuGet/Home",
+      "github_url": "https://github.com/NuGet/Home",
+      "stars": 1555,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:7227",
+      "slug": "nuget-home",
+      "name": "com.microsoft/nuget",
+      "category": "local",
+      "summary": "The NuGet Home MCP server is designed for managing NuGet packages. It uses stdio transport and is deployed locally. The server provides a central point for learning about NuGet, its packages, and its development. It is intended for developers working with .NET and NuGet packages.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/nuget-home",
+      "official_url": "https://github.com/NuGet/Home",
+      "github_url": "github.com/nuget/home",
+      "stars": 1555,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:11077",
+      "slug": "mbailey-voicemode",
+      "name": "dev.voicemode/voicemode",
+      "category": "local",
+      "summary": "VoiceMode enables natural voice conversations with AI assistants using speech-to-text and text-to-speech technologies. It integrates with MCP for AI agent interactions and supports both local and cloud-based services. The system is designed for developers building AI assistant features.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/mbailey-voicemode",
+      "official_url": "https://github.com/mbailey/voicemode",
+      "github_url": "github.com/mbailey/voicemode",
+      "stars": 1529,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:14301",
+      "slug": "enterpilot-gomodel",
+      "name": "GoModel",
+      "category": "local",
+      "summary": "GoModel is a self-hosted gateway that aggregates upstream MCP servers via HTTP. It uses stdio transport and requires environment variables like GOMODEL_MASTER_KEY for authentication and MCP_SERVERS for server configuration. Target developers include those needing efficient AI gateway solutions with caching and intel...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/enterpilot-gomodel",
+      "official_url": "https://github.com/ENTERPILOT/GoModel",
+      "github_url": "github.com/enterpilot/gomodel",
+      "stars": 1482,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:12009",
+      "slug": "bex-co-beancount-io",
+      "name": "Beancount.io",
+      "category": "remote",
+      "summary": "Beancount.io provides a hosted service for managing financial ledgers in the open Beancount plain-text format. It offers capabilities for querying, editing, and reconciling ledgers using BQL, generating reports, and importing bank data. The service supports AI agent interactions through the Model Context Protocol wi...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/bex-co-beancount-io",
+      "official_url": "https://github.com/bex-co/beancount-io",
+      "github_url": "github.com/bex-co/beancount-io",
+      "stars": 1437,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:10596",
+      "slug": "anypost-emailmd",
+      "name": "emailmd",
+      "category": "remote",
+      "summary": "emailmd renders markdown into responsive, email-safe HTML compatible with major clients. It supports chart rendering from markdown lists and provides a CLI option. The tool uses streamable-http protocol for transport and is hosted remotely. Technical users can integrate it via npm package or REST API endpoints. It r...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/anypost-emailmd",
+      "official_url": "https://github.com/anypost/emailmd",
+      "github_url": "github.com/anypost/emailmd",
+      "stars": 1402,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:7228",
+      "slug": "microsoft-powerbi-modeling-mcp",
+      "name": "Power BI Authoring MCP Server (Local)",
+      "category": "local",
+      "summary": "The Power BI Authoring MCP Server implements the MCP specification for creating a connection between AI agents and Power BI semantic models. It enables developers and AI applications to interact with Power BI models locally, facilitating natural language-based semantic model creation and modification through a local...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/microsoft-powerbi-modeling-mcp",
+      "official_url": "https://github.com/microsoft/powerbi-modeling-mcp.git",
+      "github_url": "github.com/microsoft/powerbi-modeling-mcp",
+      "stars": 1338,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15329",
+      "slug": "intuition-lab-personal-model",
+      "name": "Persome",
+      "category": "local",
+      "summary": "Local-first personal memory and model server for trusted MCP agents on macOS. It captures focused activity on a Mac to provide context for AI tools, supporting private and inspectable long-term memory.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/intuition-lab-personal-model",
+      "official_url": "https://github.com/Intuition-Lab/personal-model",
+      "github_url": "github.com/intuition-lab/personal-model",
+      "stars": 1336,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:3953",
+      "slug": "arcadedata-arcadedb",
+      "name": "ArcadeDB",
+      "category": "local",
+      "summary": "ArcadeDB is a multi-model database supporting SQL, Cypher, Gremlin, and GraphQL with a built-in MCP server. It uses stdio transport and is designed for extreme performance on common hardware. Target technical users include developers needing high-performance, multi-model databases for various applications.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/arcadedata-arcadedb",
+      "official_url": "https://github.com/ArcadeData/arcadedb",
+      "github_url": "github.com/arcadedata/arcadedb",
+      "stars": 1313,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:13957",
+      "slug": "continuum-ai-corp-orcareplay",
+      "name": "io.github.Continuum-AI-Corp/orcareplay",
+      "category": "local",
+      "summary": "OrcaReplay provides a local stdio interface for reading, replaying, and forking recorded coding-agent runs. It operates without requiring specific environment variables.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/continuum-ai-corp-orcareplay",
+      "official_url": "https://github.com/Continuum-AI-Corp/OrcaReplay",
+      "github_url": "github.com/continuum-ai-corp/orcareplay",
+      "stars": 1291,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:3324",
+      "slug": "firecmsco-firecms",
+      "name": "FireCMS Cloud",
+      "category": "remote",
+      "summary": "FireCMS Cloud provides a fully managed SaaS solution for managing Firebase and Firestore data through an AI agent interface. It offers auto-generated CRUD interfaces, forms, and data management tools. Aimed at developers building headless CMS or back-office applications.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/firecmsco-firecms",
+      "official_url": "https://github.com/firecmsco/firecms",
+      "github_url": "github.com/firecmsco/firecms",
+      "stars": 1286,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "BUSL-1.1"
+      }
+    },
+    {
+      "tool_id": "mcp:4035",
+      "slug": "atlassian-atlassian-mcp-server",
+      "name": "Atlassian Rovo MCP Server",
+      "category": "remote",
+      "summary": "Atlassian MCP Server is a cloud-hosted bridge enabling secure, real-time access to Atlassian Jira, Confluence, Loom, and other Atlassian platform data for compatible external tools. It uses streamable-http transport and supports OAuth 2.1 and API tokens for authentication. The server is designed for technical users...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/atlassian-atlassian-mcp-server",
+      "official_url": "https://github.com/atlassian/atlassian-mcp-server",
+      "github_url": "github.com/atlassian/atlassian-mcp-server",
+      "stars": 1220,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:4034",
+      "slug": "com-atlassian-atlassian-mcp-server",
+      "name": "com.atlassian/atlassian-mcp-server",
+      "category": "remote",
+      "summary": "The Atlassian MCP Server is a cloud-hosted bridge providing secure, real-time access to Atlassian platform data like Jira, Confluence, and Bitbucket for external tools. It uses OAuth 2.1 or API tokens for authentication, respecting user access controls.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/com-atlassian-atlassian-mcp-server",
+      "official_url": "https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/",
+      "github_url": "https://github.com/atlassian/atlassian-mcp-server",
+      "stars": 1220,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:1548",
+      "slug": "ref-tools-ref-tools-mcp",
+      "name": "ai.smithery/ref-tools-ref-tools-mcp",
+      "category": "remote",
+      "summary": "Delivers technical documentation for APIs, services, and libraries to AI coding tools. Optimized for agentic search with minimal token usage. Designed for AI agents requiring up-to-date documentation. Uses streamable-http transport with Authorization header for remote deployment via Smithery.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/ref-tools-ref-tools-mcp",
+      "official_url": "https://github.com/ref-tools/ref-tools-mcp",
+      "github_url": "github.com/ref-tools/ref-tools-mcp",
+      "stars": 1193,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15637",
+      "slug": "kentucky-ai-opentakeoff",
+      "name": "OpenTakeoff",
+      "category": "local",
+      "summary": "OpenTakeoff is a local stdio transport protocol tool for construction takeoff using AI agents. It loads plans, measures, counts, and exports with provenance. The tool is open source and does not upload data, with a new format scheduled for December 1, 2026.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/kentucky-ai-opentakeoff",
+      "official_url": "https://github.com/Kentucky-ai/opentakeoff",
+      "github_url": "github.com/kentucky-ai/opentakeoff",
+      "stars": 1191,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:1396",
+      "slug": "chir24-unreal-mcp",
+      "name": "io.github.ChiR24/unreal-engine-mcp",
+      "category": "local",
+      "summary": "EngineWire links MCP clients to Unreal Editor for level, Blueprint, UI, material, and VFX automation. Targets technical users developing Unreal Engine projects. Supports HTTP or stdio transport with local deployment and token-based security.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/chir24-unreal-mcp",
+      "official_url": "https://github.com/ChiR24/Unreal_mcp",
+      "github_url": "github.com/chir24/unreal_mcp",
+      "stars": 1114,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:5503",
+      "slug": "falkordb-queryweaver",
+      "name": "com.falkordb/QueryWeaver",
+      "category": "local",
+      "summary": "QueryWeaver converts natural language to SQL via graph-powered schema understanding. It targets technical users needing natural language database interaction. The tool exposes a REST API for integration and provides Docker container support for local deployment.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/falkordb-queryweaver",
+      "official_url": "https://github.com/FalkorDB/QueryWeaver",
+      "github_url": "github.com/falkordb/queryweaver",
+      "stars": 1098,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:12896",
+      "slug": "anxforever-stylekit",
+      "name": "StyleKit",
+      "category": "local",
+      "summary": "StyleKit is a stdio MCP server for AI generated webpages, offering visual styles, templates, assets, tokens, recipes, and lint checks. It supports MCP, Agent Skill, and npm CLI for developers working with AI systems.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/anxforever-stylekit",
+      "official_url": "https://github.com/AnxForever/stylekit",
+      "github_url": "github.com/anxforever/stylekit",
+      "stars": 1037,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15964",
+      "slug": "getsentry-sentry-mcp",
+      "name": "Sentry Official MCP Server",
+      "category": "local",
+      "summary": "Agentic tooling for Sentry Maintained by Sentry (getsentry/sentry-mcp), providing standardized Model Context Protocol (MCP) tool integration for AI coding agents, IDEs, and production LLM workflows.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/getsentry-sentry-mcp",
+      "official_url": "https://mcp.sentry.dev",
+      "github_url": "github.com/getsentry/toolkit",
+      "stars": 1006,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "tool_id": "mcp:12535",
+      "slug": "avids2-memorix",
+      "name": "Memorix",
+      "category": "local",
+      "summary": "Memorix is a local-first shared memory layer for AI coding agents. It provides a searchable project memory that survives across different tools and sessions, compatible with various agents including Claude Code, Codex, and Cursor. The project leverages the MCP Registry and offers standard npm installation via the 'n...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/avids2-memorix",
+      "official_url": "https://github.com/AVIDS2/memorix",
+      "github_url": "github.com/avids2/memorix",
+      "stars": 1002,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:13890",
+      "slug": "clickhouse-mcp-clickhouse",
+      "name": "ClickHouse",
+      "category": "local",
+      "summary": "The ClickHouse MCP server enables querying and exploring ClickHouse clusters via the MCP protocol. It supports both stdio and streamable-http transports, with configuration through environment variables for authentication and connection settings. Designed for developers working with ClickHouse data, it handles moder...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/clickhouse-mcp-clickhouse",
+      "official_url": "https://github.com/ClickHouse/mcp-clickhouse",
+      "github_url": "github.com/clickhouse/mcp-clickhouse",
+      "stars": 935,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15158",
+      "slug": "helpcode-ai-anythingmcp",
+      "name": "io.github.HelpCode-ai/anythingmcp",
+      "category": "local",
+      "summary": "AnythingMCP is an open-source, self-hosted MCP gateway connecting AI models to company software and documents. It provides 189 connectors and supports REST/SOAP/GraphQL/SQL tools for Claude & ChatGPT. The architecture enables role-based access to a knowledge graph and AI skills shared across clients.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/helpcode-ai-anythingmcp",
+      "official_url": "https://github.com/HelpCode-ai/anythingmcp",
+      "github_url": "github.com/helpcode-ai/anythingmcp",
+      "stars": 889,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "tool_id": "mcp:13315",
+      "slug": "buoy-gg-buoy",
+      "name": "io.github.Buoy-gg/mcp",
+      "category": "local",
+      "summary": "Buoy provides developer tools that integrate into React Native or Flutter apps via stdio transport. It enables AI agents to interact with and control app behavior using Buoy's devtools interface.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/buoy-gg-buoy",
+      "official_url": "https://github.com/Buoy-gg/buoy",
+      "github_url": "github.com/buoy-gg/buoy",
+      "stars": 697,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Proprietary-Custom"
+      }
+    },
+    {
+      "tool_id": "mcp:7441",
+      "slug": "neondatabase-mcp-server-neon",
+      "name": "Neon",
+      "category": "remote",
+      "summary": "The Neon MCP server is an open-source tool that enables natural language interaction with Neon's Lakebase Postgres databases. It implements the Model Context Protocol (MCP) to translate natural language requests into API calls for managing projects, branches, queries, and database migrations. Targeted at technical u...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/neondatabase-mcp-server-neon",
+      "official_url": "https://github.com/neondatabase/mcp-server-neon",
+      "github_url": "github.com/neondatabase/mcp-server-neon",
+      "stars": 675,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:12383",
+      "slug": "8beeeaaat-touchdesigner-mcp",
+      "name": "io.github.8beeeaaat/touchdesigner-mcp-server",
+      "category": "local",
+      "summary": "An implementation of an MCP server for TouchDesigner enabling AI agents to control and operate TouchDesigner projects. It uses standard input/output (stdio) transport. The server allows AI agents to create, modify, and delete nodes, query node properties and project structure, and programmatically control TouchDesig...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/8beeeaaat-touchdesigner-mcp",
+      "official_url": "https://github.com/8beeeaaat/touchdesigner-mcp.git",
+      "github_url": "github.com/8beeeaaat/touchdesigner-mcp",
+      "stars": 659,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:1502",
+      "slug": "hustcc-mcp-mermaid",
+      "name": "ai.smithery/hustcc-mcp-mermaid",
+      "category": "remote",
+      "summary": "This tool dynamically generates Mermaid diagrams and charts with AI assistance. It supports customization of styles and export formats. Targeted at technical users needing automated diagram creation.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/hustcc-mcp-mermaid",
+      "official_url": "https://github.com/hustcc/mcp-mermaid",
+      "github_url": "github.com/hustcc/mcp-mermaid",
+      "stars": 657,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:5004",
+      "slug": "com-decionis-commerce-gate",
+      "name": "Decionis CommerceGate MCP",
+      "category": "local",
+      "summary": "Decionis CommerceGate MCP provides commerce preflights, D365 authorization, signed evidence, and reports via local stdio transport. It targets developers needing ERP integration and security features with configurable environment variables.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/com-decionis-commerce-gate",
+      "official_url": "https://commerce.decionis.com",
+      "github_url": "https://github.com/decionis/agent-safe-pipeline",
+      "stars": 650,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:5005",
+      "slug": "decionis-agent-safe-pipeline",
+      "name": "com.decionis/mcp",
+      "category": "remote",
+      "summary": "AgentSafe authorizes autonomous actions of AI agents, workflows, and pipelines. It intercepts HTTP requests before execution, ensuring compliance with predefined policies. Targeted at technical users developing or deploying AI systems requiring controlled execution environments.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/decionis-agent-safe-pipeline",
+      "official_url": "https://github.com/decionis/agent-safe-pipeline",
+      "github_url": "github.com/decionis/agent-safe-pipeline",
+      "stars": 650,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:134",
+      "slug": "ankimcp-anki-mcp-server",
+      "name": "Anki MCP Server",
+      "category": "local",
+      "summary": "Anki MCP server facilitates integration of Anki flashcards with AI assistants using stdio transport. It enables adaptive review, notes, media, and deck management through the Model Context Protocol for compatible clients.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/ankimcp-anki-mcp-server",
+      "official_url": "https://github.com/ankimcp/anki-mcp-server",
+      "github_url": "github.com/ankimcp/anki-mcp-server",
+      "stars": 619,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15685",
+      "slug": "knifelemon-droidline",
+      "name": "Droidline",
+      "category": "local",
+      "summary": "Droidline enables AI agents to interact with real Android phones over Wi-Fi without ADB or root. It supports stdio transport and provides MCP tools for automation tasks and testing applications on physical devices.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/knifelemon-droidline",
+      "official_url": "https://github.com/KnifeLemon/Droidline",
+      "github_url": "github.com/knifelemon/droidline",
+      "stars": 588,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15271",
+      "slug": "ikalus1988-misakanet",
+      "name": "io.github.Ikalus1988/misakanet",
+      "category": "local",
+      "summary": "MisakaNet is a local stdio server providing a failure memory layer for coding agents. It stores evidence-rated failure lessons in Markdown files, allowing agents to retrieve solutions efficiently. The server supports multiple interfaces including MCP, WebMCP, and `llms.txt`.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/ikalus1988-misakanet",
+      "official_url": "https://github.com/Ikalus1988/MisakaNet",
+      "github_url": "github.com/ikalus1988/misakanet",
+      "stars": 569,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:9029",
+      "slug": "spytrend-spytrend-mcp",
+      "name": "Spytrend",
+      "category": "remote",
+      "summary": "Spytrend MCP server provides access to Meta and TikTok advertising data. It supports streamable-http transport and requires OAuth authentication via browser sign-in. The server is hosted remotely and offers analytics and advertising insights.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/spytrend-spytrend-mcp",
+      "official_url": "https://github.com/Spytrend/spytrend-mcp",
+      "github_url": "github.com/spytrend/spytrend-mcp",
+      "stars": 548,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:14063",
+      "slug": "dmontgomery40-bambu-printer-mcp",
+      "name": "Bambu Printer MCP",
+      "category": "local",
+      "summary": "Bambu Printer MCP provides tools to control Bambu Lab printers over a local network. It supports slicing, AMS filament management, and Blender integration. The tool uses stdio for transport and operates locally.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/dmontgomery40-bambu-printer-mcp",
+      "official_url": "https://github.com/DMontgomery40/bambu-printer-mcp",
+      "github_url": "github.com/dmontgomery40/bambu-printer-mcp",
+      "stars": 523,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "GPL-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:1487",
+      "slug": "docfork-docfork-mcp",
+      "name": "com.docfork/docfork-mcp",
+      "category": "remote",
+      "summary": "Docfork provides up-to-date documentation for AI agents. It uses streamable-http transport and requires an Authorization token. The server integrates with Smithery and supports multiple AI agents. It offers search_docs and fetch_doc capabilities for documentation retrieval.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/docfork-docfork-mcp",
+      "official_url": "https://github.com/docfork/docfork-mcp",
+      "github_url": "github.com/docfork/docfork-mcp",
+      "stars": 483,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:5115",
+      "slug": "docfork-docfork",
+      "name": "com.docfork/docfork-mcp",
+      "category": "remote",
+      "summary": "Docfork provides an API for serving up-to-date documentation for AI coding agents. It uses streamable-http transport and is designed for remote deployment. The tool integrates with AI agents to provide current API documentation, reducing hallucinations and context bloat. It requires setup in the user's IDE and uses...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/docfork-docfork",
+      "official_url": "https://github.com/docfork/docfork",
+      "github_url": "github.com/docfork/docfork",
+      "stars": 483,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:10225",
+      "slug": "zapier-zapier-mcp",
+      "name": "Zapier",
+      "category": "remote",
+      "summary": "Zapier MCP is a remote hosted service providing AI clients with access to 9,000+ apps and 40,000+ actions through a governed interface. It uses a streamable-http protocol and offers capabilities for sending messages, pulling data, and triggering workflows. The service is designed for technical users integrating AI w...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/zapier-zapier-mcp",
+      "official_url": "https://github.com/zapier/zapier-mcp",
+      "github_url": "github.com/zapier/zapier-mcp",
+      "stars": 475,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:14923",
+      "slug": "funplayai-funplay-cocos-mcp",
+      "name": "Funplay Cocos MCP",
+      "category": "local",
+      "summary": "Funplay MCP for Cocos is an MIT-licensed Cocos Creator extension embedding an HTTP MCP server. It enables AI assistants to inspect and operate running Cocos projects through a local stdio transport protocol.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/funplayai-funplay-cocos-mcp",
+      "official_url": "https://github.com/FunplayAI/funplay-cocos-mcp",
+      "github_url": "github.com/funplayai/funplay-cocos-mcp",
+      "stars": 474,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:5940",
+      "slug": "gitkraken-gk-cli",
+      "name": "com.gitkraken/gk-cli",
+      "category": "local",
+      "summary": "GitKraken CLI provides command-line access to GitKraken's core functionality including work item management across GitHub, GitLab, and Bitbucket. It exposes an MCP server for AI integration, supporting stdio protocol. Targeted at developers seeking local repository management and AI-enhanced workflows.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/gitkraken-gk-cli",
+      "official_url": "https://github.com/gitkraken/gk-cli",
+      "github_url": "github.com/gitkraken/gk-cli",
+      "stars": 474,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": ""
+      }
+    },
+    {
+      "tool_id": "mcp:14165",
+      "slug": "dehor-labs-mcp-fiscal-brasil",
+      "name": "MCP Fiscal Brasil",
+      "category": "local",
+      "summary": "MCP Fiscal Brasil provides tools for Brazilian fiscal activities including CNPJ, NF-e, IBS/CBS, ICMS, and Simples Nacional. It uses stdio transport and does not require API keys or configuration for native support of NF-e, NFS-e, SPED, eSocial, and Reforma Tributária 2026.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/dehor-labs-mcp-fiscal-brasil",
+      "official_url": "https://github.com/DeHor-Labs/mcp-fiscal-brasil",
+      "github_url": "github.com/dehor-labs/mcp-fiscal-brasil",
+      "stars": 471,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:10597",
+      "slug": "andrewdryga-emisar",
+      "name": "emisar",
+      "category": "remote",
+      "summary": "emisar allows AI agents to perform server operations without SSH access. It enforces policies on actions agents can take, requiring approvals for risky changes. The system uses streamable-http protocol and is hosted remotely. It targets technical users managing infrastructure access and security through AI agents. I...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/andrewdryga-emisar",
+      "official_url": "https://github.com/andrewdryga/emisar",
+      "github_url": "github.com/andrewdryga/emisar",
+      "stars": 471,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "BUSL-1.1"
+      }
+    },
+    {
+      "tool_id": "mcp:11",
+      "slug": "keyline-icons-keyline-icons",
+      "name": "Keyline Icons",
+      "category": "local",
+      "summary": "Keyline Icons provides a collection of 2,169 icons drawn on a 24×24 grid in four styles. The library supports stroke, two-tone, duotone, and fill styles. It is designed for use in web applications and supports React integration. The tool operates via standard input/output (stdio) and is intended for local deployment...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/keyline-icons-keyline-icons",
+      "official_url": "https://github.com/keyline-icons/keyline-icons",
+      "github_url": "github.com/keyline-icons/keyline-icons",
+      "stars": 462,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:13102",
+      "slug": "beever-ai-beever-atlas",
+      "name": "io.github.Beever-AI/beever-atlas",
+      "category": "local",
+      "summary": "Beever Atlas is an open-source LLM knowledge base that converts team chat into a typed knowledge graph and auto-generated wiki. It supports Slack, Discord, Teams, and Mattermost, extracting facts and generating topic pages with citations for natural language queries. The system uses stdio transport and integrates wi...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/beever-ai-beever-atlas",
+      "official_url": "https://github.com/Beever-AI/beever-atlas",
+      "github_url": "github.com/beever-ai/beever-atlas",
+      "stars": 455,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:13834",
+      "slug": "chanmeng666-archlang",
+      "name": "io.github.ChanMeng666/archlang-mcp",
+      "category": "local",
+      "summary": "The archlang-mcp is an MCP server supporting ArchLang, an open-source DSL for floor plan design. It compiles ArchLang source files to SVG/DXF/PDF formats, performing linting and validation. The stdio transport allows agents to interact with the server for design creation, analysis, and modification.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/chanmeng666-archlang",
+      "official_url": "https://github.com/chanmeng666/archlang",
+      "github_url": "github.com/chanmeng666/archlang",
+      "stars": 455,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:7308",
+      "slug": "mondaycom-mcp",
+      "name": "com.monday/monday.com",
+      "category": "remote",
+      "summary": "The monday.com MCP server enables AI agents to operate within workflows. It provides secure access to structured data and tools for taking action. Targeted at AI developers integrating with monday.com's work OS platform.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/mondaycom-mcp",
+      "official_url": "https://github.com/mondaycom/mcp",
+      "github_url": "github.com/mondaycom/mcp",
+      "stars": 444,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:10528",
+      "slug": "mrmps-classifier-dev",
+      "name": "classifier.dev docs",
+      "category": "remote",
+      "summary": "The classifier.dev tool provides text classification functionality through a streamable HTTP transport. It includes command-line interface support and leverages a cloudflare worker for processing requests without a database or framework. The architecture supports type-safe input handling and analytics features.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/mrmps-classifier-dev",
+      "official_url": "https://github.com/mrmps/classifier-dev",
+      "github_url": "github.com/mrmps/classifier-dev",
+      "stars": 443,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:15918",
+      "slug": "lyellr88-marm-systems",
+      "name": "io.github.Lyellr88/marm-mcp-server",
+      "category": "local",
+      "summary": "The marm-mcp-server is a universal MCP server providing advanced AI memory capabilities and semantic search. It supports Python 3.10+ and FastAPI 0.115.4 for local stdio deployment.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/lyellr88-marm-systems",
+      "official_url": "https://github.com/Lyellr88/MARM-Systems",
+      "github_url": "github.com/lyellr88/marm-systems",
+      "stars": 441,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15919",
+      "slug": "lyellr88-marm-memory",
+      "name": "io.github.Lyellr88/marm-mcp-server",
+      "category": "local",
+      "summary": "Marm-mcp-server is a Universal MCP Server with advanced AI memory capabilities and semantic search. It exposes MCP tools/resources and uses stdio transport protocol. Targeted at developers working with AI agents and memory management.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/lyellr88-marm-memory",
+      "official_url": "https://github.com/Lyellr88/marm-memory",
+      "github_url": "github.com/lyellr88/marm-memory",
+      "stars": 441,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:15166",
+      "slug": "higangssh-homebutler",
+      "name": "io.github.Higangssh/homebutler",
+      "category": "local",
+      "summary": "HomeButler is a Go binary designed to monitor and report changes on a server since the last check. It is targeted at technical users managing home labs or server environments, providing concise summaries of current health, warnings, and notable changes. The tool uses stdio transport and operates locally.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/higangssh-homebutler",
+      "official_url": "https://github.com/Higangssh/homebutler",
+      "github_url": "github.com/higangssh/homebutler",
+      "stars": 434,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:379",
+      "slug": "cotal-ai-cotal",
+      "name": "COTAL actions (cotal.ai)",
+      "category": "remote",
+      "summary": "Cotal provides a platform for managing and orchestrating AI agents across applications and machines. It enables agents to communicate, delegate tasks, and interact with services. The system supports various deployment topologies and is designed for technical users involved in AI agent integration and workflow manage...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/cotal-ai-cotal",
+      "official_url": "https://github.com/Cotal-AI/Cotal",
+      "github_url": "github.com/cotal-ai/cotal",
+      "stars": 433,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:3516",
+      "slug": "leandrodaf-3d-new-era-ai",
+      "name": "3D New Era AI",
+      "category": "remote",
+      "summary": "3D New Era AI is an open-source tool for home design, floor planning, and interior design. It allows AI models to collaborate with users in real-time for designing homes, including features like floor plans, furniture placement, joinery, lighting, and photo rendering. Aimed at technical users involved in AI-driven d...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/leandrodaf-3d-new-era-ai",
+      "official_url": "https://github.com/leandrodaf/3d-new-era-ai",
+      "github_url": "github.com/leandrodaf/3d-new-era-ai",
+      "stars": 421,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:14787",
+      "slug": "extelligence-ai-bagel",
+      "name": "Bagel",
+      "category": "local",
+      "summary": "Bagel provides plain-English analysis of robotics, drone, and IoT data with intelligent edge data reduction. It uses DuckDB SQL for calculations, displaying the query for auditability. The system supports local deployment and integration with MCP servers for LLM interaction. It reduces data volume at the edge by des...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/extelligence-ai-bagel",
+      "official_url": "https://github.com/Extelligence-ai/bagel",
+      "github_url": "github.com/extelligence-ai/bagel",
+      "stars": 415,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "tool_id": "mcp:12791",
+      "slug": "amrdab-clawdcursor",
+      "name": "io.github.AmrDab/clawdcursor",
+      "category": "local",
+      "summary": "Clawd Cursor provides cross-OS desktop control for AI agents through stdio transport. It offers tools like accessibility, system, and window interaction, enabling AI to manage GUI elements without direct API access. The architecture supports screen interaction via accessibility trees, text recognition, and screensho...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/amrdab-clawdcursor",
+      "official_url": "https://github.com/AmrDab/clawdcursor",
+      "github_url": "github.com/amrdab/clawdcursor",
+      "stars": 412,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:12176",
+      "slug": "aantthony-equation-io",
+      "name": "Equation.io",
+      "category": "remote",
+      "summary": "Equation.io is a graphing tool that creates interactive 2D and 3D visualizations from mathematical equations. It features a built-in Computer Algebra System (CAS) and supports sharing via URLs. The service is designed for educators, students, and engineers needing to visualize mathematical concepts and functions int...",
+      "g7j_url": "https://www.g7j.com/mcp-servers/aantthony-equation-io",
+      "official_url": "https://github.com/aantthony/equation.io",
+      "github_url": "github.com/aantthony/equation.io",
+      "stars": 410,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    },
+    {
+      "tool_id": "mcp:12921",
+      "slug": "arenukvern-mcp-flutter",
+      "name": "Flutter MCP Toolkit",
+      "category": "local",
+      "summary": "The Flutter MCP Toolkit provides semantic snapshots and search capabilities for Flutter apps. It allows AI assistants to interact with running Flutter applications using standard input/output transport.",
+      "g7j_url": "https://www.g7j.com/mcp-servers/arenukvern-mcp-flutter",
+      "official_url": "https://github.com/Arenukvern/mcp_flutter",
+      "github_url": "github.com/arenukvern/mcp_flutter",
+      "stars": 402,
+      "is_open_source": true,
+      "is_mcp": true,
+      "pricing": {
+        "license": "MIT"
+      }
+    }
+  ]
+}

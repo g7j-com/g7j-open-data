@@ -1,0 +1,3207 @@
+{
+  "source": "https://www.g7j.com",
+  "bundle_hash": "3159944e1a91d0b5",
+  "count": 200,
+  "items": [
+    {
+      "tool_id": "cloud:161",
+      "slug": "asquaredstudio-web-design-graphic-design-middletown-usa",
+      "name": "(a)squaredstudio Web Design & Graphic Design",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/asquaredstudio-web-design-graphic-design-middletown-usa",
+      "official_url": "https://asquaredstudio.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:193",
+      "slug": "1blu-berlin-germany",
+      "name": "1blu",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/1blu-berlin-germany",
+      "official_url": "https://1blu.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:69",
+      "slug": "20i-mansfield-uk",
+      "name": "20i",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/20i-mansfield-uk",
+      "official_url": "https://www.20i.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:132",
+      "slug": "23media-munster-germany",
+      "name": "23media",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/23media-munster-germany",
+      "official_url": "https://23m.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://23m.com/en"
+      }
+    },
+    {
+      "tool_id": "cloud:51",
+      "slug": "34spcom-manchester-uk",
+      "name": "34SP.com",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/34spcom-manchester-uk",
+      "official_url": "https://www.34sp.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.34sp.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:136",
+      "slug": "all-inkl-com-friedersdorf-germany",
+      "name": "ALL-INKL.COM",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/all-inkl-com-friedersdorf-germany",
+      "official_url": "https://all-inkl.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:95",
+      "slug": "adacor-offenbach-am-main-germany",
+      "name": "Adacor",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/adacor-offenbach-am-main-germany",
+      "official_url": "https://adacor.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:94",
+      "slug": "afrihost-johannesburg-south-africa",
+      "name": "Afrihost",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/afrihost-johannesburg-south-africa",
+      "official_url": "https://www.afrihost.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:88",
+      "slug": "alastyr-izmir-turkey",
+      "name": "Alastyr",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/alastyr-izmir-turkey",
+      "official_url": "https://alastyr.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:42",
+      "slug": "alfa-hosting-halle-saale-germany",
+      "name": "Alfa Hosting",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/alfa-hosting-halle-saale-germany",
+      "official_url": "https://alfahosting.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:2",
+      "slug": "aws",
+      "name": "Amazon Web Services",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/aws",
+      "official_url": "https://aws.amazon.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/index.json"
+      }
+    },
+    {
+      "tool_id": "cloud:195",
+      "slug": "anexia-klagenfurt-am-w-rthersee-austria",
+      "name": "Anexia",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/anexia-klagenfurt-am-w-rthersee-austria",
+      "official_url": "https://anexia.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:92",
+      "slug": "antagonist-alkmaar-netherlands",
+      "name": "Antagonist",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/antagonist-alkmaar-netherlands",
+      "official_url": "https://www.antagonist.nl",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:187",
+      "slug": "armor-richardson-usa",
+      "name": "Armor",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/armor-richardson-usa",
+      "official_url": "https://armor.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.armor.com/solutions/pricing"
+      }
+    },
+    {
+      "tool_id": "cloud:76",
+      "slug": "asushost-thika-kenya",
+      "name": "Asushost",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/asushost-thika-kenya",
+      "official_url": "https://asushost.co.ke",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://asushost.co.ke/"
+      }
+    },
+    {
+      "tool_id": "cloud:52",
+      "slug": "bigrock-mumbai-india",
+      "name": "BigRock",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/bigrock-mumbai-india",
+      "official_url": "https://www.bigrock.in",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:60",
+      "slug": "bigscoots-chicago-usa",
+      "name": "BigScoots",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/bigscoots-chicago-usa",
+      "official_url": "https://www.bigscoots.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.bigscoots.com/wordpress-pricing/"
+      }
+    },
+    {
+      "tool_id": "cloud:197",
+      "slug": "bisecthosting",
+      "name": "BisectHosting",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/bisecthosting",
+      "official_url": "https://bisecthosting.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:31",
+      "slug": "bluehost",
+      "name": "Bluehost",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/bluehost",
+      "official_url": "https://www.bluehost.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:170",
+      "slug": "cafe24-seoul-south-korea",
+      "name": "Cafe24",
+      "category": "colocation_datacenter",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/cafe24-seoul-south-korea",
+      "official_url": "https://www.cafe24.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:97",
+      "slug": "cantech-bhavnagar-india",
+      "name": "Cantech",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/cantech-bhavnagar-india",
+      "official_url": "https://cantech.in",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.cantech.in/"
+      }
+    },
+    {
+      "tool_id": "cloud:99",
+      "slug": "checkdomain-l-beck-germany",
+      "name": "CheckDomain",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/checkdomain-l-beck-germany",
+      "official_url": "https://checkdomain.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:21",
+      "slug": "chemicloud-middletown-usa",
+      "name": "ChemiCloud",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/chemicloud-middletown-usa",
+      "official_url": "https://chemicloud.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://chemicloud.com/pricing"
+      }
+    },
+    {
+      "tool_id": "cloud:131",
+      "slug": "cloud-next-derby-uk",
+      "name": "Cloud Next",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/cloud-next-derby-uk",
+      "official_url": "https://www.cloudnext.uk/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.cloudnext.uk/vps/"
+      }
+    },
+    {
+      "tool_id": "cloud:33",
+      "slug": "cloudmonsters",
+      "name": "CloudMonsters",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/cloudmonsters",
+      "official_url": "https://cloudmonsters.nl",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:77",
+      "slug": "cloudways",
+      "name": "Cloudways",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/cloudways",
+      "official_url": "https://cloudways.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:150",
+      "slug": "conova-salzburg-austria",
+      "name": "Conova",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/conova-salzburg-austria",
+      "official_url": "https://conova.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:9",
+      "slug": "coreweave",
+      "name": "CoreWeave",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/coreweave",
+      "official_url": "https://www.coreweave.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://docs.coreweave.com/coreweave-kubernetes/node-types"
+      }
+    },
+    {
+      "tool_id": "cloud:133",
+      "slug": "dein-server-host-heusweiler-germany",
+      "name": "Dein Server Host",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/dein-server-host-heusweiler-germany",
+      "official_url": "https://deinserverhost.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:105",
+      "slug": "dewaweb-jakarta-indonesia",
+      "name": "Dewaweb",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/dewaweb-jakarta-indonesia",
+      "official_url": "https://www.dewaweb.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:5",
+      "slug": "digitalocean",
+      "name": "DigitalOcean",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/digitalocean",
+      "official_url": "https://www.digitalocean.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.digitalocean.com/pricing/droplets"
+      }
+    },
+    {
+      "tool_id": "cloud:53",
+      "slug": "domain-technik-stra-walchen-austria",
+      "name": "Domain Technik",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/domain-technik-stra-walchen-austria",
+      "official_url": "https://domaintechnik.at",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:178",
+      "slug": "donweb-rosario-argentina",
+      "name": "DonWeb",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/donweb-rosario-argentina",
+      "official_url": "https://donweb.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:74",
+      "slug": "dreamhost",
+      "name": "DreamHost",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/dreamhost",
+      "official_url": "https://www.dreamhost.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.dreamhost.com/pricing/"
+      }
+    },
+    {
+      "tool_id": "cloud:107",
+      "slug": "easywp-phoenix-usa",
+      "name": "EasyWP",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/easywp-phoenix-usa",
+      "official_url": "https://www.easywp.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:43",
+      "slug": "edis-at-graz-austria",
+      "name": "Edis.at",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/edis-at-graz-austria",
+      "official_url": "https://edis.at",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.edisglobal.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:49",
+      "slug": "estugo-de-greifswald-germany",
+      "name": "Estugo.de",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/estugo-de-greifswald-germany",
+      "official_url": "https://estugo.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:37",
+      "slug": "eurodns-luxembourg",
+      "name": "EuroDNS",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/eurodns-luxembourg",
+      "official_url": "https://www.eurodns.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:109",
+      "slug": "falix-usa",
+      "name": "Falix",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/falix-usa",
+      "official_url": "https://falixnodes.net/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://falixnodes.net/"
+      }
+    },
+    {
+      "tool_id": "cloud:15",
+      "slug": "flashcloud",
+      "name": "Flashcloud",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/flashcloud",
+      "official_url": "https://flashcloud.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://flashcloud.com/pricing"
+      }
+    },
+    {
+      "tool_id": "cloud:120",
+      "slug": "fluccs-brisbane-australia",
+      "name": "Fluccs The Australian Cloud Pty Ltd",
+      "category": "colocation_datacenter",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/fluccs-brisbane-australia",
+      "official_url": "https://fluccs.com.au",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:134",
+      "slug": "flywheel-omaha-usa",
+      "name": "Flywheel",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/flywheel-omaha-usa",
+      "official_url": "http://getflywheel.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://getflywheel.com/pricing/"
+      }
+    },
+    {
+      "tool_id": "cloud:84",
+      "slug": "funio-verdun-canada",
+      "name": "Funio",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/funio-verdun-canada",
+      "official_url": "https://funio.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://funio.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:146",
+      "slug": "gandi-paris-france",
+      "name": "Gandi",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/gandi-paris-france",
+      "official_url": "https://www.gandi.net/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.gandi.net/en-US"
+      }
+    },
+    {
+      "tool_id": "cloud:168",
+      "slug": "godaddy",
+      "name": "GoDaddy",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/godaddy",
+      "official_url": "https://www.godaddy.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:142",
+      "slug": "goneo-minden-germany",
+      "name": "Goneo",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/goneo-minden-germany",
+      "official_url": "https://goneo.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.goneo.de/"
+      }
+    },
+    {
+      "tool_id": "cloud:3",
+      "slug": "gcp",
+      "name": "Google Cloud",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/gcp",
+      "official_url": "https://cloud.google.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://cloudbilling.googleapis.com/v1/services"
+      }
+    },
+    {
+      "tool_id": "cloud:177",
+      "slug": "google-workspace-usa",
+      "name": "Google Workspace",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/google-workspace-usa",
+      "official_url": "https://workspace.google.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:17",
+      "slug": "greengeeks-wilmington-usa",
+      "name": "GreenGeeks",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/greengeeks-wilmington-usa",
+      "official_url": "https://greengeeks.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.greengeeks.com/pricing/"
+      }
+    },
+    {
+      "tool_id": "cloud:16",
+      "slug": "hipaa-vault-san-diego-usa",
+      "name": "HIPAA Vault",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hipaa-vault-san-diego-usa",
+      "official_url": "https://www.hipaavault.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:22",
+      "slug": "heroxhost-indore-india",
+      "name": "Heroxhost",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/heroxhost-indore-india",
+      "official_url": "https://heroxhost.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.heroxhost.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:4",
+      "slug": "hetzner",
+      "name": "Hetzner Cloud",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hetzner",
+      "official_url": "https://www.hetzner.com/cloud",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.hetzner.com/cloud#pricing"
+      }
+    },
+    {
+      "tool_id": "cloud:123",
+      "slug": "hoasted-amsterdam-netherlands",
+      "name": "Hoasted",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hoasted-amsterdam-netherlands",
+      "official_url": "https://hoasted.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:28",
+      "slug": "host-namaste-rajkot-india",
+      "name": "Host Namaste",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/host-namaste-rajkot-india",
+      "official_url": "https://hostnamaste.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:40",
+      "slug": "host-unlimited-gifhorn-germany",
+      "name": "Host-Unlimited",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/host-unlimited-gifhorn-germany",
+      "official_url": "https://host-unlimited.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:20",
+      "slug": "host-al-tirana-albania",
+      "name": "Host.al",
+      "category": "colocation_datacenter",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/host-al-tirana-albania",
+      "official_url": "https://host.al",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:56",
+      "slug": "hostafrica-co-za-somerset-west-south-africa",
+      "name": "HostAfrica",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hostafrica-co-za-somerset-west-south-africa",
+      "official_url": "https://hostafrica.co.za",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://hostafrica.co.za/hosting/web-hosting/"
+      }
+    },
+    {
+      "tool_id": "cloud:41",
+      "slug": "hostarmada-inc-usa",
+      "name": "HostArmada INC",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hostarmada-inc-usa",
+      "official_url": "https://hostarmada.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://hostarmada.com/pricing/"
+      }
+    },
+    {
+      "tool_id": "cloud:27",
+      "slug": "hostbible-ireland",
+      "name": "HostBible",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hostbible-ireland",
+      "official_url": "https://hostbible.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://hostbible.com/web-hosting/"
+      }
+    },
+    {
+      "tool_id": "cloud:184",
+      "slug": "hostbreak-tampa-usa",
+      "name": "HostBreak",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hostbreak-tampa-usa",
+      "official_url": "https://hostbreak.com/contact-us/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://hostbreak.com/plans/"
+      }
+    },
+    {
+      "tool_id": "cloud:47",
+      "slug": "hostgator",
+      "name": "HostGator",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hostgator",
+      "official_url": "https://www.hostgator.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:78",
+      "slug": "hostpapa-burlington-on-canada",
+      "name": "HostPapa",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hostpapa-burlington-on-canada",
+      "official_url": "https://www.hostpapa.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:108",
+      "slug": "hostek-tulsa-usa",
+      "name": "Hostek",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hostek-tulsa-usa",
+      "official_url": "https://hostek.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:111",
+      "slug": "hosterpk-islamabad-pakistan",
+      "name": "HosterPK",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hosterpk-islamabad-pakistan",
+      "official_url": "https://hosterpk.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:30",
+      "slug": "hosting-com",
+      "name": "Hosting.com",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hosting-com",
+      "official_url": "https://hosting.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://hosting.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:29",
+      "slug": "hostinger",
+      "name": "Hostinger",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hostinger",
+      "official_url": "https://hostinger.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:35",
+      "slug": "hostinkos-prishtina-albania",
+      "name": "Hostinkos",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hostinkos-prishtina-albania",
+      "official_url": "https://hostinkos.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:54",
+      "slug": "hostpoint-rapperswil-switzerland",
+      "name": "Hostpoint",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hostpoint-rapperswil-switzerland",
+      "official_url": "https://www.hostpoint.ch",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.hostpoint.ch/"
+      }
+    },
+    {
+      "tool_id": "cloud:112",
+      "slug": "hoststar-fraubrunnen-switzerland",
+      "name": "Hoststar",
+      "category": "reseller_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hoststar-fraubrunnen-switzerland",
+      "official_url": "https://hoststar.ch",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:59",
+      "slug": "hoststar-austria",
+      "name": "Hoststar Austria",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hoststar-austria",
+      "official_url": "https://hoststar.at",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:46",
+      "slug": "hostwinds-seattle-usa",
+      "name": "Hostwinds",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hostwinds-seattle-usa",
+      "official_url": "https://www.hostwinds.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:153",
+      "slug": "ionos",
+      "name": "IONOS",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/ionos",
+      "official_url": "http://www.ionos.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:156",
+      "slug": "ipax-klosterneuburg-austria",
+      "name": "IPAX",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/ipax-klosterneuburg-austria",
+      "official_url": "https://ipax.at",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:90",
+      "slug": "inmotion-hosting",
+      "name": "InMotion Hosting",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/inmotion-hosting",
+      "official_url": "https://www.inmotionhosting.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:145",
+      "slug": "infinite-networks-mawson-australia",
+      "name": "Infinite Networks",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/infinite-networks-mawson-australia",
+      "official_url": "https://www.infinite.net.au/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:57",
+      "slug": "infomaniak-geneva-switzerland",
+      "name": "Infomaniak",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/infomaniak-geneva-switzerland",
+      "official_url": "https://www.infomaniak.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:183",
+      "slug": "internetwerk-de-hirschfeld-germany",
+      "name": "InternetWerk.de",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/internetwerk-de-hirschfeld-germany",
+      "official_url": "https://internetwerk.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:159",
+      "slug": "jethost",
+      "name": "JetHost",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/jethost",
+      "official_url": "https://jethost.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:126",
+      "slug": "jweiland-net-filderstadt-near-stuttgart-germany",
+      "name": "Jweiland.net",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/jweiland-net-filderstadt-near-stuttgart-germany",
+      "official_url": "https://jweiland.net",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:140",
+      "slug": "keyweb-erfurt-germany",
+      "name": "Keyweb",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/keyweb-erfurt-germany",
+      "official_url": "https://keyweb.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:80",
+      "slug": "kinsta",
+      "name": "Kinsta",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/kinsta",
+      "official_url": "https://kinsta.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:176",
+      "slug": "knownhost-llc-birmingham-usa",
+      "name": "KnownHost LLC",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/knownhost-llc-birmingham-usa",
+      "official_url": "https://www.knownhost.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.knownhost.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:137",
+      "slug": "kyberio-hannover-germany",
+      "name": "Kyberio",
+      "category": "colocation_datacenter",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/kyberio-hannover-germany",
+      "official_url": "https://kyberio.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:8",
+      "slug": "lambda",
+      "name": "Lambda Labs",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/lambda",
+      "official_url": "https://lambdalabs.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://cloud.lambdalabs.com/api/v1/instance-types"
+      }
+    },
+    {
+      "tool_id": "cloud:110",
+      "slug": "levamo",
+      "name": "Levamo",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/levamo",
+      "official_url": "https://levamo.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://levamo.com/pricing/"
+      }
+    },
+    {
+      "tool_id": "cloud:10",
+      "slug": "linode",
+      "name": "Linode / Akamai Cloud",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/linode",
+      "official_url": "https://www.linode.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://api.linode.com/v4/linode/types"
+      }
+    },
+    {
+      "tool_id": "cloud:189",
+      "slug": "locaweb-sao-paulo-brazil",
+      "name": "Locaweb",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/locaweb-sao-paulo-brazil",
+      "official_url": "https://www.locaweb.com.br",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:119",
+      "slug": "loopia-karlstad-sweden",
+      "name": "Loopia",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/loopia-karlstad-sweden",
+      "official_url": "https://www.loopia.se",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:68",
+      "slug": "manitu-st-wendel-germany",
+      "name": "Manitu",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/manitu-st-wendel-germany",
+      "official_url": "https://manitu.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:158",
+      "slug": "max-cloud-host-bairagania-india",
+      "name": "Max Cloud Host",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/max-cloud-host-bairagania-india",
+      "official_url": "https://maxcloudhost.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:1",
+      "slug": "azure",
+      "name": "Microsoft Azure",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/azure",
+      "official_url": "https://azure.microsoft.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://prices.azure.com/api/retail/prices"
+      }
+    },
+    {
+      "tool_id": "cloud:36",
+      "slug": "milesweb-pune-india",
+      "name": "MilesWeb",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/milesweb-pune-india",
+      "official_url": "https://www.milesweb.in",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:70",
+      "slug": "mittwald-espelkamp-germany",
+      "name": "Mittwald",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/mittwald-espelkamp-germany",
+      "official_url": "https://mittwald.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:148",
+      "slug": "myloc-de-d-sseldorf-germany",
+      "name": "MyLoc.de",
+      "category": "colocation_datacenter",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/myloc-de-d-sseldorf-germany",
+      "official_url": "https://myloc.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:198",
+      "slug": "namesilo-phoenix-usa",
+      "name": "NameSilo",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/namesilo-phoenix-usa",
+      "official_url": "https://www.namesilo.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:18",
+      "slug": "namecheap",
+      "name": "Namecheap",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/namecheap",
+      "official_url": "https://www.namecheap.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:23",
+      "slug": "nazwa-pl-krak-w-poland",
+      "name": "Nazwa.pl",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/nazwa-pl-krak-w-poland",
+      "official_url": "https://nazwa.pl",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:125",
+      "slug": "netlify-san-francisco-usa",
+      "name": "Netlify",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/netlify-san-francisco-usa",
+      "official_url": "https://netlify.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.netlify.com/pricing/"
+      }
+    },
+    {
+      "tool_id": "cloud:65",
+      "slug": "neubox-mexico-city-mexico",
+      "name": "Neubox",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/neubox-mexico-city-mexico",
+      "official_url": "https://neubox.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://neubox.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:163",
+      "slug": "nmmn-hamburg-germany",
+      "name": "Nmmn",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/nmmn-hamburg-germany",
+      "official_url": "https://nmmn.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:104",
+      "slug": "nominalia-barcelona-spain",
+      "name": "Nominalia",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/nominalia-barcelona-spain",
+      "official_url": "https://nominalia.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:160",
+      "slug": "ovhcloud",
+      "name": "OVHcloud",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/ovhcloud",
+      "official_url": "https://www.ovhcloud.com/fr/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:182",
+      "slug": "onecom-copenhagen-denmark",
+      "name": "One.com",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/onecom-copenhagen-denmark",
+      "official_url": "https://www.one.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:175",
+      "slug": "onthenet-gold-coast-australia",
+      "name": "OntheNet",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/onthenet-gold-coast-australia",
+      "official_url": "https://www.onthenet.com.au/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:191",
+      "slug": "oryon-largest-singapore-web-hosting-company-singapore",
+      "name": "Oryon",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/oryon-largest-singapore-web-hosting-company-singapore",
+      "official_url": "https://www.oryon.net/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:155",
+      "slug": "pk-domain-pakistan",
+      "name": "PK Domain",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/pk-domain-pakistan",
+      "official_url": "https://pkdomain.com.pk",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://pkdomain.com.pk/"
+      }
+    },
+    {
+      "tool_id": "cloud:174",
+      "slug": "pk-domain-lahore-pakistan",
+      "name": "PK-Domain",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/pk-domain-lahore-pakistan",
+      "official_url": "https://pk-domain.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:45",
+      "slug": "packetra-helsinki-finland",
+      "name": "Packetra",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/packetra-helsinki-finland",
+      "official_url": "https://packetra.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://packetra.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:102",
+      "slug": "ploi",
+      "name": "Ploi",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/ploi",
+      "official_url": "https://ploi.io",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://ploi.io/"
+      }
+    },
+    {
+      "tool_id": "cloud:130",
+      "slug": "pressable-san-antonio-usa",
+      "name": "Pressable",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/pressable-san-antonio-usa",
+      "official_url": "https://pressable.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://pressable.com/pricing/"
+      }
+    },
+    {
+      "tool_id": "cloud:194",
+      "slug": "profi-host-hannover-germany",
+      "name": "Profi Host",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/profi-host-hannover-germany",
+      "official_url": "https://profihost.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:26",
+      "slug": "qw-hosting-karachi-pakistan",
+      "name": "QW Hosting",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/qw-hosting-karachi-pakistan",
+      "official_url": "https://qwhosting.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:100",
+      "slug": "quality-hosting-gelnhausen-germany",
+      "name": "Quality Hosting",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/quality-hosting-gelnhausen-germany",
+      "official_url": "https://qualityhosting.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:199",
+      "slug": "rsa-web-cape-town-south-africa",
+      "name": "RSA Web",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/rsa-web-cape-town-south-africa",
+      "official_url": "https://rsaweb.co.za",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:196",
+      "slug": "racknerd-llc-los-angeles-usa",
+      "name": "RackNerd LLC",
+      "category": "colocation_datacenter",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/racknerd-llc-los-angeles-usa",
+      "official_url": "https://www.racknerd.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:127",
+      "slug": "render",
+      "name": "Render",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/render",
+      "official_url": "https://render.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:116",
+      "slug": "rocket-net-naples-usa",
+      "name": "Rocket.net",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/rocket-net-naples-usa",
+      "official_url": "https://rocket.net",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:79",
+      "slug": "rosehosting-st-louis-usa",
+      "name": "RoseHosting",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/rosehosting-st-louis-usa",
+      "official_url": "https://www.rosehosting.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.rosehosting.com/linux-vps-hosting/"
+      }
+    },
+    {
+      "tool_id": "cloud:7",
+      "slug": "runpod",
+      "name": "RunPod",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/runpod",
+      "official_url": "https://www.runpod.io",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.runpod.io/pricing"
+      }
+    },
+    {
+      "tool_id": "cloud:73",
+      "slug": "seo-host-pl-poznan-poland",
+      "name": "SEOHOST.pl",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/seo-host-pl-poznan-poland",
+      "official_url": "https://seohost.pl",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:98",
+      "slug": "server1-ge-tbilisi-georgia",
+      "name": "SERVER1.GE",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/server1-ge-tbilisi-georgia",
+      "official_url": "https://server1.ge/en",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:186",
+      "slug": "sim-networks-karlsruhe-germany",
+      "name": "SIM-Networks",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/sim-networks-karlsruhe-germany",
+      "official_url": "https://sim-networks.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:188",
+      "slug": "st-hosting-hersbruck-germany",
+      "name": "ST-Hosting",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/st-hosting-hersbruck-germany",
+      "official_url": "https://st-hosting.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:87",
+      "slug": "scalahosting-dallas-usa",
+      "name": "ScalaHosting",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/scalahosting-dallas-usa",
+      "official_url": "https://www.scalahosting.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.scalahosting.com/web-hosting-for-small-business.html"
+      }
+    },
+    {
+      "tool_id": "cloud:141",
+      "slug": "scaleup-tech-hamburg-germany",
+      "name": "Scaleup Tech",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/scaleup-tech-hamburg-germany",
+      "official_url": "https://scaleuptech.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:11",
+      "slug": "scaleway",
+      "name": "Scaleway",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/scaleway",
+      "official_url": "https://www.scaleway.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://api.scaleway.com/instance/v1/zones/fr-par-1/products/servers"
+      }
+    },
+    {
+      "tool_id": "cloud:55",
+      "slug": "seravo-finland",
+      "name": "Seravo",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/seravo-finland",
+      "official_url": "https://seravo.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://seravo.com/en/plans/"
+      }
+    },
+    {
+      "tool_id": "cloud:121",
+      "slug": "server-plan-cassino-italy",
+      "name": "Server Plan",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/server-plan-cassino-italy",
+      "official_url": "https://serverplan.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.serverplan.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:138",
+      "slug": "server-profis-feldkirchen-germany",
+      "name": "Server Profis",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/server-profis-feldkirchen-germany",
+      "official_url": "https://serverprofis.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:62",
+      "slug": "serverprism-bohus-malm-n-sweden",
+      "name": "ServerPrism",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/serverprism-bohus-malm-n-sweden",
+      "official_url": "https://serverprism.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://serverprism.com/pricing"
+      }
+    },
+    {
+      "tool_id": "cloud:167",
+      "slug": "servinga-frankfurt-am-main-germany",
+      "name": "Servinga",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/servinga-frankfurt-am-main-germany",
+      "official_url": "https://servinga.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:91",
+      "slug": "siteground",
+      "name": "SiteGround",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/siteground",
+      "official_url": "https://www.siteground.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:75",
+      "slug": "smart-host-pl-cz-stochowa-poland",
+      "name": "Smarthost",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/smart-host-pl-cz-stochowa-poland",
+      "official_url": "https://smarthost.pl",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:192",
+      "slug": "square-brothers-chennai-india",
+      "name": "Square Brothers",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/square-brothers-chennai-india",
+      "official_url": "https://squarebrothers.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:61",
+      "slug": "stablehost-gilbert-usa",
+      "name": "StableHost",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/stablehost-gilbert-usa",
+      "official_url": "https://stablehost.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.stablehost.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:122",
+      "slug": "strato-ag-berlin-germany",
+      "name": "Strato AG",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/strato-ag-berlin-germany",
+      "official_url": "https://www.strato.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:124",
+      "slug": "suempresa-huixquilucan-mexico",
+      "name": "SuEmpresa",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/suempresa-huixquilucan-mexico",
+      "official_url": "https://suempresa.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:13",
+      "slug": "supporthost",
+      "name": "SupportHost",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/supporthost",
+      "official_url": "https://supporthost.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://supporthost.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:173",
+      "slug": "swizzonic-zurich-switzerland",
+      "name": "Swizzonic",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/swizzonic-zurich-switzerland",
+      "official_url": "https://swizzonic.ch",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:72",
+      "slug": "tmdhosting-orlando-usa",
+      "name": "TMDHosting",
+      "category": "reseller_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/tmdhosting-orlando-usa",
+      "official_url": "https://www.tmdhosting.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.tmdhosting.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:25",
+      "slug": "tiiny-host",
+      "name": "Tiiny Host",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/tiiny-host",
+      "official_url": "https://tiiny.host",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:19",
+      "slug": "time4vps-vilnius-lithuania",
+      "name": "Time4VPS",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/time4vps-vilnius-lithuania",
+      "official_url": "https://time4vps.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:144",
+      "slug": "timme-hosting-l-neburg-germany",
+      "name": "Timme Hosting",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/timme-hosting-l-neburg-germany",
+      "official_url": "https://timmehosting.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:128",
+      "slug": "titan-usa",
+      "name": "Titan Email",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/titan-usa",
+      "official_url": "https://titan.email",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:154",
+      "slug": "transip-delft-netherlands",
+      "name": "TransIP",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/transip-delft-netherlands",
+      "official_url": "https://www.transip.nl",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.transip.nl/vps/ha-ip/pro/"
+      }
+    },
+    {
+      "tool_id": "cloud:200",
+      "slug": "tricasol-lahore-pakistan",
+      "name": "Tricasol",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/tricasol-lahore-pakistan",
+      "official_url": "https://tricasol.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.tricasol.com/vps-hosting/"
+      }
+    },
+    {
+      "tool_id": "cloud:143",
+      "slug": "ud-media-erkelenz-germany",
+      "name": "UD Media",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/ud-media-erkelenz-germany",
+      "official_url": "https://udmedia.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:32",
+      "slug": "ultahost-middletown-usa",
+      "name": "UltaHost",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/ultahost-middletown-usa",
+      "official_url": "https://ultahost.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:86",
+      "slug": "ultra-web-hosting-seattle-usa",
+      "name": "Ultra Web Hosting",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/ultra-web-hosting-seattle-usa",
+      "official_url": "https://www.ultrawebhosting.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.ultrawebhosting.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:179",
+      "slug": "united-domains-starnberg-germany",
+      "name": "United-Domains",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/united-domains-starnberg-germany",
+      "official_url": "https://united-domains.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.united-domains.de/"
+      }
+    },
+    {
+      "tool_id": "cloud:101",
+      "slug": "united-hoster-n-rtingen-germany",
+      "name": "United-Hoster",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/united-hoster-n-rtingen-germany",
+      "official_url": "https://united-hoster.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.united-hoster.de/cloud/branchen/handel/"
+      }
+    },
+    {
+      "tool_id": "cloud:117",
+      "slug": "unlimited-web-hosting-uk-limited-salford-uk",
+      "name": "Unlimited Web Hosting UK Limited",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/unlimited-web-hosting-uk-limited-salford-uk",
+      "official_url": "https://www.unlimitedwebhosting.co.uk/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.unlimitedwebhosting.co.uk/"
+      }
+    },
+    {
+      "tool_id": "cloud:64",
+      "slug": "vhosting-milano-italy",
+      "name": "VHosting",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/vhosting-milano-italy",
+      "official_url": "https://vhosting.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:24",
+      "slug": "vpsnet-com",
+      "name": "VPSnet.com",
+      "category": "colocation_datacenter",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/vpsnet-com",
+      "official_url": "https://vpsnet.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.vpsnet.com/en/home"
+      }
+    },
+    {
+      "tool_id": "cloud:157",
+      "slug": "variomedia-potsdam-germany",
+      "name": "Variomedia",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/variomedia-potsdam-germany",
+      "official_url": "https://variomedia.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.variomedia.de/"
+      }
+    },
+    {
+      "tool_id": "cloud:12",
+      "slug": "vastai",
+      "name": "Vast.ai",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/vastai",
+      "official_url": "https://vast.ai",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://console.vast.ai/api/v0/bundles/"
+      }
+    },
+    {
+      "tool_id": "cloud:113",
+      "slug": "veebimajutus-ee-tallinn-estonia",
+      "name": "Veebimajutus.ee",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/veebimajutus-ee-tallinn-estonia",
+      "official_url": "https://www.veebimajutus.ee",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:152",
+      "slug": "vegasystems-de-paderborn-germany",
+      "name": "VegaSystems.de",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/vegasystems-de-paderborn-germany",
+      "official_url": "https://vegasystems.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:181",
+      "slug": "velia-net-hanau-germany",
+      "name": "Velia.net",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/velia-net-hanau-germany",
+      "official_url": "https://velia.net",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:6",
+      "slug": "vultr",
+      "name": "Vultr",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/vultr",
+      "official_url": "https://www.vultr.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://api.vultr.com/v2/plans"
+      }
+    },
+    {
+      "tool_id": "cloud:89",
+      "slug": "whc-ca-montreal-canada",
+      "name": "WHC.ca",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/whc-ca-montreal-canada",
+      "official_url": "https://whc.ca",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://whc.ca/404-web-hosting-canada"
+      }
+    },
+    {
+      "tool_id": "cloud:48",
+      "slug": "wpengine",
+      "name": "WP Engine",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/wpengine",
+      "official_url": "https://wpengine.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:81",
+      "slug": "wpmu-dev-melbourne-australia",
+      "name": "WPMU DEV",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/wpmu-dev-melbourne-australia",
+      "official_url": "https://wpmudev.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://wpmudev.com/pricing/"
+      }
+    },
+    {
+      "tool_id": "cloud:166",
+      "slug": "web-land-ch-m-nchenstein-switzerland",
+      "name": "Web Land.ch",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/web-land-ch-m-nchenstein-switzerland",
+      "official_url": "https://webland.ch",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:180",
+      "slug": "webhostingpad-chicago-usa",
+      "name": "WebHostingPad",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/webhostingpad-chicago-usa",
+      "official_url": "https://www.webhostingpad.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.webhostingpad.com/terms/billing/"
+      }
+    },
+    {
+      "tool_id": "cloud:85",
+      "slug": "webmate-bodmin-uk",
+      "name": "WebMate",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/webmate-bodmin-uk",
+      "official_url": "https://webmate.me/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://webmate.me/"
+      }
+    },
+    {
+      "tool_id": "cloud:14",
+      "slug": "webhost-one-bad-s-ckingen-germany",
+      "name": "Webhost One",
+      "category": "colocation_datacenter",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/webhost-one-bad-s-ckingen-germany",
+      "official_url": "https://webhostone.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:106",
+      "slug": "webhosting-uk-com-ltd-york-uk",
+      "name": "Webhosting UK Com Ltd",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/webhosting-uk-com-ltd-york-uk",
+      "official_url": "https://www.webhosting.uk.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.webhosting.uk.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:151",
+      "slug": "webwide-de-durmersheim-germany",
+      "name": "Webwide.de",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/webwide-de-durmersheim-germany",
+      "official_url": "https://webwide.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:139",
+      "slug": "world4you-linz-austria",
+      "name": "World4You",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/world4you-linz-austria",
+      "official_url": "https://www.world4you.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.world4you.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:190",
+      "slug": "xserver-osaka-japan",
+      "name": "Xserver",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/xserver-osaka-japan",
+      "official_url": "https://www.xserver.ne.jp",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:44",
+      "slug": "yourhosting-netherlands",
+      "name": "YourHosting",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/yourhosting-netherlands",
+      "official_url": "https://www.yourhosting.nl",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:169",
+      "slug": "zap-hosting-munster-germany",
+      "name": "ZAP-Hosting",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/zap-hosting-munster-germany",
+      "official_url": "https://zap-hosting.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://zap-hosting.com/en/pricing"
+      }
+    },
+    {
+      "tool_id": "cloud:172",
+      "slug": "aixit-60314-frankfurt-am-main-germany",
+      "name": "aixit",
+      "category": "colocation_datacenter",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/aixit-60314-frankfurt-am-main-germany",
+      "official_url": "https://aixit.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:82",
+      "slug": "cdmon-malgrat-de-mar-spain",
+      "name": "cdmon",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/cdmon-malgrat-de-mar-spain",
+      "official_url": "https://www.cdmon.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:66",
+      "slug": "centron-de-hallstadt-germany",
+      "name": "centron.de",
+      "category": "cloud_infrastructure",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/centron-de-hallstadt-germany",
+      "official_url": "https://centron.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:63",
+      "slug": "dogado-de-dortmund-germany",
+      "name": "dogado.de",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/dogado-de-dortmund-germany",
+      "official_url": "https://dogado.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:171",
+      "slug": "ehostpk-lahore-pakistan",
+      "name": "eHostPK",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/ehostpk-lahore-pakistan",
+      "official_url": "https://ehostpk.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:103",
+      "slug": "eukhost-york-uk",
+      "name": "eUKhost",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/eukhost-york-uk",
+      "official_url": "https://www.eukhost.com/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.eukhost.com/"
+      }
+    },
+    {
+      "tool_id": "cloud:135",
+      "slug": "febas-de-bramsche-germany",
+      "name": "febas.de",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/febas-de-bramsche-germany",
+      "official_url": "https://febas.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.febas.de/"
+      }
+    },
+    {
+      "tool_id": "cloud:38",
+      "slug": "firestorm-ch-tann-switzerland",
+      "name": "firestorm.ch",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/firestorm-ch-tann-switzerland",
+      "official_url": "https://firestorm.ch",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.firestorm.ch/"
+      }
+    },
+    {
+      "tool_id": "cloud:115",
+      "slug": "fritz-gmbh-lauf-germany",
+      "name": "fritz.gmbh",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/fritz-gmbh-lauf-germany",
+      "official_url": "https://fritz.gmbh",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:67",
+      "slug": "homepl-szczecin-poland",
+      "name": "home.pl",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/homepl-szczecin-poland",
+      "official_url": "https://home.pl",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:83",
+      "slug": "hosting-de-aachen-germany",
+      "name": "hosting.de",
+      "category": "vps_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/hosting-de-aachen-germany",
+      "official_url": "https://hosting.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:39",
+      "slug": "lima-city-germany",
+      "name": "lima-city",
+      "category": "managed_wordpress",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/lima-city-germany",
+      "official_url": "https://www.lima-city.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:96",
+      "slug": "netbeat-de-regensburg-germany",
+      "name": "netbeat.de",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/netbeat-de-regensburg-germany",
+      "official_url": "https://netbeat.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:149",
+      "slug": "netbuild-net-saarwellingen-germany",
+      "name": "netbuild.net",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/netbuild-net-saarwellingen-germany",
+      "official_url": "https://netbuild.net",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:71",
+      "slug": "netcup-germany",
+      "name": "netcup",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/netcup-germany",
+      "official_url": "https://www.netcup.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:58",
+      "slug": "netwave-pl-gdansk-poland",
+      "name": "netwave.pl",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/netwave-pl-gdansk-poland",
+      "official_url": "https://www.netwave.pl",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:165",
+      "slug": "nexlinx-net-pk-lahore-pakistan",
+      "name": "nexlinx.net.pk",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/nexlinx-net-pk-lahore-pakistan",
+      "official_url": "https://nexlinx.net.pk",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:93",
+      "slug": "o2switch-clermont-ferrand-france",
+      "name": "o2switch",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/o2switch-clermont-ferrand-france",
+      "official_url": "https://www.o2switch.fr/",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:129",
+      "slug": "pixelx-braunschweig-germany",
+      "name": "pixelX",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/pixelx-braunschweig-germany",
+      "official_url": "https://pixelx.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://www.pixelx.de/"
+      }
+    },
+    {
+      "tool_id": "cloud:147",
+      "slug": "snafu-de-berlin-germany",
+      "name": "snafu.de",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/snafu-de-berlin-germany",
+      "official_url": "https://snafu.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:118",
+      "slug": "telemaxx-de-karlsruhe-germany",
+      "name": "telemaxx.de",
+      "category": "colocation_datacenter",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/telemaxx-de-karlsruhe-germany",
+      "official_url": "https://telemaxx.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:164",
+      "slug": "web-crossing-com-innsbruck-austria",
+      "name": "web-crossing.com",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/web-crossing-com-innsbruck-austria",
+      "official_url": "https://web-crossing.com",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:50",
+      "slug": "webgo-gmbh-hamburg-germany",
+      "name": "webgo GmbH",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/webgo-gmbh-hamburg-germany",
+      "official_url": "https://www.webgo.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:162",
+      "slug": "webhoster-de-m-hnesee-germany",
+      "name": "webhoster.de",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/webhoster-de-m-hnesee-germany",
+      "official_url": "https://webhoster.de",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:34",
+      "slug": "xcloud-milton-usa",
+      "name": "xCloud",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/xcloud-milton-usa",
+      "official_url": "https://xcloud.host",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": "https://xcloud.host/pricing/"
+      }
+    },
+    {
+      "tool_id": "cloud:185",
+      "slug": "xneelo-durbanville-south-africa",
+      "name": "xneelo",
+      "category": "dedicated_servers",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/xneelo-durbanville-south-africa",
+      "official_url": "https://xneelo.co.za",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    },
+    {
+      "tool_id": "cloud:114",
+      "slug": "zone-ee-tallinn-estonia",
+      "name": "zone.ee",
+      "category": "shared_hosting",
+      "summary": "",
+      "g7j_url": "https://www.g7j.com/cloud-hosting/zone-ee-tallinn-estonia",
+      "official_url": "https://zone.ee",
+      "github_url": "",
+      "stars": 0,
+      "is_open_source": false,
+      "is_mcp": false,
+      "pricing": {
+        "pricing_url": ""
+      }
+    }
+  ]
+}
