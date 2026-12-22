@@ -22,14 +22,14 @@ Structured, read-only index snapshots exported from [G7J](https://www.g7j.com) â
 | --- | --- | ---: | --- |
 | n8n-io/n8n | local | 214753 | [G7J Profile](https://www.g7j.com/mcp-servers/n8n-io-n8n) |
 | com.browser-use/browser-use | local | 123956 | [G7J Profile](https://www.g7j.com/mcp-servers/browser-use-browser-use) |
-| io.github.IncorporatedPartners/labelhead-artist-momentum | remote | 123223 | [G7J Profile](https://www.g7j.com/mcp-servers/paperclipai-paperclip) |
 | google-gemini/gemini-cli | local | 110132 | [G7J Profile](https://www.g7j.com/mcp-servers/google-gemini-gemini-cli) |
 | Scrapling MCP Server | local | 110030 | [G7J Profile](https://www.g7j.com/mcp-servers/d4vinci-scrapling) |
 | World Monitor | local | 95837 | [G7J Profile](https://www.g7j.com/mcp-servers/koala73-worldmonitor) |
 | Model Context Protocol Official Servers | local | 93028 | [G7J Profile](https://www.g7j.com/mcp-servers/modelcontextprotocol-servers) |
-| com.ainetcafe/ai-netcafe | remote | 88982 | [G7J Profile](https://www.g7j.com/mcp-servers/chatgptnextweb-nextchat) |
 | ruvnet/ruflo | local | 84803 | [G7J Profile](https://www.g7j.com/mcp-servers/ruvnet-ruflo) |
 | upstash/context7 | local | 66721 | [G7J Profile](https://www.g7j.com/mcp-servers/upstash-context7) |
+| Chrome DevTools MCP | local | 63989 | [G7J Profile](https://www.g7j.com/mcp-servers/chromedevtools-chrome-devtools-mcp) |
+| Codebase Memory | local | 50194 | [G7J Profile](https://www.g7j.com/mcp-servers/deusdata-codebase-memory-mcp) |
 
 ### Open-Source Self-Hosted Tools
 
@@ -50,31 +50,31 @@ Structured, read-only index snapshots exported from [G7J](https://www.g7j.com) â
 
 | Name | Category | Stars | Details |
 | --- | --- | ---: | --- |
-| 16Personalities | ["Lifestyle & Entertainment", "Education & Learning", "Health & Medical"] | 0 | [G7J Profile](https://www.g7j.com/ai-tools/16personalities-com) |
-| 1Password | ["Platform & Infrastructure"] | 0 | [G7J Profile](https://www.g7j.com/ai-tools/1password-com) |
-| AI Point | ["Chat & AI Assistants", "Productivity & Office"] | 0 | [G7J Profile](https://www.g7j.com/ai-tools/adot-ai) |
-| Adobe Firefly | ["Image Generation", "Video Creation", "Audio & Speech"] | 0 | [G7J Profile](https://www.g7j.com/ai-tools/firefly-adobe-com) |
-| Adobe Podcast | ["Audio & Speech"] | 0 | [G7J Profile](https://www.g7j.com/ai-tools/podcast-adobe-com) |
-| Airtable | ["Productivity & Office", "Data & Analytics"] | 0 | [G7J Profile](https://www.g7j.com/ai-tools/airtable-com) |
-| Alibaba Cloud | ["Platform & Infrastructure", "Coding & Development"] | 0 | [G7J Profile](https://www.g7j.com/ai-tools/aliyun-com) |
-| Arena AI | ["Platform & Infrastructure", "Chat & AI Assistants", "Image Generation"] | 0 | [G7J Profile](https://www.g7j.com/ai-tools/arena-ai) |
-| Artlist | ["Audio & Speech", "Video Creation", "Design & Art"] | 0 | [G7J Profile](https://www.g7j.com/ai-tools/artlist-io) |
-| Astro-Seek | ["Lifestyle & Entertainment"] | 0 | [G7J Profile](https://www.g7j.com/ai-tools/astro-seek-com) |
+| 16Personalities | Lifestyle & Entertainment, Education & Learning, Health &... | 0 | [G7J Profile](https://www.g7j.com/ai-tools/16personalities-com) |
+| 1Password | Platform & Infrastructure | 0 | [G7J Profile](https://www.g7j.com/ai-tools/1password-com) |
+| AI Point | Chat & AI Assistants, Productivity & Office | 0 | [G7J Profile](https://www.g7j.com/ai-tools/adot-ai) |
+| Adobe Firefly | Image Generation, Video Creation, Audio & Speech | 0 | [G7J Profile](https://www.g7j.com/ai-tools/firefly-adobe-com) |
+| Adobe Podcast | Audio & Speech | 0 | [G7J Profile](https://www.g7j.com/ai-tools/podcast-adobe-com) |
+| Airtable | Productivity & Office, Data & Analytics | 0 | [G7J Profile](https://www.g7j.com/ai-tools/airtable-com) |
+| Alibaba Cloud | Platform & Infrastructure, Coding & Development | 0 | [G7J Profile](https://www.g7j.com/ai-tools/aliyun-com) |
+| Arena AI | Platform & Infrastructure, Chat & AI Assistants, Image Ge... | 0 | [G7J Profile](https://www.g7j.com/ai-tools/arena-ai) |
+| Artlist | Audio & Speech, Video Creation, Design & Art | 0 | [G7J Profile](https://www.g7j.com/ai-tools/artlist-io) |
+| Astro-Seek | Lifestyle & Entertainment | 0 | [G7J Profile](https://www.g7j.com/ai-tools/astro-seek-com) |
 
 ### SaaS Tools
 
 | Name | Category | Stars | Details |
 | --- | --- | ---: | --- |
-| 1Password | 10 | 0 | [G7J Profile](https://www.g7j.com/saas/1password) |
-| ADP Workforce Now | 01 | 0 | [G7J Profile](https://www.g7j.com/saas/workforcenow) |
-| AVG Antivirus Business Edition | 10 | 0 | [G7J Profile](https://www.g7j.com/saas/avg-antivirus-business-edition) |
-| Achievers | 01 | 0 | [G7J Profile](https://www.g7j.com/saas/employee-success-platform) |
-| ActiveCampaign | 05 | 0 | [G7J Profile](https://www.g7j.com/saas/activecampaign) |
-| Acuity Scheduling | 03 | 0 | [G7J Profile](https://www.g7j.com/saas/acuity-scheduling) |
-| Adobe Acrobat | 01 | 0 | [G7J Profile](https://www.g7j.com/saas/acrobat-reader-dc) |
-| Adobe Acrobat | 01 | 0 | [G7J Profile](https://www.g7j.com/saas/adobe-acrobat-dc) |
-| Adobe Creative Cloud | 01 | 0 | [G7J Profile](https://www.g7j.com/saas/adobe-creative-cloud) |
-| Adobe Illustrator | 01 | 0 | [G7J Profile](https://www.g7j.com/saas/adobe-illustrator) |
+| 1Password | SaaS Tools | 0 | [G7J Profile](https://www.g7j.com/saas/1password) |
+| ADP Workforce Now | SaaS Tools | 0 | [G7J Profile](https://www.g7j.com/saas/workforcenow) |
+| AVG Antivirus Business Edition | SaaS Tools | 0 | [G7J Profile](https://www.g7j.com/saas/avg-antivirus-business-edition) |
+| Achievers | SaaS Tools | 0 | [G7J Profile](https://www.g7j.com/saas/employee-success-platform) |
+| ActiveCampaign | SaaS Tools | 0 | [G7J Profile](https://www.g7j.com/saas/activecampaign) |
+| Acuity Scheduling | SaaS Tools | 0 | [G7J Profile](https://www.g7j.com/saas/acuity-scheduling) |
+| Adobe Acrobat | SaaS Tools | 0 | [G7J Profile](https://www.g7j.com/saas/acrobat-reader-dc) |
+| Adobe Creative Cloud | SaaS Tools | 0 | [G7J Profile](https://www.g7j.com/saas/adobe-creative-cloud) |
+| Adobe Illustrator | SaaS Tools | 0 | [G7J Profile](https://www.g7j.com/saas/adobe-illustrator) |
+| Adobe Photoshop | SaaS Tools | 0 | [G7J Profile](https://www.g7j.com/saas/adobe-photoshop) |
 
 ### Cloud Hosting Providers
 
