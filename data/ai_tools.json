@@ -1,6 +1,6 @@
 {
   "source": "https://www.g7j.com",
-  "bundle_hash": "06e4a18eaf4d82a1",
+  "bundle_hash": "3ec213e1c3763af5",
   "count": 500,
   "items": [
     {
@@ -187,7 +187,7 @@
       "is_mcp": false,
       "pricing": {
         "pricing_model": "Freemium",
-        "starting_price": ""
+        "starting_price": "$40/mo"
       }
     },
     {
@@ -637,7 +637,7 @@
       "slug": "mybabes-ai",
       "name": "Best AI Girlfriend & AI Porn App",
       "category": "[\"Chat & AI Assistants\", \"Lifestyle & Entertainment\", \"Image Generation\"]",
-      "summary": "mybabes.ai creates AI virtual companions with interactive narratives.",
+      "summary": "Create AI virtual companions with persistent memory, visuals, and interactive narratives.",
       "g7j_url": "https://www.g7j.com/ai-tools/mybabes-ai",
       "official_url": "https://mybabes.ai",
       "github_url": "",
@@ -935,7 +935,7 @@
       "is_mcp": false,
       "pricing": {
         "pricing_model": "Freemium",
-        "starting_price": ""
+        "starting_price": "$0.12/mo"
       }
     },
     {
@@ -1538,7 +1538,7 @@
       "slug": "ctrip-com",
       "name": "Ctrip",
       "category": "[\"Lifestyle & Entertainment\"]",
-      "summary": "Ctrip is an online platform for booking travel and business-related services.",
+      "summary": "Online platform for booking hotels, flights, vacations, and business travel.",
       "g7j_url": "https://www.g7j.com/ai-tools/ctrip-com",
       "official_url": "https://ctrip.com",
       "github_url": "",
@@ -1564,7 +1564,7 @@
       "is_mcp": false,
       "pricing": {
         "pricing_model": "Freemium",
-        "starting_price": "$0/mo"
+        "starting_price": "$8/mo"
       }
     },
     {
@@ -1734,7 +1734,7 @@
       "is_mcp": false,
       "pricing": {
         "pricing_model": "Freemium",
-        "starting_price": "$8.74/user/mo"
+        "starting_price": "$7.55/user/mo"
       }
     },
     {
@@ -3315,7 +3315,7 @@
       "is_mcp": false,
       "pricing": {
         "pricing_model": "Free Trial",
-        "starting_price": ""
+        "starting_price": "$20/mo"
       }
     },
     {
@@ -3485,7 +3485,7 @@
       "is_mcp": false,
       "pricing": {
         "pricing_model": "Freemium",
-        "starting_price": ""
+        "starting_price": "$11/mo"
       }
     },
     {
@@ -4981,7 +4981,7 @@
       "is_mcp": false,
       "pricing": {
         "pricing_model": "Freemium",
-        "starting_price": ""
+        "starting_price": "$0.66/mo"
       }
     },
     {
@@ -5559,7 +5559,7 @@
       "is_mcp": false,
       "pricing": {
         "pricing_model": "Freemium",
-        "starting_price": ""
+        "starting_price": "$1/mo"
       }
     },
     {
@@ -6324,7 +6324,7 @@
       "is_mcp": false,
       "pricing": {
         "pricing_model": "Freemium",
-        "starting_price": "$8.18/mo"
+        "starting_price": "$6.73/mo"
       }
     },
     {
@@ -6579,7 +6579,7 @@
       "is_mcp": false,
       "pricing": {
         "pricing_model": "Free Trial",
-        "starting_price": "$3.99/mo"
+        "starting_price": "$4.99/mo"
       }
     },
     {
@@ -7190,8 +7190,8 @@
       "is_open_source": false,
       "is_mcp": false,
       "pricing": {
-        "pricing_model": "Pricing Unknown",
-        "starting_price": ""
+        "pricing_model": "Freemium",
+        "starting_price": "$500/mo"
       }
     },
     {
@@ -7522,7 +7522,7 @@
       "slug": "volcengine-com",
       "name": "VolcEngine",
       "category": "[\"Platform & Infrastructure\", \"Coding & Development\"]",
-      "summary": "VolcEngine is a cloud and AI platform for model development and deployment.",
+      "summary": "Cloud and AI platform for model development, deployment, and cloud-native services.",
       "g7j_url": "https://www.g7j.com/ai-tools/volcengine-com",
       "official_url": "https://volcengine.com",
       "github_url": "",
@@ -7735,7 +7735,7 @@
       "is_mcp": false,
       "pricing": {
         "pricing_model": "Freemium",
-        "starting_price": "$135/user/mo"
+        "starting_price": "$200/mo"
       }
     },
     {
@@ -8381,7 +8381,7 @@
       "is_mcp": false,
       "pricing": {
         "pricing_model": "Free Trial",
-        "starting_price": ""
+        "starting_price": "$2.16/mo"
       }
     },
     {

@@ -2,7 +2,7 @@
 
 Structured, read-only index snapshots exported from [G7J](https://www.g7j.com) — a global directory of SaaS, AI tools, cloud hosting, open-source self-hosted software, and Model Context Protocol (MCP) servers.
 
-> Bundle Hash: `06e4a18eaf4d82a1` | Total Active Records Exported: **2500**
+> Bundle Hash: `3ec213e1c3763af5` | Total Active Records Exported: **2500**
 
 ## Datasets
 
